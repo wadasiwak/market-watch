@@ -1,0 +1,59 @@
+name: Deploy to GitHub Pages
+
+# push 時部署；另外每個交易日排程 8 次，只為了刷新行情（build 時現抓；repo 內的 quotes.json 只是最後的底稿）。
+# cron 是 UTC：台股盤中 09:30/11:00/12:30/13:45 台灣時間；美股盤中與收盤後 4 次。
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '30 1 * * 1-5'
+    - cron: '0 3 * * 1-5'
+    - cron: '30 4 * * 1-5'
+    - cron: '45 5 * * 1-5'
+    - cron: '45 14 * * 1-5'
+    - cron: '0 17 * * 1-5'
+    - cron: '0 19 * * 1-5'
+    - cron: '15 21 * * 1-5'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      # 抓行情；個別失敗的檔用線上版補。整體失敗（Yahoo 擋 runner IP）就整份沿用線上版，
+      # 再不行才用 repo 內的版本——寧可舊也不部署殘缺資料。
+      - name: Refresh quotes
+        run: |
+          LIVE=https://wadasiwak.github.io/market-watch/data/quotes.json
+          node scripts/fetch-quotes.mjs --prev "$LIVE" \
+            || curl -fsS "$LIVE" -o public/data/quotes.json \
+            || echo "::warning::行情刷新失敗，沿用 repo 內的 quotes.json"
+      - run: npm run check
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

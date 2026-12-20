@@ -1,0 +1,45 @@
+{
+ "id": "NVDA",
+ "name": "輝達",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "輝達營收年增逾一倍，第四季財測不含中國業務",
+   "stance": "偏多",
+   "stanceReason": "資料中心營收仍高速成長，下季財測再升；但中國業務歸零、毛利率預期下滑、管理層由代理人主持，是不確定因素。",
+   "business": "輝達設計 AI 晶片（GPU，專門做大量平行運算的處理器）與相關軟硬體，主要賣給雲端業者、AI 公司與企業的資料中心。資料中心業務是最大收入來源。",
+   "latest": "2026 年 10 月 25 日止的會計 2027 年第三季，營收 1,158 億美元，年增 103%；資料中心營收 1,076 億美元，年增 110%。毛利率約 74.8%（上一季 75.0%）。非 GAAP（排除特定項目）每股盈餘 2.68 美元。第四季財測：營收 1,300 億美元上下 3%，毛利率 71% 至 72%，且不含中國資料中心運算業務。對中國的 Hopper 晶片銷售本季約 24 億美元，約占 2%。",
+   "bull": [
+    "營收規模與成長都很大：單季 1,158 億美元、年增 103%，下季財測 1,300 億美元仍續增。",
+    "公司表示 Vera Rubin 新平台已在台積電量產，先進晶片需求訂單積壓，足以彌補中國業務缺口。",
+    "毛利率仍在 70% 以上，顯示產品議價能力強。"
+   ],
+   "bear": [
+    "第四季毛利率財測 71% 至 72%，低於第三季的約 75%。",
+    "公司已停售 H200 到中國，12 月提交的文件並表示不爭取後繼產品的中國許可；財測完全不含中國。",
+    "目前由 Colette Kress 暫代執行長與財務長，領導層變動帶來不確定性。"
+   ],
+   "watch": [
+    "會計 2027 年第四季財報（Yahoo 預估 2027-02-24，公司尚未確認）。",
+    "Vera Rubin 出貨進度與毛利率是否如財測回落。",
+    "雲端大廠的 AI 資本支出是否持續。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027（SEC 8-K）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"
+    },
+    {
+     "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027（NVIDIA 投資人關係）",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    },
+    {
+     "title": "Nvidia is abandoning China（TechCrunch）",
+     "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

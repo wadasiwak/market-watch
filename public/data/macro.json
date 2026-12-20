@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-20",
+ "regime": {
+  "label": "轉折觀察",
+  "text": "市場正處在「通膨高、就業轉弱，但股市仍撐住」的拉扯中。Fed 12 月升息 1 碼（4%至4.25%），日本與台灣央行上週也跟著升息，全球利率往上走。美國 11 月通膨 3.7%，11 月非農就業卻減少 6,000 人。零售銷售持平，但初領失業金降到 18.1 萬人，勞動市場仍不弱。美股上週收漲，台股加權指數約 3.84 萬點，仍低於 10 月高點約 4.99 萬點。"
+ },
+ "fed": "Fed 12 月 9 日（台灣時間 10 日）一致決議升息 1 碼（0.25 個百分點），聯邦基金利率目標區間升至 4%至4.25%，是今年第二次升息。最新點陣圖（官員對未來利率的預測）顯示 2027 年中位數為 4.6%，等於明年還有兩次升息空間，較 9 月預測的 4.1%明顯上調。聲明強調通膨仍高、要讓物價回到 2%目標。下次會議在 2027 年 1 月 26 至 27 日（日期可能微調）。聖誕週沒有 Fed 會議，市場焦點在通膨與就業數據。",
+ "lastWeek": [
+  {
+   "date": "2026-12-16",
+   "region": "美國",
+   "event": "美國零售銷售（11 月）",
+   "actual": "月增 0.0%（約 7,487 億美元）",
+   "expected": null,
+   "prior": "+0.3%（上修）",
+   "read": "消費在 11 月停止成長，汽油站銷售下滑 5.3%拖累。但年增仍有 6.2%。消費降溫有助通膨降溫，但也要留意景氣放慢。"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "美國",
+   "event": "美國初領失業金人數（12 月 12 日當週）",
+   "actual": "18.1 萬人",
+   "expected": "19.4 萬人",
+   "prior": "19.5 萬人",
+   "read": "低於預期，且與 57 年低點持平，顯示裁員少。就業市場韌性強，Fed 沒有急著降息的理由，對利率敏感的成長股不算好消息。"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "台灣",
+   "event": "台灣央行理監事會（第四季）",
+   "actual": "重貼現率升至 2.125%",
+   "expected": null,
+   "prior": "2%",
+   "read": "央行一致升息半碼（0.125 個百分點），是 2024 年 3 月以來首度升息，理由是通膨擴及更多商品服務。同步放寬房市信用管制。房貸利率與銀行存款利率將跟著調整。"
+  },
+  {
+   "date": "2026-12-18",
+   "region": "其他",
+   "event": "日本央行利率決議（12 月）",
+   "actual": "升至 1.5%",
+   "expected": "1.5%",
+   "prior": "1.25%",
+   "read": "符合預期，是 31 年來高點，今年第三次升息，投票 7 比 2。日圓升息後仍偏弱，日圓利差交易與日股波動值得留意，對台股外資動向有間接影響。"
+  }
+ ],
+ "nextWeek": [
+  {
+   "date": "2026-12-21",
+   "region": "台灣",
+   "event": "國銀新台幣存款牌告利率調升生效",
+   "expected": null,
+   "why": "央行升息後，台灣銀行等行庫存款牌告利率自今天起上調約 0.125 個百分點，定存族受惠，房貸族負擔略增，可能影響銀行與營建族群。"
+  },
+  {
+   "date": "2026-12-21",
+   "region": "其他",
+   "event": "日本央行升息後新利率 1.5% 起算",
+   "expected": null,
+   "why": "新利率自今日生效。日本利率走高牽動日圓與全球資金流向，科技與出口類股對匯率變動較敏感。"
+  },
+  {
+   "date": "2026-12-22",
+   "region": "美國",
+   "event": "美國 Conference Board 消費者信心指數（12 月）",
+   "expected": null,
+   "why": "反映民眾對就業與物價的感受，前值 103.3。信心走弱會加深景氣放慢疑慮，影響零售、消費電子等產業。"
+  },
+  {
+   "date": "2026-12-23",
+   "region": "美國",
+   "event": "美國第三季 GDP 第三次估計",
+   "expected": "年化 4.3%",
+   "why": "經濟成長率的最終修正值。若符合預期，代表第三季經濟仍強，利率短期較難下降，對科技股估值偏不利。"
+  },
+  {
+   "date": "2026-12-23",
+   "region": "美國",
+   "event": "美國 11 月 PCE 物價指數（Fed 最看重的通膨指標）",
+   "expected": "整體月增 0.0%、核心月增 0.2%",
+   "why": "10 月核心月增 0.3%。若核心降溫符合預期，可減輕明年繼續升息的壓力；若高於預期，利率疑慮升高，科技與成長股承壓。"
+  },
+  {
+   "date": "2026-12-24",
+   "region": "美國",
+   "event": "美國初領失業金人數（12 月 19 日當週）",
+   "expected": "19.0 萬人",
+   "why": "前值 18.1 萬人。聖誕假期前的最後一份就業指標，若大幅上升，將被視為勞動市場轉弱的訊號。美股當天提早於美東下午 1 點收盤。"
+  },
+  {
+   "date": "2026-12-25",
+   "region": "美國",
+   "event": "美國股市聖誕節休市",
+   "expected": null,
+   "why": "美股休市一天，台灣時間 12 月 25 日晚間至 26 日凌晨無美股參考，台股當日量能與外資動向可能偏清淡。"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Federal Reserve：2026 年 12 月 FOMC 聲明",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "title": "Federal Reserve：2026 年 12 月經濟預測摘要",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+  },
+  {
+   "title": "CNBC：Fed 12 月利率決議即時報導",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+  },
+  {
+   "title": "FXStreet：美國 11 月零售銷售",
+   "url": "https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+  },
+  {
+   "title": "Trading Economics：美國初領失業金",
+   "url": "https://tradingeconomics.com/united-states/jobless-claims"
+  },
+  {
+   "title": "StockAnalysis：日本央行 12 月升息至 1.5%",
+   "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+  },
+  {
+   "title": "中央社：央行升息 國銀存款利率 12/21 起調整",
+   "url": "https://www.cna.com.tw/news/afe/202612180298.aspx"
+  },
+  {
+   "title": "Trading Economics：12 月 21 日當週展望",
+   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+  }
+ ]
+}

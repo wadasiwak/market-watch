@@ -1,0 +1,731 @@
+{
+ "generatedAt": "2026-12-20T12:32:03.076Z",
+ "earnings": {
+  "1101": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "1102": null,
+  "1103": null,
+  "1104": null,
+  "1110": null,
+  "1210": null,
+  "1215": null,
+  "1216": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "1229": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "1232": null,
+  "1240": null,
+  "1301": {
+   "date": "2027-03-12",
+   "estimated": false
+  },
+  "1303": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "1312": null,
+  "1314": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "1319": null,
+  "1326": {
+   "date": "2027-03-12",
+   "estimated": false
+  },
+  "1402": null,
+  "1409": null,
+  "1434": {
+   "date": "2027-03-12",
+   "estimated": false
+  },
+  "1476": null,
+  "1477": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "1504": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "1519": null,
+  "1560": null,
+  "1590": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "1605": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "1608": null,
+  "1609": null,
+  "1612": null,
+  "1623": null,
+  "1717": null,
+  "1722": {
+   "date": "2027-03-03",
+   "estimated": false
+  },
+  "1736": null,
+  "1773": null,
+  "1795": null,
+  "1802": null,
+  "1806": null,
+  "1809": null,
+  "1810": null,
+  "1817": null,
+  "1903": null,
+  "1904": {
+   "date": "2027-03-09",
+   "estimated": false
+  },
+  "1905": null,
+  "1907": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "1909": null,
+  "2002": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "2006": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "2015": null,
+  "2027": null,
+  "2049": null,
+  "2101": null,
+  "2103": null,
+  "2105": null,
+  "2106": null,
+  "2108": null,
+  "2204": null,
+  "2206": null,
+  "2207": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "2258": null,
+  "2303": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "2308": {
+   "date": "2027-02-24",
+   "estimated": false
+  },
+  "2313": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "2317": {
+   "date": "2027-03-16",
+   "estimated": false
+  },
+  "2327": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "2330": {
+   "date": "2027-01-14",
+   "estimated": false
+  },
+  "2337": {
+   "date": "2027-01-26",
+   "estimated": false
+  },
+  "2342": null,
+  "2344": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "2345": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "2347": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "2357": {
+   "date": "2027-03-09",
+   "estimated": false
+  },
+  "2360": {
+   "date": "2027-02-24",
+   "estimated": false
+  },
+  "2368": {
+   "date": "2027-03-09",
+   "estimated": false
+  },
+  "2379": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "2382": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "2383": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "2395": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "2404": null,
+  "2408": {
+   "date": "2027-01-13",
+   "estimated": false
+  },
+  "2409": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "2412": {
+   "date": "2027-02-04",
+   "estimated": false
+  },
+  "2441": null,
+  "2449": {
+   "date": "2027-03-05",
+   "estimated": false
+  },
+  "2451": null,
+  "2454": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "2455": null,
+  "2458": {
+   "date": "2027-03-03",
+   "estimated": false
+  },
+  "2459": null,
+  "2464": null,
+  "2467": null,
+  "2480": null,
+  "2481": null,
+  "2540": null,
+  "2542": null,
+  "2597": null,
+  "2603": {
+   "date": "2027-03-12",
+   "estimated": false
+  },
+  "2609": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "2615": {
+   "date": "2027-03-09",
+   "estimated": false
+  },
+  "2618": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "2633": null,
+  "2704": null,
+  "2707": null,
+  "2727": null,
+  "2731": null,
+  "2753": null,
+  "2881": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "2882": {
+   "date": "2027-04-02",
+   "estimated": false
+  },
+  "2885": {
+   "date": "2027-03-12",
+   "estimated": false
+  },
+  "2887": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "2891": {
+   "date": "2027-03-12",
+   "estimated": false
+  },
+  "2903": null,
+  "2905": null,
+  "2908": null,
+  "2912": {
+   "date": "2027-02-24",
+   "estimated": false
+  },
+  "2915": null,
+  "2923": null,
+  "3006": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "3008": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "3010": null,
+  "3017": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "3028": null,
+  "3029": null,
+  "3033": null,
+  "3034": {
+   "date": "2027-02-12",
+   "estimated": false
+  },
+  "3035": {
+   "date": "2027-02-12",
+   "estimated": false
+  },
+  "3036": null,
+  "3037": {
+   "date": "2027-02-23",
+   "estimated": false
+  },
+  "3044": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "3045": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "3048": null,
+  "3081": null,
+  "3105": null,
+  "3147": null,
+  "3189": {
+   "date": "2027-01-29",
+   "estimated": false
+  },
+  "3209": null,
+  "3227": null,
+  "3260": null,
+  "3264": null,
+  "3289": null,
+  "3293": null,
+  "3374": null,
+  "3406": null,
+  "3443": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "3481": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "3529": null,
+  "3532": null,
+  "3563": null,
+  "3587": null,
+  "3653": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "3661": {
+   "date": "2027-03-05",
+   "estimated": false
+  },
+  "3665": {
+   "date": "2027-03-12",
+   "estimated": false
+  },
+  "3680": null,
+  "3702": {
+   "date": "2027-03-09",
+   "estimated": false
+  },
+  "3707": null,
+  "3711": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "4171": null,
+  "4749": null,
+  "4763": null,
+  "4766": null,
+  "4772": null,
+  "4904": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "4958": {
+   "date": "2027-03-09",
+   "estimated": false
+  },
+  "4967": null,
+  "4991": null,
+  "5263": null,
+  "5269": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "5274": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "5289": null,
+  "5347": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "5351": null,
+  "5425": null,
+  "5434": null,
+  "5478": null,
+  "5483": null,
+  "5522": null,
+  "5871": {
+   "date": "2027-03-09",
+   "estimated": false
+  },
+  "5903": null,
+  "5904": null,
+  "6101": null,
+  "6139": null,
+  "6147": null,
+  "6180": null,
+  "6182": null,
+  "6187": {
+   "date": "2027-02-09",
+   "estimated": false
+  },
+  "6189": null,
+  "6196": null,
+  "6213": null,
+  "6214": null,
+  "6223": null,
+  "6239": {
+   "date": "2027-01-26",
+   "estimated": false
+  },
+  "6257": null,
+  "6271": null,
+  "6274": null,
+  "6415": {
+   "date": "2027-03-10",
+   "estimated": false
+  },
+  "6435": null,
+  "6446": null,
+  "6488": null,
+  "6505": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "6508": null,
+  "6510": null,
+  "6515": null,
+  "6526": null,
+  "6531": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "6533": null,
+  "6578": null,
+  "6643": null,
+  "6669": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "6670": null,
+  "6691": null,
+  "6770": null,
+  "6803": null,
+  "6830": null,
+  "6919": null,
+  "6944": null,
+  "6949": null,
+  "7610": null,
+  "7722": null,
+  "7734": null,
+  "7765": null,
+  "7786": null,
+  "7799": null,
+  "7805": null,
+  "8016": null,
+  "8028": null,
+  "8046": null,
+  "8069": null,
+  "8086": null,
+  "8099": null,
+  "8112": null,
+  "8150": {
+   "date": "2027-02-23",
+   "estimated": false
+  },
+  "8255": null,
+  "8261": null,
+  "8299": null,
+  "8415": null,
+  "8422": null,
+  "8454": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "8464": {
+   "date": "2027-03-03",
+   "estimated": false
+  },
+  "8908": null,
+  "8926": null,
+  "8932": null,
+  "8996": null,
+  "9904": null,
+  "9908": null,
+  "9910": null,
+  "9911": null,
+  "9917": null,
+  "9921": null,
+  "9924": null,
+  "9933": null,
+  "9937": null,
+  "9941": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "9945": null,
+  "AAPL": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "GOOGL": {
+   "date": "2027-02-03",
+   "estimated": false
+  },
+  "NVDA": {
+   "date": "2027-02-24",
+   "estimated": false
+  },
+  "MSFT": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "AMZN": {
+   "date": "2027-02-04",
+   "estimated": false
+  },
+  "META": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "TSLA": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "AVGO": {
+   "date": "2027-03-03",
+   "estimated": false
+  },
+  "TSM": {
+   "date": "2027-01-14",
+   "estimated": false
+  },
+  "AMD": {
+   "date": "2027-02-02",
+   "estimated": false
+  },
+  "MU": {
+   "date": "2027-03-24",
+   "estimated": false
+  },
+  "ASML": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "INTC": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "AMAT": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "TXN": {
+   "date": "2027-01-26",
+   "estimated": false
+  },
+  "LRCX": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "PLTR": {
+   "date": "2027-02-01",
+   "estimated": false
+  },
+  "PANW": {
+   "date": "2027-02-16",
+   "estimated": false
+  },
+  "ORCL": {
+   "date": "2027-03-11",
+   "estimated": false
+  },
+  "CRWD": {
+   "date": "2027-03-02",
+   "estimated": false
+  },
+  "CSCO": {
+   "date": "2027-02-10",
+   "estimated": false
+  },
+  "IBM": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "ANET": {
+   "date": "2027-02-09",
+   "estimated": false
+  },
+  "DELL": {
+   "date": "2027-02-25",
+   "estimated": false
+  },
+  "VRT": {
+   "date": "2027-02-10",
+   "estimated": false
+  },
+  "BRK-B": {
+   "date": "2027-03-01",
+   "estimated": false
+  },
+  "GLW": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "JPM": {
+   "date": "2027-01-14",
+   "estimated": false
+  },
+  "MA": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "V": {
+   "date": "2027-01-26",
+   "estimated": false
+  },
+  "BAC": {
+   "date": "2027-01-15",
+   "estimated": false
+  },
+  "LLY": {
+   "date": "2027-02-03",
+   "estimated": false
+  },
+  "ABBV": {
+   "date": "2027-02-03",
+   "estimated": false
+  },
+  "JNJ": {
+   "date": "2027-01-26",
+   "estimated": false
+  },
+  "MRK": {
+   "date": "2027-02-02",
+   "estimated": false
+  },
+  "UNH": {
+   "date": "2027-01-12",
+   "estimated": false
+  },
+  "COST": {
+   "date": "2027-03-04",
+   "estimated": false
+  },
+  "PG": {
+   "date": "2027-01-22",
+   "estimated": false
+  },
+  "WMT": {
+   "date": "2027-02-18",
+   "estimated": false
+  },
+  "KO": {
+   "date": "2027-02-09",
+   "estimated": false
+  },
+  "HD": {
+   "date": "2027-02-23",
+   "estimated": false
+  },
+  "VZ": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "DIS": {
+   "date": "2027-02-01",
+   "estimated": false
+  },
+  "NFLX": {
+   "date": "2027-01-21",
+   "estimated": false
+  },
+  "TMUS": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "GE": {
+   "date": "2027-01-21",
+   "estimated": false
+  },
+  "T": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "RTX": {
+   "date": "2027-01-26",
+   "estimated": false
+  },
+  "DE": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
+  "CAT": {
+   "date": "2027-02-02",
+   "estimated": false
+  },
+  "UNP": {
+   "date": "2027-01-26",
+   "estimated": false
+  },
+  "XOM": {
+   "date": "2027-01-29",
+   "estimated": false
+  },
+  "NEE": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
+  "CVX": {
+   "date": "2027-01-29",
+   "estimated": false
+  },
+  "COP": {
+   "date": "2027-02-04",
+   "estimated": false
+  },
+  "SO": {
+   "date": "2027-02-25",
+   "estimated": false
+  }
+ }
+}

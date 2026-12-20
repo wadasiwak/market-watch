@@ -1,0 +1,45 @@
+{
+ "id": "MU",
+ "name": "美光",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "美光最新一季營收創高，公司預期下一季還會再成長",
+   "stance": "偏多",
+   "stanceReason": "記憶體需求強、高頻寬記憶體供不應求，營收與毛利率都創高；但景氣循環與新廠成本是變數。",
+   "business": "美光是美國記憶體大廠，主要生產 DRAM（電腦與伺服器的主記憶體）和 NAND（儲存用快閃記憶體）。客戶包含雲端業者、AI 伺服器廠、手機與電腦品牌。HBM＝疊在 AI 晶片旁的高速記憶體。",
+   "latest": "2027 會計年度第一季（截至 2026 年 12 月 3 日）營收 636.1 億美元，季增 17%、年增 366%，高於公司原先預期的 615 億美元上下。非 GAAP 毛利率 87.0%，與上一季持平。非 GAAP 每股盈餘 39.93 美元。公司預期第二季營收約 680 億美元，毛利率約 87%。財報公布後股價盤後一度轉弱，報導指出與新廠啟動成本、資本支出調整有關。",
+   "bull": [
+    "公司表示高頻寬記憶體（HBM）產能已被訂光，AI 資料中心需求支撐營收與價格。",
+    "第二季營收預期再升至約 680 億美元，毛利率維持約 87%，顯示獲利能力仍在高檔。",
+    "最新一季營收與每股盈餘都高於公司自己的預期範圍。"
+   ],
+   "bear": [
+    "記憶體產業有明顯景氣循環，價格一旦轉跌，獲利可能快速下滑。",
+    "財報後市場關注新廠啟動成本上升與部分毛利率因素，高毛利能否持續仍待驗證。",
+    "營收與毛利率已在極高水準，後續成長的比較基期墊高，市場預期也相對高。"
+   ],
+   "watch": [
+    "下一次財報（2027 會計年度第二季）預計在 2027 年 3 月下旬，公司尚未確認日期。",
+    "觀察 HBM 與一般 DRAM 的價格走勢與客戶長約。",
+    "新廠投資進度與資本支出調整。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Micron 投資人關係：Reports Record Results for the First Quarter of Fiscal 2027",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+    },
+    {
+     "title": "Yahoo Finance：Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027",
+     "url": "https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html"
+    },
+    {
+     "title": "Investing.com：Micron tops Q1 2027 estimates 法說會逐字稿",
+     "url": "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-2867414"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

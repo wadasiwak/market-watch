@@ -1,0 +1,45 @@
+{
+ "id": "ANET",
+ "name": "Arista",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Arista 第三季營收年增58.5%，AI 資料中心網路需求強勁",
+   "stance": "偏多",
+   "stanceReason": "營收與獲利都高於公司自己的預期，第四季展望也續強；但客戶集中與競爭是主要風險。",
+   "business": "設計並銷售資料中心用的乙太網路交換器（負責在伺服器之間傳遞資料的設備）與網路軟體。主要客戶是大型雲端與 AI 業者，例如 Meta、微軟，也有企業與電信客戶。",
+   "latest": "2026年第三季營收約36.58億美元，年增58.5%，高於公司原先預期的約33億美元。依公告毛利與營收計算，毛利率約63.6%（依公認會計原則）。調整後每股盈餘1.20美元，高於市場預期的約1.08美元。第四季預期營收39億到40億美元，調整後營業利益率48%到49%，調整後每股盈餘1.26到1.30美元。",
+   "bull": [
+    "營收年增58.5%且超出自家預期，顯示 AI 資料中心的網路採購正在加速。",
+    "公司持續推出機櫃等級的新產品，並與 AMD、Meta、微軟等夥伴合作，有助擴大 AI 網路商機。",
+    "第四季營收預期達39億到40億美元，營業利益率維持在48%以上的高水準。"
+   ],
+   "bear": [
+    "客戶集中在少數大型雲端業者，若這些客戶減少資本支出，營收可能受明顯影響。",
+    "在 AI 網路領域面臨思科（Cisco）、慧與（HPE）等對手競爭，議價與毛利可能承壓。",
+    "公司未提供第四季毛利率預期，後續毛利率變化需自行對照財報觀察。"
+   ],
+   "watch": [
+    "2027年2月前後公布的第四季財報，以及公司對2027年的營收展望（日期尚未查到正式公告）。",
+    "大型雲端客戶的資本支出計畫與 AI 網路訂單是否持續增加。",
+    "毛利率是否維持在六成以上。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "SEC 8-K：Arista 2026年第三季財報新聞稿",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm"
+    },
+    {
+     "title": "Morningstar／Business Wire：Arista 公布2026年第三季財務結果",
+     "url": "https://www.morningstar.com/news/business-wire/20261103862513/arista-networks-inc-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "title": "Zacks：Arista 新機櫃級乙太網路方案能否推升成長",
+     "url": "https://www.zacks.com/stock/news/3003019/can-aristas-new-rack-scale-ethernet-solutions-for-ai-stoke-growth"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#1f5fbf" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="股市觀測站：台股各產業市值前五大、半導體各環節前十大、美股龍頭，加上每週總經重點與財報前後的公司說明。公開資訊整理，僅供參考，非投資建議。" />
+    <meta name="copyright" content="© 2026 wadasiwak. All rights reserved." />
+    <title>股市觀測站 📊 台股產業龍頭・半導體前十大・美股・總經週報</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="股市觀測站 📊 台股產業龍頭・半導體前十大・美股・總經週報" />
+    <meta property="og:description" content="每天更新數次的台美股龍頭行情，加上每週總經重點與財報前後的公司說明。公開資訊整理，非投資建議。" />
+    <meta property="og:url" content="https://wadasiwak.github.io/market-watch/" />
+    <meta name="twitter:card" content="summary" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // 匿名流量統計（GoatCounter，無 cookie）。path 只回報路徑，不含 hash。
+      window.goatcounter = {
+        path: function () {
+          return location.pathname
+        },
+      }
+    </script>
+    <script data-goatcounter="https://wadasiwak.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>

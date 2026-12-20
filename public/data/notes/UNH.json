@@ -1,0 +1,49 @@
+{
+ "id": "UNH",
+ "name": "聯合健康",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "聯合健康調高今年獲利預期，並公布2027年獲利要比今年更好",
+   "stance": "中性",
+   "stanceReason": "獲利已從低谷回升，2027年預期更好；但高齡醫療險會員不再成長，加上司法調查未完全落幕，不確定性仍在。",
+   "business": "美國最大的健康保險集團之一。主要收入來自 UnitedHealthcare（賣醫療保險給企業、老人與低收入戶），以及 Optum（藥品福利管理、診所與健康服務）。客戶主要在美國。",
+   "latest": "2026年第三季營收約1,127億美元，略低於去年同期的1,132億美元。調整後每股盈餘4.69美元，高於市場預期的約4.15美元。醫療支出占保費的比率（醫療照護成本率）降到88.4%，去年同期為89.9%。營業利益約66億美元，去年同期為43億美元。12月公司把2026年調整後每股盈餘預期調到約20.75美元，並預告2027年調整後每股盈餘將高於23.5美元、營收將高於4,570億美元。",
+   "bull": [
+    "成本控管見效：醫療照護成本率較去年同期下降，帶動營業利益從43億美元增到66億美元，獲利體質改善。",
+    "公司連續調高今年獲利預期，並預告2027年每股盈餘高於23.5美元，略高於市場預期的約23.45美元。",
+    "美國聯邦法官在12月駁回司法部針對其高齡醫療險（Medicare Advantage）的詐欺訴訟，降低一項法律風險。"
+   ],
+   "bear": [
+    "營收連續走弱：第三季營收年減，Optum Health 營收年減10%，公司也預期2027年高齡醫療險會員不增加、企業保險會員減少約120萬到150萬人。",
+    "2027年營收預期低於市場預期的約4,633億美元，成長動能受限。",
+    "針對高齡醫療險業務的另一項刑事與民事調查仍未結束，結果與影響金額尚不明朗。"
+   ],
+   "watch": [
+    "2027年第一季起，高齡醫療險會員數與醫療照護成本率是否如預期。",
+    "Optum 藥局相關業務自1月1日起併入 Optum Health 後的財報呈現。",
+    "公司公布第四季財報的日期（尚未查到正式公告）。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "SEC 8-K：UnitedHealth Group 2026年第三季財報新聞稿",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000731766/000073176626000255/earningsrelease3q26unh.htm"
+    },
+    {
+     "title": "Fierce Healthcare：UnitedHealth Group 第三季獲利優於市場預期",
+     "url": "https://www.fiercehealthcare.com/payers/unitedhealth-group-beats-street-41b-profit-q3"
+    },
+    {
+     "title": "24/7 Wall St.：UnitedHealth 預告2027年每股盈餘高於23.5美元",
+     "url": "https://247wallst.com/investing/2026/12/16/unitedhealth-sees-2027-earnings-above-23-50-ahead-of-wall-street/"
+    },
+    {
+     "title": "Becker's Payer：UnitedHealth 重整 Optum 藥局業務、2027年高齡醫療險不成長",
+     "url": "https://www.beckerspayer.com/payer/unitedhealth-to-reorganize-optum-pharmacy-business-projects-no-medicare-advantage-growth-in-2027/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

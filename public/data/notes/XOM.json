@@ -1,0 +1,47 @@
+{
+ "id": "XOM",
+ "name": "埃克森美孚",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "第三季獲利年增逾一倍，公布2027年展望",
+   "stance": "中性",
+   "stanceReason": "煉油獲利大增，但上游受油價下滑影響；2027年計畫假設荷莫茲海峽全年開通，不確定性不小。",
+   "business": "埃克森美孚是全球最大的上市石油公司之一，業務包括上游（開採石油與天然氣，主力在美國二疊紀盆地與圭亞那）、能源產品（煉油）、化學品與低碳業務，客戶遍及全球。",
+   "latest": "2026年第三季GAAP獲利154億美元、每股3.72美元，上季為3.48美元，去年同期為1.76美元；調整後獲利175億美元、每股4.23美元，高於市場預期（各報導共識為3.90至4.13美元）。上游調整後獲利73億美元，低於上季的92億美元；能源產品獲利91億美元。本季股東回饋94億美元，含股利43億與股票買回51億。",
+   "bull": [
+    "煉油利差大增，能源產品調整後獲利達91億美元，抵銷上游下滑。",
+    "2027年規劃上游產量約500萬桶油當量／日，圭亞那將超過100萬桶，Uaru與Whiptail新專案陸續投產。",
+    "公司規劃2027年買回200億美元股票（視市況而定）。"
+   ],
+   "bear": [
+    "上游獲利受油價下滑與圭亞那分成條款影響，單季由92億降到73億美元。",
+    "2027年產量目標假設荷莫茲海峽全年完全開通，而2026年產量已因中東中斷低於原計畫。"
+   ],
+   "watch": [
+    "第四季財報公布日期，公司尚未公告，以公司公告為準。",
+    "荷莫茲海峽通行狀況與國際油價走勢。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "ExxonMobil Announces Third-Quarter 2026 Results（公司IR）",
+     "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
+    },
+    {
+     "title": "SEC 8-K：ExxonMobil Holdings Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002115436/000211543626000018/livef8k3q26991.htm"
+    },
+    {
+     "title": "OGJ：ExxonMobil third-quarter profit doubles as refining margins surge",
+     "url": "https://www.ogj.com/general-interest/companies/news/55415606/exxonmobil-third-quarter-profit-doubles-as-refining-margins-surge"
+    },
+    {
+     "title": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans（公司IR）",
+     "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

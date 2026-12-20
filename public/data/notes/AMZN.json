@@ -1,0 +1,45 @@
+{
+ "id": "AMZN",
+ "name": "亞馬遜",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "亞馬遜第三季雲端AWS年增39%，營業利益率13.9%創新高",
+   "stance": "偏多",
+   "stanceReason": "雲端成長加速、整體獲利率創高；但全年資本支出高達約2,200億美元，投入能否回收仍待觀察。",
+   "business": "亞馬遜靠線上零售（自營加第三方賣家）、廣告、Prime會員訂閱與雲端服務AWS賺錢。AWS把運算與儲存空間租給企業，是獲利主力；市場以北美為主，也涵蓋全球。",
+   "latest": "2026年第三季（截至9月底）淨銷售額2,019億美元，年增12%；營業利益281億美元，營業利益率13.9%創新高。AWS營收460億美元，年增39%，營業利益178億美元。淨利207億美元、每股1.89美元，低於去年同期1.95美元，因去年含95億美元Anthropic投資收益。第四季指引：營收2,400億至2,470億美元，營業利益285億至335億美元。",
+   "bull": [
+    "AWS營收年增39%，營業利益達178億美元，雲端與AI需求是成長主引擎。",
+    "整體營業利益率13.9%創公司新高，第四季營業利益指引區間也高於去年同期的250億美元。",
+    "公司指引第四季營收成長12%至16%，顯示零售與廣告動能仍在。"
+   ],
+   "bear": [
+    "2026年資本支出預計約2,200億美元，金額龐大，若AI需求不如預期，折舊與現金流壓力會上升。",
+    "第三季淨利與每股盈餘較去年同期下滑，主要是去年有一次性投資收益墊高基期，但獲利品質仍須留意。",
+    "獲利高度仰賴AWS，雲端競爭或企業縮減雲端支出，都會影響整體表現。"
+   ],
+   "watch": [
+    "第四季實際營收與營業利益是否落在公司指引區間。",
+    "AWS成長率能否維持，以及2027年資本支出規劃。",
+    "下一次財報：Yahoo預估2027-02-04，公司尚未公告，請以公司公告為準。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "About Amazon：Amazon Q3 2026 earnings report",
+     "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report"
+    },
+    {
+     "title": "Business Wire via Finviz：Amazon.com Announces Third Quarter Results",
+     "url": "https://finviz.com/news/412054/amazoncom-announces-third-quarter-results"
+    },
+    {
+     "title": "Anadolu Agency：Amazon net sales surge 12% to $202B in Q3 as cloud unit accelerates",
+     "url": "https://www.aa.com.tr/en/economy/amazon-net-sales-surge-12-to-202b-in-q3-as-cloud-unit-accelerates/4105482"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

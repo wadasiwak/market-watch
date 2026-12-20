@@ -1,0 +1,38 @@
+{
+ "id": "V",
+ "name": "Visa",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Visa會計年度第四季營收年增13%，跨境交易成長亮眼",
+   "stance": "偏多",
+   "stanceReason": "支付量、跨境與交易筆數穩定成長，獲利與股東回饋持續；但訴訟與監管壓力是長期風險。",
+   "business": "Visa經營全球電子支付網路，不直接放貸，而是向銀行、商家收取支付處理與跨境交易等費用。收入來自支付量、處理的交易筆數與加值服務，客戶為全球發卡銀行、商家與消費者。",
+   "latest": "2026會計年度第四季（7至9月）淨營收121億美元，年增13%；依一般會計準則每股盈餘3.19美元，年增22%，調整後3.48美元，年增17%。支付量年增9%，跨境交易量年增14%，處理交易740億筆，年增10%。全年營收459億美元，年增15%。季股利調升16%至每股0.78美元。",
+   "bull": [
+    "跨境與交易筆數雙位數成長，顯示全球電子支付仍在擴張。",
+    "全年買回股票205億美元，股利調升16%，現金回饋股東力道強。"
+   ],
+   "bear": [
+    "本季提列4.69億美元訴訟準備金，與刷卡手續費集體訴訟有關，法律成本反覆出現。",
+    "全球對支付業者的監管與審查持續，可能壓縮手續費收入；經濟放緩也會拖累消費。"
+   ],
+   "watch": [
+    "下一次財報預計在2027年1月下旬，公司尚未確認日期。",
+    "留意2027會計年度展望、BioCatch收購案（預計2027會計年度第二季底前完成）與訴訟進展。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Visa投資人關係：Fiscal Fourth Quarter and Full Year 2026 Financial Results",
+     "url": "https://investor.visa.com/news/news-details/2026/Visa-Fiscal-Fourth-Quarter-and-Full-Year-2026-Financial-Results/default.aspx"
+    },
+    {
+     "title": "James Sharp：Visa Q4 & Full Year Results",
+     "url": "https://www.jamessharp.co.uk/market-news/visa-q4-full-year-results-2/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

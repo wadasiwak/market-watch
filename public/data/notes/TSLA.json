@@ -1,0 +1,49 @@
+{
+ "id": "TSLA",
+ "name": "特斯拉",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "特斯拉Q3營收持平、獲利下滑，市場焦點轉向自動駕駛計程車與AI",
+   "stance": "中性",
+   "stanceReason": "車輛毛利率回升、交付優於預期，但營業利益下滑、研發與資本支出大增，新業務尚未證明能賺錢。",
+   "business": "特斯拉設計並製造電動車，也賣儲能系統（大型電池）與自動輔助駕駛軟體（FSD）。主要市場為美國、中國與歐洲。近年投入無人計程車（Cybercab）與人形機器人，盼成為新的成長來源。",
+   "latest": "特斯拉2026年第三季營收約280.5億元美元，與去年同期持平。整體毛利率19.6%，高於去年同期18.0%與第二季16.8%。非GAAP每股盈餘0.48美元，GAAP每股盈餘0.22美元（去年同期0.39美元）。營業利益7.18億美元，營業利益率2.6%，營業費用年增39%。交付486,532輛，年減約2%，但高於公司彙整的預期。儲能營收年減16%。",
+   "bull": [
+    "第三季毛利率與車輛毛利率都比第二季回升，交付量也優於市場預期。",
+    "自由現金流為15.3億美元，Cybercab無人計程車已開始載客，若能放大規模，可能開啟新營收來源。",
+    "FSD（完全自動輔助駕駛）軟體採用率據報導超過75%，軟體收入有機會提高獲利結構。"
+   ],
+   "bear": [
+    "營業利益從去年同期16.2億美元降到7.18億美元，AI與新專案支出快速增加壓縮獲利。",
+    "資本支出達47.3億美元，高於去年同期，若新業務進度不如預期，現金壓力將上升。",
+    "美國電動車聯邦稅收抵免到期，可能讓部分需求提前，加上儲能營收下滑，後續銷售有不確定性。"
+   ],
+   "watch": [
+    "公司公布第四季交付數字（通常在1月初）與財報（Yahoo預估2027-01-27，公司尚未確認）。",
+    "Cybercab與無人計程車的量產與營運進度。",
+    "毛利率能否維持在19%上下，以及營業費用成長是否趨緩。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Electrek：Tesla Q3 2026 financial results",
+     "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+    },
+    {
+     "title": "Drive Tesla Canada：Tesla Q3 2026 Earnings",
+     "url": "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/"
+    },
+    {
+     "title": "Tesla North：Tesla Q3 2026 Earnings",
+     "url": "https://teslanorth.com/2026/10/21/tesla-q3-2026-earnings/"
+    },
+    {
+     "title": "The EV Report：Tesla Q3 2026 results",
+     "url": "https://theevreport.com/tesla-q3-2026-results-energy-storage-semi"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "INTC",
+ "name": "英特爾",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "英特爾第三季營收年增 21%，但第四季毛利率預期明顯下滑",
+   "stance": "中性",
+   "stanceReason": "資料中心需求與毛利率改善是亮點，但第四季展望較弱、PC 市場放緩，轉型成果仍待驗證。",
+   "business": "英特爾設計並製造電腦與伺服器處理器，也發展晶圓代工（替其他公司製造晶片）。收入主要來自個人電腦晶片與資料中心伺服器晶片，客戶為電腦品牌廠與雲端業者。",
+   "latest": "2026 年第三季營收 165 億美元，年增 21%。依一般會計準則毛利率 43.0%，排除特定項目為 44.1%，去年同期為 40.0%。依一般會計準則每股盈餘 0.60 美元，低於去年 0.90 美元；排除特定項目 0.52 美元，去年 0.23 美元。第四季營收預期 150 億至 160 億美元，排除特定項目毛利率約 38.0%、每股盈餘約 0.25 美元。",
+   "bull": [
+    "財務長表示資料中心營收成長為 15 年來最強，AI 伺服器需求有助帶動。",
+    "第三季毛利率與排除特定項目的每股盈餘明顯高於去年同期。",
+    "營收成長 21%，顯示產品與代工事業有復甦跡象。"
+   ],
+   "bear": [
+    "第四季毛利率預期降至約 38%，且公司未詳細說明原因。",
+    "財務長預期 PC 放緩至少持續到明年上半年，個人電腦業務承壓。",
+    "依一般會計準則每股盈餘年減 33%，獲利品質與轉型投資成效仍有不確定。"
+   ],
+   "watch": [
+    "第四季財報，日期公司尚未公布，市場推估落在 2027 年 1 月下旬。",
+    "毛利率是否如預期下滑，以及明年第一季展望。",
+    "晶圓代工是否取得新客戶與訂單。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Intel 第三季 2026 財報新聞稿（SEC 8-K）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm"
+    },
+    {
+     "title": "Intel 投資人關係：Intel Reports Third-Quarter 2026 Financial Results",
+     "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "title": "Wccftech：Intel Q3 2026 earnings",
+     "url": "https://wccftech.com/intel-q3-2026-earnings-data-center-nearly-matches-pc-business/amp/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

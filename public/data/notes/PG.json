@@ -1,0 +1,45 @@
+{
+ "id": "PG",
+ "name": "寶僑",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "寶僑首季營收年增4%，但原料與能源成本壓縮獲利",
+   "stance": "中性",
+   "stanceReason": "銷售成長優於預期且年度展望持平，但原料、能源與運輸成本上升，使全年獲利成長幾乎被吃掉。",
+   "business": "寶僑是全球日用消費品大廠，旗下有幫寶適、Tide洗衣精、Gillette刮鬍刀、SK-II、Pantene等品牌，分成美容、保健、居家護理、嬰幼家庭等部門。主要靠大量日常消耗品賺錢，客戶遍及全球零售通路。",
+   "latest": "2027會計年度第一季（2026年7至9月，10月22日公布）：淨銷售額233億美元，年增4%；有機銷售（扣除匯率與併購影響）年增4%，其中銷量增2%。每股盈餘（EPS）核心值2.00美元，僅年增1%。毛利率49.8%，比去年同期的51.4%降1.6個百分點，主因原料成本上升與產品再投資。公司維持全年有機銷售成長1%至3%、核心EPS 6.89至7.11美元的展望，並預期原料、能源與運輸成本將增加約14億美元稅後費用。",
+   "bull": [
+    "首季銷量與產品組合都正向，有機銷售成長4%，高於全年展望的1%至3%，顯示日用品需求穩定。",
+    "美容部門銷售年增6%至44.1億美元，是成長最快的部門。",
+    "10月1日完成收購保健品牌Thorne，全年含併購的銷售成長展望上調為2%至4%；首季自由現金流轉換率93%，並已回饋股東39億美元。"
+   ],
+   "bear": [
+    "原料、能源與運輸成本上升，公司估計對全年每股盈餘是0.79美元的逆風，約拖累核心EPS成長11個百分點。",
+    "首季毛利率下滑1.6個百分點，若成本壓力延續，獲利可能繼續被侵蝕。",
+    "全年核心EPS展望為持平到成長3%，成長空間有限；Thorne收購的獲利貢獻，公司尚未揭露。"
+   ],
+   "watch": [
+    "2027-01-22公布第二季財報，看毛利率是否止跌、全年展望是否調整。",
+    "原料、能源與運輸成本走勢，以及公司是否調整產品售價。",
+    "Thorne納入合併報表後對銷售的實際貢獻。"
+   ],
+   "earningsDate": "2027-01-22",
+   "sources": [
+    {
+     "title": "P&G Announces Fiscal Year 2027 First Quarter Results（寶僑官網，2026-10-22）",
+     "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/"
+    },
+    {
+     "title": "P&G to Webcast Discussion of Second Quarter FY 2627 Earnings Results on January 22（寶僑官網）",
+     "url": "https://us.pg.com/newsroom/news-releases/PG-to-Webcast-Discussion-of-Second-Quarter-FY-2627-Earnings-Results-on-January-22/"
+    },
+    {
+     "title": "Beauty leads P&G Q1 FY2027 growth, driven by skin and hair care（Personal Care Insights）",
+     "url": "https://www.personalcareinsights.com/news/pg-beauty-leads-q1-growth.html"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

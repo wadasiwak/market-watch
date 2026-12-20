@@ -1,0 +1,45 @@
+{
+ "id": "AAPL",
+ "name": "蘋果",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "蘋果9月季營收創新高，但記憶體漲價壓縮下一季毛利率",
+   "stance": "中性",
+   "stanceReason": "營收與iPhone表現強，但公司預告12月季毛利率降到45%至46%，記憶體成本上升、Siri AI也有額外成本，多空相抵。",
+   "business": "蘋果設計並銷售iPhone、Mac、iPad與穿戴裝置，也提供App Store、iCloud等服務。最大收入來源是iPhone；服務業務（訂閱與平台抽成）毛利率較高，客戶遍及全球消費者。",
+   "latest": "2026會計年度第四季（截至9月26日）營收1,145億美元，年增12%；稀釋後EPS 2.10美元，年增14%；毛利率47.9%，其中約1個百分點來自關稅退款。iPhone營收575.8億美元，Mac 107.9億美元，iPad 62.3億美元，服務315.7億美元創單季新高。公司預告12月季毛利率為45%至46%。",
+   "bull": [
+    "iPhone創下9月季營收紀錄，服務營收也創單季新高，達315.7億美元。",
+    "本季營運現金流約280億美元，並回饋股東280億美元，現金體質穩健。",
+    "公司表示將以全新Siri AI與最完整的產品陣容迎接假期季。"
+   ],
+   "bear": [
+    "財務長預告12月季毛利率僅45%至46%，低於本季47.9%，主因是記憶體（手機與電腦的儲存零件）成本上升。",
+    "執行長形容記憶體價格「前所未有」，並預期12月季後仍會續漲，漲價能否轉嫁給消費者仍有不確定性。",
+    "本季毛利率含約1個百分點的關稅退款，屬一次性因素；Siri AI還會增加雲端成本，且部分營收要分期認列。"
+   ],
+   "watch": [
+    "會計年度第一季（12月季）財報，公司尚未公告日期（Yahoo預估2027-01-28，尚未證實）。",
+    "實際毛利率是否落在45%至46%，以及記憶體成本走勢。",
+    "Siri AI上線後對服務營收與成本的影響。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Apple Newsroom：Apple reports fourth quarter results",
+     "url": "https://www.apple.com/hk/en/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+    },
+    {
+     "title": "9to5Mac：Apple reports Q4 2026 earnings",
+     "url": "https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/"
+    },
+    {
+     "title": "9to5Mac：Apple says memory costs and Siri AI will weigh on holiday quarter profit margins",
+     "url": "https://9to5mac.com/2026/11/02/apple-says-memory-costs-and-siri-ai-will-weigh-on-holiday-quarter-profit-margins/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

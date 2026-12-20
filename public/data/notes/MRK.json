@@ -1,0 +1,46 @@
+{
+ "id": "MRK",
+ "name": "默克",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "默克第三季營收年增5%並上調全年展望，但2027年起面臨專利到期壓力",
+   "stance": "中性",
+   "stanceReason": "目前業績穩健、展望上調；但最賺錢的藥品專利預計2028年到期，2027年成長也預期放緩，多空相當。",
+   "business": "默克（Merck & Co.）是美國大型藥廠，主要賣癌症免疫治療藥、疫苗、動物保健等產品。最大產品是抗癌藥Keytruda（免疫療法，靠讓免疫系統攻擊癌細胞），客戶為全球醫院、病患與各國醫療體系。",
+   "latest": "2026年第三季營收181億美元，年增5%；非GAAP每股盈餘2.49美元（已含約0.12美元授權費用），GAAP為2.04美元。Keytruda系列銷售86億美元，年增6%，其中皮下注射版Keytruda Qlex為8.3億美元。公司將2026全年營收預期收斂為668億至673億美元（年增3%至4%），每股盈餘預期2.77至2.82美元。公司預期部分2026年的有利時間差會在第四季回吐。",
+   "bull": [
+    "Keytruda仍在成長，第三季年增6%，皮下注射新劑型Keytruda Qlex已有8.3億美元銷售。",
+    "公司上調全年展望，並持續擴充腫瘤與其他產品線，降低過度依賴單一藥品的風險。"
+   ],
+   "bear": [
+    "Keytruda核心專利預計2028年到期，之後可能面臨學名藥（生物相似藥）競爭。",
+    "公司預期2027年僅溫和成長，且有超過20億美元的學名藥與專利到期壓力。"
+   ],
+   "watch": [
+    "留意第四季財報與2027年正式財測，看公司如何說明專利到期壓力。",
+    "觀察Keytruda Qlex轉換比例，以及新藥與併購帶來的新成長來源。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "SEC 8-K：Merck 2026年第三季財報新聞稿",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000310158/000110465926119825/tm2628203d1_ex99-1.htm"
+    },
+    {
+     "title": "The Motley Fool：Merck Q3 2026 Earnings Call Transcript",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/merck-mrk-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "title": "Yahoo Finance：Merck Q3 Earnings Call Highlights",
+     "url": "https://finance.yahoo.com/healthcare/articles/merck-co-inc-q3-earnings-121432175.html"
+    },
+    {
+     "title": "Fierce Pharma：Merck 因應Keytruda專利懸崖成立獨立腫瘤事業單位",
+     "url": "https://www.fiercepharma.com/pharma/girding-against-keytruda-cliff-merck-splits-oncology-standalone-business-unit"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

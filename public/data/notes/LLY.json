@@ -1,0 +1,41 @@
+{
+ "id": "LLY",
+ "name": "禮來",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "禮來第三季營收年增 39%並上修全年營收預期，減重藥是主力",
+   "stance": "偏多",
+   "stanceReason": "銷量成長強、全年營收預期上修，口服減重藥已上市；但價格下滑與一次性收益墊高了本季數字。",
+   "business": "美國大型藥廠，主力是糖尿病與減重藥 Mounjaro、Zepbound（成分為 tirzepatide，一種針對血糖與食慾的針劑），另有癌症、免疫與阿茲海默症藥物。市場以美國為主，歐洲與其他地區也在成長。",
+   "latest": "2026 年第三季營收 243.97 億美元，年增 39%（銷量 +53%，價格 -15%）。Mounjaro 107.2 億美元，年增 65%；Zepbound 53.5 億美元，年增 49%。毛利率約 83.9%。非 GAAP 每股盈餘 7.48 美元，含每股 4.57 美元的收購研發中新藥費用（一次性）。本季含約 9 億美元一次性利益。全年營收預期上修至 910 億至 920 億美元，每股盈餘預期 35 至 36 美元（原為 35.5 至 36.5）。",
+   "bull": [
+    "銷量年增 53%，全年營收預期由 850 億至 870 億美元上修到 910 億至 920 億美元。",
+    "口服減重藥 Foundayo（orforglipron）已上市，本季營收 1.84 億美元；新藥 retatrutide 的第三期試驗在糖尿病對比 Ozempic 2 mg 結果正向。",
+    "癌症、免疫與神經領域主力新藥合計營收年增 100%，不再只靠減重藥。"
+   ],
+   "bear": [
+    "價格年減 15%，銷量成長中有一部分被降價抵銷，後續價格壓力是主要變數。",
+    "Mounjaro 與 Zepbound 合計約 161 億美元，約占本季營收三分之二，產品集中度高。",
+    "本季含約 9 億美元一次性利益（含 4.1 億美元 Jardiance 里程碑金，之後不再有），且收購研發費用使全年每股盈餘預期小幅下調。"
+   ],
+   "watch": [
+    "第四季與全年財報，Yahoo 預估 2027-02-03，公司日期請以公告為準。",
+    "EloraTZP（eloralintide 加 tirzepatide）第三期試驗預計第四季開始。",
+    "Foundayo 上市後的銷售爬升速度，以及全年預期是否再調整。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Eli Lilly 8-K：Q3 2026 Sales and Earnings Press Release（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+     "title": "StockStory：Eli Lilly reports upbeat Q3 2026, guides for strong full-year sales",
+     "url": "https://stockstory.org/us/stocks/nyse/lly/news/earnings/eli-lilly-nyselly-reports-upbeat-q3-2026-guides-for-strong-full-year-sales"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

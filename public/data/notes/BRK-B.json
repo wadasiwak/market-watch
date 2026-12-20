@@ -1,0 +1,41 @@
+{
+ "id": "BRK-B",
+ "name": "波克夏",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "波克夏第三季營運獲利年減約 6%，手握現金仍逾 3,500 億美元",
+   "stance": "中性",
+   "stanceReason": "鐵路與製造業獲利成長，但保險承保獲利明顯下滑；龐大現金既是安全墊，也代表資金尚待運用。",
+   "business": "美國綜合控股公司，旗下有 GEICO 等保險與再保險、BNSF 鐵路、能源公用事業，以及製造與零售事業，並持有蘋果、美國運通等大量上市公司股票。收入主要來自美國。",
+   "latest": "2026 年第三季營運獲利 127 億美元，年減 5.8%；淨利 221 億美元，年減 28%，主因股票投資利得縮小。營收 1,056 億美元，年增 11%。保險承保獲利 13.5 億美元，年減 43%，GEICO 賠付率升至 76.6%（去年同期 71.5%）。現金與短期國庫券約 3,523 億美元。本季庫藏股買回 96 億美元，是第二季的兩倍多。BNSF 獲利年增 19%。",
+   "bull": [
+    "鐵路與製造業表現好：BNSF 獲利年增 19%，製造、服務與零售事業獲利年增 12%。",
+    "現金與國庫券超過 3,500 億美元，財務體質穩健，也有資金可運用於收購或買回庫藏股。",
+    "庫藏股買回加快，本季 96 億美元，10 月又買回約 20 億美元，顯示公司認為股價低於內在價值。"
+   ],
+   "bear": [
+    "保險承保獲利年減 43%，GEICO 稅前獲利年減約 45%，賠付成本上升且保費調降。",
+    "短期利率下滑，保險投資收益年減 14%，龐大現金的利息收入會變少。",
+    "營運獲利連續面臨壓力，公司也提醒經濟與地緣政治仍有「相當的不確定性」。"
+   ],
+   "watch": [
+    "第四季與全年財報，Yahoo 預估 2027-03-01，公司日期請以公告為準。",
+    "GEICO 賠付率能否回落，保險承保獲利是否止跌。",
+    "庫藏股買回力道與現金的運用方向（含收購）。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "StockAnalysis：Berkshire Hathaway's Q3 operating earnings fall 5.8% as buybacks increase",
+     "url": "https://stockanalysis.com/news/berkshire-q3-operating-earnings-fall-buybacks/"
+    },
+    {
+     "title": "Business Insurance（路透）：Berkshire Hathaway speeds up stock buybacks, though profit falls",
+     "url": "https://www.businessinsurance.com/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

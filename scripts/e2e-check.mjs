@@ -1,0 +1,113 @@
+// e2e：自起 vite preview（port 5371）→ Playwright 逐項斷言 → 截圖存 scratch/shots/。
+// 先 npm run build。用法：node scripts/e2e-check.mjs
+import { spawn } from 'node:child_process'
+import { mkdirSync } from 'node:fs'
+import { join } from 'node:path'
+import { chromium } from 'playwright'
+import { ROOT, DATA, readJson, sleep } from './lib.mjs'
+
+const PORT = 5371
+const BASE = `http://localhost:${PORT}/`
+const SHOTS = join(ROOT, 'scratch', 'shots')
+mkdirSync(SHOTS, { recursive: true })
+const universe = readJson(join(DATA, 'universe.json'))
+const fails = []
+const ok = (cond, msg) => {
+  console.log(`${cond ? '✓' : '✗'} ${msg}`)
+  if (!cond) fails.push(msg)
+}
+
+const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: ROOT, stdio: 'ignore' })
+let browser
+try {
+  for (let i = 0; i < 40; i++) {
+    if (await fetch(BASE).then((r) => r.ok, () => false)) break
+    await sleep(250)
+  }
+  browser = await chromium.launch()
+  const ctx = await browser.newContext({ viewport: { width: 1200, height: 900 } })
+  const page = await ctx.newPage()
+  const gcHits = []
+  await page.route('**/gc.zgo.at/**', (r) => r.abort())
+  page.on('request', (r) => r.url().includes('goatcounter.com/count') && gcHits.push(r.url()))
+
+  // 1. 首次造訪：免責 modal 擋住，按了才消失，且重新整理不再出現
+  await page.goto(BASE)
+  await page.waitForSelector('.modal-back')
+  ok(await page.locator('.modal').innerText().then((t) => t.includes('不構成任何投資建議')), '首次造訪顯示免責 modal')
+  await page.screenshot({ path: join(SHOTS, '0-modal.png') })
+  await page.click('button.primary')
+  ok((await page.locator('.modal-back').count()) === 0, '按下後 modal 關閉')
+  await page.reload()
+  await page.waitForSelector('.indices .index')
+  ok((await page.locator('.modal-back').count()) === 0, '已確認過不再跳 modal')
+
+  // 2. 總覽
+  ok((await page.locator('.indices .index').count()) >= 8, '指數列 ≥ 8 格')
+  ok((await page.locator('#macro table.macro tbody tr').count()) >= 3, '總經週報上週數據 ≥ 3 列')
+  ok((await page.locator('#earnings .agenda li').count()) >= 1, '近期財報有內容')
+  ok(await page.locator('footer').innerText().then((t) => t.includes('不構成任何投資建議')), '頁尾有免責聲明')
+  await page.screenshot({ path: join(SHOTS, '1-home.png'), fullPage: true })
+
+  // 3. 三個榜單頁的榜數與官方資料一致
+  for (const [route, key] of [['tw', 'twIndustries'], ['semi', 'semis'], ['us', 'us']]) {
+    await page.goto(BASE + '#/' + route)
+    await page.waitForSelector('section.group')
+    ok((await page.locator('section.group').count()) === universe[key].length, `#/${route} 榜單數 = ${universe[key].length}`)
+    const rows = await page.locator('section.group').first().locator('tbody tr').count()
+    ok(rows === universe[key][0].members.length, `#/${route} 第一榜列數 = ${universe[key][0].members.length}`)
+    await page.screenshot({ path: join(SHOTS, `2-${route}.png`) })
+  }
+
+  // 4. 公司頁：有說明、有多空、有來源、有免責；台股有月營收
+  await page.goto(BASE + '#/c/2330')
+  await page.waitForSelector('.note-body')
+  ok(await page.locator('h1').first().innerText().then((t) => t.includes('台積電')), '公司頁標題')
+  ok((await page.locator('.pane.bull li').count()) >= 2 && (await page.locator('.pane.bear li').count()) >= 2, '多空論點各 ≥ 2 條')
+  ok((await page.locator('.note-body .sources a').count()) >= 2, '資料來源 ≥ 2 筆')
+  ok((await page.locator('main .disclaimer').count()) === 1, '公司頁內有免責聲明')
+  ok(await page.locator('main').innerText().then((t) => t.includes('每月營收')), '台股公司頁有月營收')
+  await page.screenshot({ path: join(SHOTS, '3-company.png'), fullPage: true })
+
+  // 5. 搜尋
+  await page.fill('.search input', '輝達')
+  await page.click('.search-hits a')
+  await page.waitForFunction(() => location.hash === '#/c/NVDA')
+  ok(true, '搜尋「輝達」可到 NVDA 公司頁')
+
+  // 6. 隱私與法規：整站文字不得出現個人持有資訊與操作指令
+  const banned = /均價|持有股數|我的持股|我持有|用戶持有|yenhuah|加碼|減碼|停損/
+  const pages = ['#/', '#/tw', '#/semi', '#/us', '#/about', '#/c/NVDA', '#/c/2330']
+  for (const h of pages) {
+    await page.goto(BASE + h)
+    await page.waitForSelector('main .card')
+    await sleep(300)
+    const hit = banned.exec(await page.locator('body').innerText())
+    ok(!hit, `${h} 無禁用字${hit ? `（出現「${hit[0]}」）` : ''}`)
+  }
+  ok(gcHits.every((u) => !u.includes('%23') && !/[?&]p=[^&]*c%2F/.test(u)), 'analytics 不帶 hash 路徑')
+
+  // 7. 手機版
+  const m = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 })
+  const mp = await m.newPage()
+  await mp.addInitScript(() => localStorage.setItem('mw-disclaimer-v1', '1'))
+  await mp.goto(BASE)
+  await mp.waitForSelector('.indices .index')
+  ok(await mp.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), '手機首頁無橫向溢出')
+  await mp.screenshot({ path: join(SHOTS, '4-mobile-home.png'), fullPage: true })
+  await mp.goto(BASE + '#/semi')
+  await mp.waitForSelector('section.group')
+  ok(await mp.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), '手機榜單頁無橫向溢出')
+  await mp.screenshot({ path: join(SHOTS, '5-mobile-semi.png') })
+  await mp.goto(BASE + '#/c/2330')
+  await mp.waitForSelector('.note-body')
+  await mp.screenshot({ path: join(SHOTS, '6-mobile-company.png'), fullPage: true })
+} catch (e) {
+  fails.push('例外：' + e.message)
+  console.error(e)
+} finally {
+  await browser?.close()
+  server.kill()
+}
+console.log(fails.length ? `\n✗ ${fails.length} 項失敗：\n- ${fails.join('\n- ')}` : '\n全部通過')
+process.exit(fails.length ? 1 : 0)

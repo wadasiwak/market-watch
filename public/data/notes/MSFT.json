@@ -1,0 +1,41 @@
+{
+ "id": "MSFT",
+ "name": "微軟",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "微軟Azure雲端成長48%，AI需求強勁但資本支出同步倍增",
+   "stance": "偏多",
+   "stanceReason": "雲端與Azure成長加速、未來已簽約的合約金額年增73%；但資本支出大增、Windows相關業務衰退，是主要風險。",
+   "business": "微軟賣企業軟體與雲端服務，包括Azure雲端、Microsoft 365辦公軟體、Windows、Xbox遊戲與搜尋廣告。主要客戶是全球企業與政府，也有一般消費者。",
+   "latest": "2027會計年度第一季（2026年7至9月）營收922.8億美元，年增19%；營業利益459.2億美元，年增21%；稀釋後EPS 4.92美元（排除OpenAI投資影響後為4.89美元，年增18%）。Microsoft Cloud營收639億美元，年增30%；Azure年增48%。商業未履約合約金額（RPO＝已簽約、尚未認列的營收）達6,770億美元，年增73%。",
+   "bull": [
+    "Azure年增48%，Microsoft Cloud年增率加速至30%，AI帶動的雲端需求仍強。",
+    "商業RPO年增73%至6,770億美元，代表未來數年已有大量簽約營收可認列。",
+    "本季營運現金流約580億美元，並以股利與庫藏股回饋股東102億美元。"
+   ],
+   "bear": [
+    "本季新增不動產與設備支出約393.7億美元，是去年同期193.9億美元的兩倍，投資回收速度仍待觀察。",
+    "Windows OEM與裝置營收年減22%，Devices and Consumer部門營收年減3%，消費端偏弱。",
+    "財報含OpenAI投資的損益（本季帶來約2億美元淨利增加，去年同期則為31億美元損失），會讓帳面EPS波動。"
+   ],
+   "watch": [
+    "2027會計年度第二季財報，公司尚未公告日期（Yahoo預估2027-01-27，尚未證實）。",
+    "Azure成長率能否維持在近五成，以及資本支出的後續走勢。",
+    "新分部「Agents and Infra」本季營收767.9億美元、年增25%，是否持續成長。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Microsoft Investor Relations：FY27 Q1 Press Release",
+     "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast"
+    },
+    {
+     "title": "Microsoft Source：Microsoft announces first quarter results",
+     "url": "https://news.microsoft.com/source/2026/10/28/microsoft-announces-first-quarter-results-2/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

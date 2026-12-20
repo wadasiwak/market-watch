@@ -1,0 +1,41 @@
+{
+ "id": "PANW",
+ "name": "Palo Alto Networks",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Palo Alto 營收年增39%並上調全年展望，併購使帳面獲利偏低",
+   "stance": "偏多",
+   "stanceReason": "營收與核心訂閱指標高速成長、全年展望上調；但併購讓帳面獲利下滑，整合效果仍待觀察。",
+   "business": "Palo Alto Networks是資安大廠，提供防火牆、雲端安全、資安營運平台等產品，客戶為全球企業與政府。近年轉向訂閱制的「新世代安全」平台（NGS），並收購CyberArk（身分安全）等公司擴大版圖。",
+   "latest": "2027會計年度第一季（2026年8至10月，11月18日公布）：營收34.45億美元，年增39%；新世代安全年度經常性收入（ARR，即每年可重複收到的訂閱收入）97.3億美元，年增66%；未認列合約金額（RPO）210億美元，年增35%。非GAAP每股盈餘1.05美元（去年同期0.93）；GAAP每股盈餘0.57美元。GAAP營業利益9,600萬美元，去年同期3.09億美元，因併購相關攤銷與費用增加。全年營收展望上調為145.2億至145.7億美元；第二季非GAAP EPS展望1.01至1.03美元。",
+   "bull": [
+    "營收年增39%，新世代安全ARR年增66%，訂閱成長動能強。",
+    "公司上調全年展望，全年營收預期145.2億至145.7億美元，非GAAP EPS 4.26至4.30美元。",
+    "調整後自由現金流17.9億美元，現金創造力強，並宣布擬收購AI模型後訓練平台Applied Compute。"
+   ],
+   "bear": [
+    "併購使GAAP營業利益降至9,600萬美元，帳面獲利遠低於非GAAP數字，攤銷與股權酬勞費用偏高。",
+    "第二季非GAAP EPS展望1.01至1.03美元，低於第一季的1.05美元；調整後自由現金流利潤率由69.2%降至56.2%。",
+    "連續併購增加整合風險；資安市場競爭激烈，企業預算若縮減會影響成長。"
+   ],
+   "watch": [
+    "第二季財報（Yahoo預估2027-02-16，公司是否已正式公告待查證）。",
+    "CyberArk整合進度，以及第二季ARR是否達預期的約102億美元。",
+    "Applied Compute收購是否如期完成與其貢獻。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Palo Alto Networks Form 8-K Exhibit 99.1：Fiscal Q1 2027 Earnings Release（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm"
+    },
+    {
+     "title": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results（Benzinga）",
+     "url": "https://www.benzinga.com/node/63413814"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "CSCO",
+ "name": "思科",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "思科最新一季營收年增24%，AI 資料中心訂單帶動全年財測上調",
+   "stance": "偏多",
+   "stanceReason": "網路設備受 AI 資料中心需求帶動，公司上調全年財測；但單季成長偏高，後續能否延續仍待觀察。",
+   "business": "思科是全球大型網路設備商，賣路由器、交換器（負責資料在網路中傳送的設備）、資安與協作軟體。客戶包括企業、電信業者與雲端大廠，近年也供應 AI 資料中心所需的網路設備。",
+   "latest": "2027 會計年度第 1 季（截至 2026 年 10 月 24 日）營收 185 億美元，年增 24%。非 GAAP（排除一次性項目的算法）每股盈餘 1.40 美元，年增 40%。網路事業年增 43%，資安年增 7%，協作年增 8%。公司把 2027 會計年度營收財測上調至 748 億至 758 億美元，非 GAAP 每股盈餘 5.47 至 5.53 美元，並預期來自雲端大廠的 AI 基礎設施營收約 90 億美元。",
+   "bull": [
+    "網路事業年增 43%，公司預期 2027 會計年度來自雲端大廠的 AI 基礎設施營收約 90 億美元，是前一年度的兩倍以上。",
+    "第 1 季獲利與營收優於公司自己的預期，也上調全年財測，顯示需求能見度提高。",
+    "資安與協作軟體仍維持正成長，讓營收不完全依賴硬體。"
+   ],
+   "bear": [
+    "本季成長主要來自網路設備與 AI 訂單，若雲端大廠資本支出放緩，成長可能降溫。",
+    "第 2 季營收財測為 180 億至 182 億美元，低於第 1 季的 185 億美元，顯示單季表現可能有高低起伏。",
+    "資安與觀測性軟體成長幅度偏低（分別為 7% 與 2%），整體成長高度集中在單一領域。"
+   ],
+   "watch": [
+    "2027 會計年度第 2 季財報，公司尚未公告確切日期。",
+    "AI 基礎設施訂單與雲端大廠財測是否持續維持。",
+    "毛利率與成本變化對獲利的影響。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Cisco 投資人關係：Cisco Reports First Quarter Earnings（2026-11-12）",
+     "url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx"
+    },
+    {
+     "title": "Constellation Research：Cisco delivers strong Q1, raises outlook for fiscal 2027",
+     "url": "https://www.constellationr.com/insights/news/cisco-delivers-strong-q1-raises-outlook-fiscal-2027"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

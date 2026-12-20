@@ -1,0 +1,45 @@
+{
+ "id": "LRCX",
+ "name": "科林研發",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "科林研發9月季營收創高，12月季展望續增但中國占比將降",
+   "stance": "偏多",
+   "stanceReason": "營收與獲利連兩季優於市場預期，公司預告下一季續成長；但中國比重變動與零組件短缺是變數。",
+   "business": "科林研發製造晶片廠用的蝕刻與薄膜沉積設備（在晶圓上刻電路、鍍薄膜），主要賣給晶圓代工、記憶體與邏輯晶片大廠，並提供設備維修與升級服務。",
+   "latest": "2026年9月季（公司財年第1季）營收82.2億美元，季增約22%、年增約54%，創單季新高。依美國會計準則，毛利率52.3%，每股盈餘2.19美元；不計特殊項目為2.20美元，高於市場預期的2.17美元與營收81.4億美元。中國占營收35%，6月季為26%。公司預估12月季營收86億美元上下浮動4億美元，毛利率約52.5%，每股盈餘約2.33美元。",
+   "bull": [
+    "AI 帶動先進製程與記憶體擴產，設備訂單需求強，公司連續超出預期並預告下一季營收再成長。",
+    "12月季毛利率預估約52.5%，略高於9月季，顯示獲利能力穩定。",
+    "部分出貨因時程延後，公司預期會移到3月季，等於為後續營收留下墊底。"
+   ],
+   "bear": [
+    "中國占9月季營收35%，公司預期12月季明顯下降，主因中國本土客戶支出減少，營收結構有波動風險。",
+    "公司提到零組件短缺與無塵室空間限制可能拖慢出貨，影響單季認列時點。",
+    "半導體設備是景氣循環行業，若客戶資本支出放緩或出口管制加嚴，營收可能轉弱。"
+   ],
+   "watch": [
+    "12月季實際營收是否落在預估區間（約82億至90億美元），以及下一季的展望。",
+    "中國營收占比下降的幅度，以及出口管制相關消息。",
+    "零組件與無塵室限制是否緩解，延後的出貨何時認列。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Lam Research 8-K：2026年9月季財報新聞稿（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm"
+    },
+    {
+     "title": "Lam Research Reports Financial Results for the Quarter Ended September 27, 2026（Finviz）",
+     "url": "https://finviz.com/news/405807/lam-research-corporation-reports-financial-results-for-the-quarter-ended-september-27-2026"
+    },
+    {
+     "title": "Lam Revenue Jumps 54% to a Record $8.2B on AI Chip Demand（FourWeekMBA）",
+     "url": "https://fourweekmba.com/ai-lam-revenue-jumps-54-to-a-record-8-2b-on-ai-chip-demand/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

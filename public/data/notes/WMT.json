@@ -1,0 +1,49 @@
+{
+ "id": "WMT",
+ "name": "沃爾瑪",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "沃爾瑪第三季優於預期，第二度調高全年預測",
+   "stance": "中性",
+   "stanceReason": "電商、廣告與會員收入成長快，全年預測上調；但山姆會員店獲利下滑、廣告成長放緩，整體偏穩健而非明顯加速。",
+   "business": "沃爾瑪是美國最大的零售商，經營大賣場、超市與山姆會員店，並有線上電商、廣告與會員收費業務。市場以美國為主，也包含墨西哥、加拿大與印度（Flipkart）等地。",
+   "latest": "2026年8至10月（公司2027會計年度第三季）營收約1,888億美元，年增5.2%（固定匯率4.5%）；調整後每股盈餘0.65美元，市場預期約0.64美元；依美國會計準則的每股盈餘0.62美元，低於去年的0.77美元。全球線上銷售年增17%，廣告年增25%，會員費收入年增17%。全年調整後每股盈餘預測上調至2.84至2.89美元。",
+   "bull": [
+    "線上銷售占整體淨銷售約24%，廣告與會員費成長快，這些業務通常利潤率較高。",
+    "公司第二度調高全年預測，營收成長預測升至固定匯率4.9%至5.2%。",
+    "印度Flipkart購物節檔期移到第四季，公司預期第四季會有相對的銷售挹注。"
+   ],
+   "bear": [
+    "山姆會員店營運利潤年減15.8%至5億美元，新的會員合併方案預計還會壓抑其獲利成長到2028會計年度第三季。",
+    "全球廣告成長從上一季的38%放緩到25%，成長動能降溫。",
+    "藥品價格受政策影響出現通縮，拖累健康與保健類銷售約0.7個百分點；消費者支出與假期折扣力道也是變數。"
+   ],
+   "watch": [
+    "2027年2月中旬的第四季財報（日期尚未見公司公告，行事曆預估2月18日）。",
+    "假期檔期的客流量、折扣力道與利潤率。",
+    "山姆會員店獲利與Flipkart檔期效應是否如公司所述回補。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Supermarket News：Walmart raises full-year outlook after strong third-quarter sales",
+     "url": "https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth"
+    },
+    {
+     "title": "Crypto Briefing：Walmart delivers Q3 beat, raises FY27 outlook",
+     "url": "https://cryptobriefing.com/walmart-earnings-q3-fy27-2026-11/"
+    },
+    {
+     "title": "Vested：Walmart Q3 FY27 earnings",
+     "url": "https://vestedfinance.com/blog/us-stocks/walmart-q3-fy27-earnings/"
+    },
+    {
+     "title": "PPC Land：Walmart's global ad growth drops to 25%",
+     "url": "https://ppc.land/walmarts-global-ad-growth-drops-to-25-as-flipkarts-sale-slips-a-quarter/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

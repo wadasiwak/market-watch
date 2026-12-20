@@ -1,0 +1,4729 @@
+{
+ "generatedAt": "2026-12-20T12:39:37.565Z",
+ "twPriceDate": "2026-12-18",
+ "companies": {
+  "1101": {
+   "id": "1101",
+   "market": "TW",
+   "name": "台泥",
+   "yahoo": "1101.TW",
+   "board": "L",
+   "industry": "水泥工業",
+   "shares": 7523181742,
+   "mcap": 177547089111,
+   "groups": [
+    "tw-01"
+   ]
+  },
+  "1102": {
+   "id": "1102",
+   "market": "TW",
+   "name": "亞泥",
+   "yahoo": "1102.TW",
+   "board": "L",
+   "industry": "水泥工業",
+   "shares": 3546562881,
+   "mcap": 114553981056,
+   "groups": [
+    "tw-01"
+   ]
+  },
+  "1103": {
+   "id": "1103",
+   "market": "TW",
+   "name": "嘉泥",
+   "yahoo": "1103.TW",
+   "board": "L",
+   "industry": "水泥工業",
+   "shares": 832874553,
+   "mcap": 9994494636,
+   "groups": [
+    "tw-01"
+   ]
+  },
+  "1104": {
+   "id": "1104",
+   "market": "TW",
+   "name": "環泥",
+   "yahoo": "1104.TW",
+   "board": "L",
+   "industry": "水泥工業",
+   "shares": 686681816,
+   "mcap": 17613388580,
+   "groups": [
+    "tw-01"
+   ]
+  },
+  "1110": {
+   "id": "1110",
+   "market": "TW",
+   "name": "東泥",
+   "yahoo": "1110.TW",
+   "board": "L",
+   "industry": "水泥工業",
+   "shares": 572000797,
+   "mcap": 8208211437,
+   "groups": [
+    "tw-01"
+   ]
+  },
+  "1210": {
+   "id": "1210",
+   "market": "TW",
+   "name": "大成",
+   "yahoo": "1210.TW",
+   "board": "L",
+   "industry": "食品工業",
+   "shares": 894767222,
+   "mcap": 46885802433,
+   "groups": [
+    "tw-02"
+   ]
+  },
+  "1215": {
+   "id": "1215",
+   "market": "TW",
+   "name": "卜蜂",
+   "yahoo": "1215.TW",
+   "board": "L",
+   "industry": "食品工業",
+   "shares": 294790098,
+   "mcap": 30952960290,
+   "groups": [
+    "tw-02"
+   ]
+  },
+  "1216": {
+   "id": "1216",
+   "market": "TW",
+   "name": "統一",
+   "yahoo": "1216.TW",
+   "board": "L",
+   "industry": "食品工業",
+   "shares": 5682015421,
+   "mcap": 438651590501,
+   "groups": [
+    "tw-02"
+   ]
+  },
+  "1229": {
+   "id": "1229",
+   "market": "TW",
+   "name": "聯華",
+   "yahoo": "1229.TW",
+   "board": "L",
+   "industry": "食品工業",
+   "shares": 1831879881,
+   "mcap": 75473451097,
+   "groups": [
+    "tw-02"
+   ]
+  },
+  "1232": {
+   "id": "1232",
+   "market": "TW",
+   "name": "大統益",
+   "yahoo": "1232.TW",
+   "board": "L",
+   "industry": "食品工業",
+   "shares": 159974915,
+   "mcap": 28235572498,
+   "groups": [
+    "tw-02"
+   ]
+  },
+  "1240": {
+   "id": "1240",
+   "market": "TW",
+   "name": "茂生農經",
+   "yahoo": "1240.TWO",
+   "board": "O",
+   "industry": "農業科技",
+   "shares": 46443992,
+   "mcap": 2415087584,
+   "groups": [
+    "tw-33"
+   ]
+  },
+  "1301": {
+   "id": "1301",
+   "market": "TW",
+   "name": "台塑",
+   "yahoo": "1301.TW",
+   "board": "L",
+   "industry": "塑膠工業",
+   "shares": 6365740781,
+   "mcap": 367303243064,
+   "groups": [
+    "tw-03"
+   ]
+  },
+  "1303": {
+   "id": "1303",
+   "market": "TW",
+   "name": "南亞",
+   "yahoo": "1303.TW",
+   "board": "L",
+   "industry": "塑膠工業",
+   "shares": 7930821589,
+   "mcap": 1562371853033,
+   "groups": [
+    "tw-03"
+   ]
+  },
+  "1312": {
+   "id": "1312",
+   "market": "TW",
+   "name": "國喬",
+   "yahoo": "1312.TW",
+   "board": "L",
+   "industry": "塑膠工業",
+   "shares": 1506620328,
+   "mcap": 16045506493,
+   "groups": [
+    "tw-03"
+   ]
+  },
+  "1314": {
+   "id": "1314",
+   "market": "TW",
+   "name": "中石化",
+   "yahoo": "1314.TW",
+   "board": "L",
+   "industry": "塑膠工業",
+   "shares": 3784850130,
+   "mcap": 25850526388,
+   "groups": [
+    "tw-03"
+   ]
+  },
+  "1319": {
+   "id": "1319",
+   "market": "TW",
+   "name": "東陽",
+   "yahoo": "1319.TW",
+   "board": "L",
+   "industry": "汽車工業",
+   "shares": 591477068,
+   "mcap": 43414416791,
+   "groups": [
+    "tw-12"
+   ]
+  },
+  "1326": {
+   "id": "1326",
+   "market": "TW",
+   "name": "台化",
+   "yahoo": "1326.TW",
+   "board": "L",
+   "industry": "塑膠工業",
+   "shares": 5861186291,
+   "mcap": 338190448991,
+   "groups": [
+    "tw-03"
+   ]
+  },
+  "1402": {
+   "id": "1402",
+   "market": "TW",
+   "name": "遠東新",
+   "yahoo": "1402.TW",
+   "board": "L",
+   "industry": "紡織纖維",
+   "shares": 5352875227,
+   "mcap": 139442399663,
+   "groups": [
+    "tw-04"
+   ]
+  },
+  "1409": {
+   "id": "1409",
+   "market": "TW",
+   "name": "新纖",
+   "yahoo": "1409.TW",
+   "board": "L",
+   "industry": "紡織纖維",
+   "shares": 1618409286,
+   "mcap": 34714879185,
+   "groups": [
+    "tw-04"
+   ]
+  },
+  "1434": {
+   "id": "1434",
+   "market": "TW",
+   "name": "福懋",
+   "yahoo": "1434.TW",
+   "board": "L",
+   "industry": "紡織纖維",
+   "shares": 1684664637,
+   "mcap": 25438436019,
+   "groups": [
+    "tw-04"
+   ]
+  },
+  "1476": {
+   "id": "1476",
+   "market": "TW",
+   "name": "儒鴻",
+   "yahoo": "1476.TW",
+   "board": "L",
+   "industry": "紡織纖維",
+   "shares": 274367111,
+   "mcap": 107140356846,
+   "groups": [
+    "tw-04"
+   ]
+  },
+  "1477": {
+   "id": "1477",
+   "market": "TW",
+   "name": "聚陽",
+   "yahoo": "1477.TW",
+   "board": "L",
+   "industry": "紡織纖維",
+   "shares": 246693713,
+   "mcap": 74008113900,
+   "groups": [
+    "tw-04"
+   ]
+  },
+  "1504": {
+   "id": "1504",
+   "market": "TW",
+   "name": "東元",
+   "yahoo": "1504.TW",
+   "board": "L",
+   "industry": "電機機械",
+   "shares": 2376440684,
+   "mcap": 137120627467,
+   "groups": [
+    "tw-05"
+   ]
+  },
+  "1519": {
+   "id": "1519",
+   "market": "TW",
+   "name": "華城",
+   "yahoo": "1519.TW",
+   "board": "L",
+   "industry": "電機機械",
+   "shares": 347468929,
+   "mcap": 214388329193,
+   "groups": [
+    "tw-05"
+   ]
+  },
+  "1560": {
+   "id": "1560",
+   "market": "TW",
+   "name": "中砂",
+   "yahoo": "1560.TW",
+   "board": "L",
+   "industry": "電機機械",
+   "shares": 151984920,
+   "mcap": 94230650400,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "1590": {
+   "id": "1590",
+   "market": "TW",
+   "name": "亞德客-KY",
+   "yahoo": "1590.TW",
+   "board": "L",
+   "industry": "電機機械",
+   "shares": 199999998,
+   "mcap": 201999997980,
+   "groups": [
+    "tw-05"
+   ]
+  },
+  "1605": {
+   "id": "1605",
+   "market": "TW",
+   "name": "華新",
+   "yahoo": "1605.TW",
+   "board": "L",
+   "industry": "電器電纜",
+   "shares": 4431332948,
+   "mcap": 128065522197,
+   "groups": [
+    "tw-06"
+   ]
+  },
+  "1608": {
+   "id": "1608",
+   "market": "TW",
+   "name": "華榮",
+   "yahoo": "1608.TW",
+   "board": "L",
+   "industry": "電器電纜",
+   "shares": 632773506,
+   "mcap": 16072447052,
+   "groups": [
+    "tw-06"
+   ]
+  },
+  "1609": {
+   "id": "1609",
+   "market": "TW",
+   "name": "大亞",
+   "yahoo": "1609.TW",
+   "board": "L",
+   "industry": "電器電纜",
+   "shares": 785261944,
+   "mcap": 21319861780,
+   "groups": [
+    "tw-06"
+   ]
+  },
+  "1612": {
+   "id": "1612",
+   "market": "TW",
+   "name": "宏泰",
+   "yahoo": "1612.TW",
+   "board": "L",
+   "industry": "電器電纜",
+   "shares": 316080063,
+   "mcap": 8913457777,
+   "groups": [
+    "tw-06"
+   ]
+  },
+  "1623": {
+   "id": "1623",
+   "market": "TW",
+   "name": "大東電",
+   "yahoo": "1623.TW",
+   "board": "L",
+   "industry": "電器電纜",
+   "shares": 66000000,
+   "mcap": 11352000000,
+   "groups": [
+    "tw-06"
+   ]
+  },
+  "1717": {
+   "id": "1717",
+   "market": "TW",
+   "name": "長興",
+   "yahoo": "1717.TW",
+   "board": "L",
+   "industry": "化學工業",
+   "shares": 1184245483,
+   "mcap": 57199056829,
+   "groups": [
+    "tw-21"
+   ]
+  },
+  "1722": {
+   "id": "1722",
+   "market": "TW",
+   "name": "台肥",
+   "yahoo": "1722.TW",
+   "board": "L",
+   "industry": "化學工業",
+   "shares": 980000000,
+   "mcap": 35035000000,
+   "groups": [
+    "tw-21"
+   ]
+  },
+  "1736": {
+   "id": "1736",
+   "market": "TW",
+   "name": "喬山",
+   "yahoo": "1736.TW",
+   "board": "L",
+   "industry": "運動休閒",
+   "shares": 303394617,
+   "mcap": 32159829402,
+   "groups": [
+    "tw-37"
+   ]
+  },
+  "1773": {
+   "id": "1773",
+   "market": "TW",
+   "name": "勝一",
+   "yahoo": "1773.TW",
+   "board": "L",
+   "industry": "化學工業",
+   "shares": 300000000,
+   "mcap": 40650000000,
+   "groups": [
+    "tw-21",
+    "semi-materials"
+   ]
+  },
+  "1795": {
+   "id": "1795",
+   "market": "TW",
+   "name": "美時",
+   "yahoo": "1795.TW",
+   "board": "L",
+   "industry": "生技醫療業",
+   "shares": 269988659,
+   "mcap": 47652998314,
+   "groups": [
+    "tw-22"
+   ]
+  },
+  "1802": {
+   "id": "1802",
+   "market": "TW",
+   "name": "台玻",
+   "yahoo": "1802.TW",
+   "board": "L",
+   "industry": "玻璃陶瓷",
+   "shares": 2908060800,
+   "mcap": 157326089280,
+   "groups": [
+    "tw-08"
+   ]
+  },
+  "1806": {
+   "id": "1806",
+   "market": "TW",
+   "name": "冠軍",
+   "yahoo": "1806.TW",
+   "board": "L",
+   "industry": "玻璃陶瓷",
+   "shares": 390403870,
+   "mcap": 2342423220,
+   "groups": [
+    "tw-08"
+   ]
+  },
+  "1809": {
+   "id": "1809",
+   "market": "TW",
+   "name": "中釉",
+   "yahoo": "1809.TW",
+   "board": "L",
+   "industry": "玻璃陶瓷",
+   "shares": 167041937,
+   "mcap": 4944441335,
+   "groups": [
+    "tw-08"
+   ]
+  },
+  "1810": {
+   "id": "1810",
+   "market": "TW",
+   "name": "和成",
+   "yahoo": "1810.TW",
+   "board": "L",
+   "industry": "玻璃陶瓷",
+   "shares": 302303719,
+   "mcap": 5471697314,
+   "groups": [
+    "tw-08"
+   ]
+  },
+  "1817": {
+   "id": "1817",
+   "market": "TW",
+   "name": "凱撒衛",
+   "yahoo": "1817.TW",
+   "board": "L",
+   "industry": "玻璃陶瓷",
+   "shares": 72600000,
+   "mcap": 2962080000,
+   "groups": [
+    "tw-08"
+   ]
+  },
+  "1903": {
+   "id": "1903",
+   "market": "TW",
+   "name": "士紙",
+   "yahoo": "1903.TW",
+   "board": "L",
+   "industry": "造紙工業",
+   "shares": 260039121,
+   "mcap": 10479576576,
+   "groups": [
+    "tw-09"
+   ]
+  },
+  "1904": {
+   "id": "1904",
+   "market": "TW",
+   "name": "正隆",
+   "yahoo": "1904.TW",
+   "board": "L",
+   "industry": "造紙工業",
+   "shares": 1108274522,
+   "mcap": 21168043370,
+   "groups": [
+    "tw-09"
+   ]
+  },
+  "1905": {
+   "id": "1905",
+   "market": "TW",
+   "name": "華紙",
+   "yahoo": "1905.TW",
+   "board": "L",
+   "industry": "造紙工業",
+   "shares": 1102835316,
+   "mcap": 10476935502,
+   "groups": [
+    "tw-09"
+   ]
+  },
+  "1907": {
+   "id": "1907",
+   "market": "TW",
+   "name": "永豐餘",
+   "yahoo": "1907.TW",
+   "board": "L",
+   "industry": "造紙工業",
+   "shares": 1660371495,
+   "mcap": 40097971604,
+   "groups": [
+    "tw-09"
+   ]
+  },
+  "1909": {
+   "id": "1909",
+   "market": "TW",
+   "name": "榮成",
+   "yahoo": "1909.TW",
+   "board": "L",
+   "industry": "造紙工業",
+   "shares": 1327685727,
+   "mcap": 10754254389,
+   "groups": [
+    "tw-09"
+   ]
+  },
+  "2002": {
+   "id": "2002",
+   "market": "TW",
+   "name": "中鋼",
+   "yahoo": "2002.TW",
+   "board": "L",
+   "industry": "鋼鐵工業",
+   "shares": 15734860997,
+   "mcap": 275360067448,
+   "groups": [
+    "tw-10"
+   ]
+  },
+  "2006": {
+   "id": "2006",
+   "market": "TW",
+   "name": "東和鋼鐵",
+   "yahoo": "2006.TW",
+   "board": "L",
+   "industry": "鋼鐵工業",
+   "shares": 730213818,
+   "mcap": 63601623548,
+   "groups": [
+    "tw-10"
+   ]
+  },
+  "2015": {
+   "id": "2015",
+   "market": "TW",
+   "name": "豐興",
+   "yahoo": "2015.TW",
+   "board": "L",
+   "industry": "鋼鐵工業",
+   "shares": 581599424,
+   "mcap": 35244925094,
+   "groups": [
+    "tw-10"
+   ]
+  },
+  "2027": {
+   "id": "2027",
+   "market": "TW",
+   "name": "大成鋼",
+   "yahoo": "2027.TW",
+   "board": "L",
+   "industry": "鋼鐵工業",
+   "shares": 2584260615,
+   "mcap": 121847887997,
+   "groups": [
+    "tw-10"
+   ]
+  },
+  "2049": {
+   "id": "2049",
+   "market": "TW",
+   "name": "上銀",
+   "yahoo": "2049.TW",
+   "board": "L",
+   "industry": "電機機械",
+   "shares": 353792240,
+   "mcap": 123119699520,
+   "groups": [
+    "tw-05"
+   ]
+  },
+  "2101": {
+   "id": "2101",
+   "market": "TW",
+   "name": "南港",
+   "yahoo": "2101.TW",
+   "board": "L",
+   "industry": "橡膠工業",
+   "shares": 733934904,
+   "mcap": 18421766090,
+   "groups": [
+    "tw-11"
+   ]
+  },
+  "2103": {
+   "id": "2103",
+   "market": "TW",
+   "name": "台橡",
+   "yahoo": "2103.TW",
+   "board": "L",
+   "industry": "橡膠工業",
+   "shares": 825709978,
+   "mcap": 16101344571,
+   "groups": [
+    "tw-11"
+   ]
+  },
+  "2105": {
+   "id": "2105",
+   "market": "TW",
+   "name": "正新",
+   "yahoo": "2105.TW",
+   "board": "L",
+   "industry": "橡膠工業",
+   "shares": 3241415536,
+   "mcap": 91407918115,
+   "groups": [
+    "tw-11"
+   ]
+  },
+  "2106": {
+   "id": "2106",
+   "market": "TW",
+   "name": "建大",
+   "yahoo": "2106.TW",
+   "board": "L",
+   "industry": "橡膠工業",
+   "shares": 954890000,
+   "mcap": 12652292500,
+   "groups": [
+    "tw-11"
+   ]
+  },
+  "2108": {
+   "id": "2108",
+   "market": "TW",
+   "name": "南帝",
+   "yahoo": "2108.TW",
+   "board": "L",
+   "industry": "橡膠工業",
+   "shares": 492416659,
+   "mcap": 12113449811,
+   "groups": [
+    "tw-11"
+   ]
+  },
+  "2204": {
+   "id": "2204",
+   "market": "TW",
+   "name": "中華",
+   "yahoo": "2204.TW",
+   "board": "L",
+   "industry": "汽車工業",
+   "shares": 553620342,
+   "mcap": 25826388954,
+   "groups": [
+    "tw-12"
+   ]
+  },
+  "2206": {
+   "id": "2206",
+   "market": "TW",
+   "name": "三陽工業",
+   "yahoo": "2206.TW",
+   "board": "L",
+   "industry": "汽車工業",
+   "shares": 773675604,
+   "mcap": 46497903800,
+   "groups": [
+    "tw-12"
+   ]
+  },
+  "2207": {
+   "id": "2207",
+   "market": "TW",
+   "name": "和泰車",
+   "yahoo": "2207.TW",
+   "board": "L",
+   "industry": "汽車工業",
+   "shares": 557102768,
+   "mcap": 310306241776,
+   "groups": [
+    "tw-12"
+   ]
+  },
+  "2258": {
+   "id": "2258",
+   "market": "TW",
+   "name": "鴻華先進-創",
+   "yahoo": "2258.TW",
+   "board": "L",
+   "industry": "汽車工業",
+   "shares": 1751430700,
+   "mcap": 46675628155,
+   "groups": [
+    "tw-12"
+   ]
+  },
+  "2303": {
+   "id": "2303",
+   "market": "TW",
+   "name": "聯電",
+   "yahoo": "2303.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 12596612480,
+   "mcap": 1083308673280,
+   "groups": [
+    "tw-24",
+    "semi-foundry"
+   ]
+  },
+  "2308": {
+   "id": "2308",
+   "market": "TW",
+   "name": "台達電",
+   "yahoo": "2308.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 2597543329,
+   "mcap": 2727420495450,
+   "groups": [
+    "tw-28"
+   ]
+  },
+  "2313": {
+   "id": "2313",
+   "market": "TW",
+   "name": "華通",
+   "yahoo": "2313.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 1233820589,
+   "mcap": 230724450143,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "2317": {
+   "id": "2317",
+   "market": "TW",
+   "name": "鴻海",
+   "yahoo": "2317.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 14075746497,
+   "mcap": 3131853595583,
+   "groups": [
+    "tw-31"
+   ]
+  },
+  "2327": {
+   "id": "2327",
+   "market": "TW",
+   "name": "國巨*",
+   "yahoo": "2327.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 2063128462,
+   "mcap": 714874012083,
+   "groups": [
+    "tw-28"
+   ]
+  },
+  "2330": {
+   "id": "2330",
+   "market": "TW",
+   "name": "台積電",
+   "yahoo": "2330.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 25932364970,
+   "mcap": 55106275561250,
+   "groups": [
+    "tw-24",
+    "semi-foundry"
+   ]
+  },
+  "2337": {
+   "id": "2337",
+   "market": "TW",
+   "name": "旺宏",
+   "yahoo": "2337.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 1986260975,
+   "mcap": 123942684840,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "2342": {
+   "id": "2342",
+   "market": "TW",
+   "name": "茂矽",
+   "yahoo": "2342.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 157313244,
+   "mcap": 4632875036,
+   "groups": [
+    "semi-foundry"
+   ]
+  },
+  "2344": {
+   "id": "2344",
+   "market": "TW",
+   "name": "華邦電",
+   "yahoo": "2344.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 4720490802,
+   "mcap": 479129816403,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "2345": {
+   "id": "2345",
+   "market": "TW",
+   "name": "智邦",
+   "yahoo": "2345.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 561117897,
+   "mcap": 1032456930480,
+   "groups": [
+    "tw-27"
+   ]
+  },
+  "2347": {
+   "id": "2347",
+   "market": "TW",
+   "name": "聯強",
+   "yahoo": "2347.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 1667946968,
+   "mcap": 123261280935,
+   "groups": [
+    "tw-29"
+   ]
+  },
+  "2357": {
+   "id": "2357",
+   "market": "TW",
+   "name": "華碩",
+   "yahoo": "2357.TW",
+   "board": "L",
+   "industry": "電腦及週邊設備業",
+   "shares": 742760280,
+   "mcap": 570439895040,
+   "groups": [
+    "tw-25"
+   ]
+  },
+  "2360": {
+   "id": "2360",
+   "market": "TW",
+   "name": "致茂",
+   "yahoo": "2360.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 425245742,
+   "mcap": 419717547354,
+   "groups": [
+    "tw-31"
+   ]
+  },
+  "2368": {
+   "id": "2368",
+   "market": "TW",
+   "name": "金像電",
+   "yahoo": "2368.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 530594972,
+   "mcap": 360804580960,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "2379": {
+   "id": "2379",
+   "market": "TW",
+   "name": "瑞昱",
+   "yahoo": "2379.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 515512641,
+   "mcap": 362405386623,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "2382": {
+   "id": "2382",
+   "market": "TW",
+   "name": "廣達",
+   "yahoo": "2382.TW",
+   "board": "L",
+   "industry": "電腦及週邊設備業",
+   "shares": 4107627432,
+   "mcap": 1154243308392,
+   "groups": [
+    "tw-25"
+   ]
+  },
+  "2383": {
+   "id": "2383",
+   "market": "TW",
+   "name": "台光電",
+   "yahoo": "2383.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 358321114,
+   "mcap": 1354453810920,
+   "groups": [
+    "tw-28",
+    "semi-substrate"
+   ]
+  },
+  "2395": {
+   "id": "2395",
+   "market": "TW",
+   "name": "研華",
+   "yahoo": "2395.TW",
+   "board": "L",
+   "industry": "電腦及週邊設備業",
+   "shares": 872082015,
+   "mcap": 676735643640,
+   "groups": [
+    "tw-25"
+   ]
+  },
+  "2404": {
+   "id": "2404",
+   "market": "TW",
+   "name": "漢唐",
+   "yahoo": "2404.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 190586698,
+   "mcap": 172862135086,
+   "groups": [
+    "tw-31",
+    "semi-equipment"
+   ]
+  },
+  "2408": {
+   "id": "2408",
+   "market": "TW",
+   "name": "南亞科",
+   "yahoo": "2408.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 3450205894,
+   "mcap": 997109503366,
+   "groups": [
+    "tw-24",
+    "semi-memory"
+   ]
+  },
+  "2409": {
+   "id": "2409",
+   "market": "TW",
+   "name": "友達",
+   "yahoo": "2409.TW",
+   "board": "L",
+   "industry": "光電業",
+   "shares": 7547098972,
+   "mcap": 167545597178,
+   "groups": [
+    "tw-26"
+   ]
+  },
+  "2412": {
+   "id": "2412",
+   "market": "TW",
+   "name": "中華電",
+   "yahoo": "2412.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 7757446545,
+   "mcap": 1338159529013,
+   "groups": [
+    "tw-27"
+   ]
+  },
+  "2441": {
+   "id": "2441",
+   "market": "TW",
+   "name": "超豐",
+   "yahoo": "2441.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 568845921,
+   "mcap": 51196132890,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "2449": {
+   "id": "2449",
+   "market": "TW",
+   "name": "京元電子",
+   "yahoo": "2449.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 1283882318,
+   "mcap": 219543876378,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "2451": {
+   "id": "2451",
+   "market": "TW",
+   "name": "創見",
+   "yahoo": "2451.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 431294675,
+   "mcap": 112352262838,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "2454": {
+   "id": "2454",
+   "market": "TW",
+   "name": "聯發科",
+   "yahoo": "2454.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 1604923907,
+   "mcap": 5825873782410,
+   "groups": [
+    "tw-24",
+    "semi-fabless"
+   ]
+  },
+  "2455": {
+   "id": "2455",
+   "market": "TW",
+   "name": "全新",
+   "yahoo": "2455.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 186983443,
+   "mcap": 53944723306,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "2458": {
+   "id": "2458",
+   "market": "TW",
+   "name": "義隆",
+   "yahoo": "2458.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 303880392,
+   "mcap": 32819082336,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "2459": {
+   "id": "2459",
+   "market": "TW",
+   "name": "敦吉",
+   "yahoo": "2459.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 105595615,
+   "mcap": 6230141285,
+   "groups": [
+    "semi-distribution"
+   ]
+  },
+  "2464": {
+   "id": "2464",
+   "market": "TW",
+   "name": "盟立",
+   "yahoo": "2464.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 229261886,
+   "mcap": 45508484371,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "2467": {
+   "id": "2467",
+   "market": "TW",
+   "name": "志聖",
+   "yahoo": "2467.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 161819826,
+   "mcap": 43934082759,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "2480": {
+   "id": "2480",
+   "market": "TW",
+   "name": "敦陽科",
+   "yahoo": "2480.TW",
+   "board": "L",
+   "industry": "資訊服務業",
+   "shares": 106360291,
+   "mcap": 20846617036,
+   "groups": [
+    "tw-30"
+   ]
+  },
+  "2481": {
+   "id": "2481",
+   "market": "TW",
+   "name": "強茂",
+   "yahoo": "2481.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 382114927,
+   "mcap": 33243998649,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "2540": {
+   "id": "2540",
+   "market": "TW",
+   "name": "愛山林",
+   "yahoo": "2540.TW",
+   "board": "L",
+   "industry": "建材營造",
+   "shares": 944873965,
+   "mcap": 43464202390,
+   "groups": [
+    "tw-14"
+   ]
+  },
+  "2542": {
+   "id": "2542",
+   "market": "TW",
+   "name": "興富發",
+   "yahoo": "2542.TW",
+   "board": "L",
+   "industry": "建材營造",
+   "shares": 2153083539,
+   "mcap": 82786062075,
+   "groups": [
+    "tw-14"
+   ]
+  },
+  "2597": {
+   "id": "2597",
+   "market": "TW",
+   "name": "潤弘",
+   "yahoo": "2597.TW",
+   "board": "L",
+   "industry": "建材營造",
+   "shares": 310716000,
+   "mcap": 58725324000,
+   "groups": [
+    "tw-14"
+   ]
+  },
+  "2603": {
+   "id": "2603",
+   "market": "TW",
+   "name": "長榮",
+   "yahoo": "2603.TW",
+   "board": "L",
+   "industry": "航運業",
+   "shares": 2165042996,
+   "mcap": 544508313494,
+   "groups": [
+    "tw-15"
+   ]
+  },
+  "2609": {
+   "id": "2609",
+   "market": "TW",
+   "name": "陽明",
+   "yahoo": "2609.TW",
+   "board": "L",
+   "industry": "航運業",
+   "shares": 3492104270,
+   "mcap": 204986520649,
+   "groups": [
+    "tw-15"
+   ]
+  },
+  "2615": {
+   "id": "2615",
+   "market": "TW",
+   "name": "萬海",
+   "yahoo": "2615.TW",
+   "board": "L",
+   "industry": "航運業",
+   "shares": 2806146293,
+   "mcap": 276405409861,
+   "groups": [
+    "tw-15"
+   ]
+  },
+  "2618": {
+   "id": "2618",
+   "market": "TW",
+   "name": "長榮航",
+   "yahoo": "2618.TW",
+   "board": "L",
+   "industry": "航運業",
+   "shares": 5400444335,
+   "mcap": 243290017292,
+   "groups": [
+    "tw-15"
+   ]
+  },
+  "2633": {
+   "id": "2633",
+   "market": "TW",
+   "name": "台灣高鐵",
+   "yahoo": "2633.TW",
+   "board": "L",
+   "industry": "航運業",
+   "shares": 5628293058,
+   "mcap": 142114399715,
+   "groups": [
+    "tw-15"
+   ]
+  },
+  "2704": {
+   "id": "2704",
+   "market": "TW",
+   "name": "國賓",
+   "yahoo": "2704.TW",
+   "board": "L",
+   "industry": "觀光餐旅",
+   "shares": 366923343,
+   "mcap": 14585202884,
+   "groups": [
+    "tw-16"
+   ]
+  },
+  "2707": {
+   "id": "2707",
+   "market": "TW",
+   "name": "晶華",
+   "yahoo": "2707.TW",
+   "board": "L",
+   "industry": "觀光餐旅",
+   "shares": 127403238,
+   "mcap": 20703026175,
+   "groups": [
+    "tw-16"
+   ]
+  },
+  "2727": {
+   "id": "2727",
+   "market": "TW",
+   "name": "王品",
+   "yahoo": "2727.TW",
+   "board": "L",
+   "industry": "觀光餐旅",
+   "shares": 82940109,
+   "mcap": 18620054471,
+   "groups": [
+    "tw-16"
+   ]
+  },
+  "2731": {
+   "id": "2731",
+   "market": "TW",
+   "name": "雄獅",
+   "yahoo": "2731.TW",
+   "board": "L",
+   "industry": "觀光餐旅",
+   "shares": 93277739,
+   "mcap": 12359300418,
+   "groups": [
+    "tw-16"
+   ]
+  },
+  "2753": {
+   "id": "2753",
+   "market": "TW",
+   "name": "八方雲集",
+   "yahoo": "2753.TW",
+   "board": "L",
+   "industry": "觀光餐旅",
+   "shares": 69977036,
+   "mcap": 12141015746,
+   "groups": [
+    "tw-16"
+   ]
+  },
+  "2881": {
+   "id": "2881",
+   "market": "TW",
+   "name": "富邦金",
+   "yahoo": "2881.TW",
+   "board": "L",
+   "industry": "金融保險業",
+   "shares": 14007364952,
+   "mcap": 1799946396332,
+   "groups": [
+    "tw-17"
+   ]
+  },
+  "2882": {
+   "id": "2882",
+   "market": "TW",
+   "name": "國泰金",
+   "yahoo": "2882.TW",
+   "board": "L",
+   "industry": "金融保險業",
+   "shares": 14669210128,
+   "mcap": 1381839594058,
+   "groups": [
+    "tw-17"
+   ]
+  },
+  "2885": {
+   "id": "2885",
+   "market": "TW",
+   "name": "元大金",
+   "yahoo": "2885.TW",
+   "board": "L",
+   "industry": "金融保險業",
+   "shares": 13864395944,
+   "mcap": 809680723130,
+   "groups": [
+    "tw-17"
+   ]
+  },
+  "2887": {
+   "id": "2887",
+   "market": "TW",
+   "name": "台新新光金",
+   "yahoo": "2887.TW",
+   "board": "L",
+   "industry": "金融保險業",
+   "shares": 25115061997,
+   "mcap": 767265144008,
+   "groups": [
+    "tw-17"
+   ]
+  },
+  "2891": {
+   "id": "2891",
+   "market": "TW",
+   "name": "中信金",
+   "yahoo": "2891.TW",
+   "board": "L",
+   "industry": "金融保險業",
+   "shares": 19675932806,
+   "mcap": 1038889252157,
+   "groups": [
+    "tw-17"
+   ]
+  },
+  "2903": {
+   "id": "2903",
+   "market": "TW",
+   "name": "遠百",
+   "yahoo": "2903.TW",
+   "board": "L",
+   "industry": "貿易百貨",
+   "shares": 1416940589,
+   "mcap": 27346953368,
+   "groups": [
+    "tw-18"
+   ]
+  },
+  "2905": {
+   "id": "2905",
+   "market": "TW",
+   "name": "三商",
+   "yahoo": "2905.TW",
+   "board": "L",
+   "industry": "貿易百貨",
+   "shares": 1110371703,
+   "mcap": 14212757798,
+   "groups": [
+    "tw-18"
+   ]
+  },
+  "2908": {
+   "id": "2908",
+   "market": "TW",
+   "name": "特力",
+   "yahoo": "2908.TW",
+   "board": "L",
+   "industry": "貿易百貨",
+   "shares": 509887558,
+   "mcap": 11166537520,
+   "groups": [
+    "tw-18"
+   ]
+  },
+  "2912": {
+   "id": "2912",
+   "market": "TW",
+   "name": "統一超",
+   "yahoo": "2912.TW",
+   "board": "L",
+   "industry": "貿易百貨",
+   "shares": 1039622255,
+   "mcap": 208964073255,
+   "groups": [
+    "tw-18"
+   ]
+  },
+  "2915": {
+   "id": "2915",
+   "market": "TW",
+   "name": "潤泰全",
+   "yahoo": "2915.TW",
+   "board": "L",
+   "industry": "貿易百貨",
+   "shares": 1104318772,
+   "mcap": 53338596688,
+   "groups": [
+    "tw-18"
+   ]
+  },
+  "2923": {
+   "id": "2923",
+   "market": "TW",
+   "name": "鼎固-KY",
+   "yahoo": "2923.TW",
+   "board": "L",
+   "industry": "建材營造",
+   "shares": 1740296982,
+   "mcap": 49076374892,
+   "groups": [
+    "tw-14"
+   ]
+  },
+  "3006": {
+   "id": "3006",
+   "market": "TW",
+   "name": "晶豪科",
+   "yahoo": "3006.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 298127841,
+   "mcap": 55749906267,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "3008": {
+   "id": "3008",
+   "market": "TW",
+   "name": "大立光",
+   "yahoo": "3008.TW",
+   "board": "L",
+   "industry": "光電業",
+   "shares": 130798197,
+   "mcap": 527116733910,
+   "groups": [
+    "tw-26"
+   ]
+  },
+  "3010": {
+   "id": "3010",
+   "market": "TW",
+   "name": "華立",
+   "yahoo": "3010.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 259436817,
+   "mcap": 28278613053,
+   "groups": [
+    "semi-distribution"
+   ]
+  },
+  "3017": {
+   "id": "3017",
+   "market": "TW",
+   "name": "奇鋐",
+   "yahoo": "3017.TW",
+   "board": "L",
+   "industry": "電腦及週邊設備業",
+   "shares": 394478607,
+   "mcap": 988168910535,
+   "groups": [
+    "tw-25"
+   ]
+  },
+  "3028": {
+   "id": "3028",
+   "market": "TW",
+   "name": "增你強",
+   "yahoo": "3028.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 260965193,
+   "mcap": 13257031804,
+   "groups": [
+    "semi-distribution"
+   ]
+  },
+  "3029": {
+   "id": "3029",
+   "market": "TW",
+   "name": "零壹",
+   "yahoo": "3029.TW",
+   "board": "L",
+   "industry": "資訊服務業",
+   "shares": 167005212,
+   "mcap": 26971341738,
+   "groups": [
+    "tw-30"
+   ]
+  },
+  "3033": {
+   "id": "3033",
+   "market": "TW",
+   "name": "威健",
+   "yahoo": "3033.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 524457669,
+   "mcap": 18093789581,
+   "groups": [
+    "semi-distribution"
+   ]
+  },
+  "3034": {
+   "id": "3034",
+   "market": "TW",
+   "name": "聯詠",
+   "yahoo": "3034.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 611511469,
+   "mcap": 268453534891,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "3035": {
+   "id": "3035",
+   "market": "TW",
+   "name": "智原",
+   "yahoo": "3035.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 260550313,
+   "mcap": 50286210409,
+   "groups": [
+    "semi-ip-asic"
+   ]
+  },
+  "3036": {
+   "id": "3036",
+   "market": "TW",
+   "name": "文曄",
+   "yahoo": "3036.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 1346546851,
+   "mcap": 261230089094,
+   "groups": [
+    "tw-29",
+    "semi-distribution"
+   ]
+  },
+  "3037": {
+   "id": "3037",
+   "market": "TW",
+   "name": "欣興",
+   "yahoo": "3037.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 1643873216,
+   "mcap": 1040571745728,
+   "groups": [
+    "tw-28",
+    "semi-substrate"
+   ]
+  },
+  "3044": {
+   "id": "3044",
+   "market": "TW",
+   "name": "健鼎",
+   "yahoo": "3044.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 525605898,
+   "mcap": 275417490552,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "3045": {
+   "id": "3045",
+   "market": "TW",
+   "name": "台灣大",
+   "yahoo": "3045.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 3723431015,
+   "mcap": 478460885428,
+   "groups": [
+    "tw-27"
+   ]
+  },
+  "3048": {
+   "id": "3048",
+   "market": "TW",
+   "name": "益登",
+   "yahoo": "3048.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 269829794,
+   "mcap": 11036038575,
+   "groups": [
+    "semi-distribution"
+   ]
+  },
+  "3081": {
+   "id": "3081",
+   "market": "TW",
+   "name": "聯亞",
+   "yahoo": "3081.TWO",
+   "board": "O",
+   "industry": "通信網路業",
+   "shares": 101869004,
+   "mcap": 152294160980,
+   "groups": [
+    "tw-27"
+   ]
+  },
+  "3105": {
+   "id": "3105",
+   "market": "TW",
+   "name": "穩懋",
+   "yahoo": "3105.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 423940384,
+   "mcap": 248429065024,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "3147": {
+   "id": "3147",
+   "market": "TW",
+   "name": "大綜",
+   "yahoo": "3147.TWO",
+   "board": "O",
+   "industry": "資訊服務業",
+   "shares": 43686831,
+   "mcap": 17321828492,
+   "groups": [
+    "tw-30"
+   ]
+  },
+  "3189": {
+   "id": "3189",
+   "market": "TW",
+   "name": "景碩",
+   "yahoo": "3189.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 526900160,
+   "mcap": 216555965760,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "3209": {
+   "id": "3209",
+   "market": "TW",
+   "name": "全科",
+   "yahoo": "3209.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 247160748,
+   "mcap": 10553763940,
+   "groups": [
+    "semi-distribution"
+   ]
+  },
+  "3227": {
+   "id": "3227",
+   "market": "TW",
+   "name": "原相",
+   "yahoo": "3227.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 151898342,
+   "mcap": 29012583322,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "3260": {
+   "id": "3260",
+   "market": "TW",
+   "name": "威剛",
+   "yahoo": "3260.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 356463418,
+   "mcap": 113355366924,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "3264": {
+   "id": "3264",
+   "market": "TW",
+   "name": "欣銓",
+   "yahoo": "3264.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 490170076,
+   "mcap": 72300086210,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "3289": {
+   "id": "3289",
+   "market": "TW",
+   "name": "宜特",
+   "yahoo": "3289.TWO",
+   "board": "O",
+   "industry": "其他電子業",
+   "shares": 86746371,
+   "mcap": 8891503028,
+   "groups": [
+    "semi-test-interface"
+   ]
+  },
+  "3293": {
+   "id": "3293",
+   "market": "TW",
+   "name": "鈊象",
+   "yahoo": "3293.TWO",
+   "board": "O",
+   "industry": "文化創意業",
+   "shares": 281801560,
+   "mcap": 230231874520,
+   "groups": [
+    "tw-32"
+   ]
+  },
+  "3374": {
+   "id": "3374",
+   "market": "TW",
+   "name": "精材",
+   "yahoo": "3374.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 271364316,
+   "mcap": 73946776110,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "3406": {
+   "id": "3406",
+   "market": "TW",
+   "name": "玉晶光",
+   "yahoo": "3406.TW",
+   "board": "L",
+   "industry": "光電業",
+   "shares": 118277503,
+   "mcap": 79955592028,
+   "groups": [
+    "tw-26"
+   ]
+  },
+  "3443": {
+   "id": "3443",
+   "market": "TW",
+   "name": "創意",
+   "yahoo": "3443.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 134011911,
+   "mcap": 905920518360,
+   "groups": [
+    "semi-ip-asic"
+   ]
+  },
+  "3481": {
+   "id": "3481",
+   "market": "TW",
+   "name": "群創",
+   "yahoo": "3481.TW",
+   "board": "L",
+   "industry": "光電業",
+   "shares": 8024373337,
+   "mcap": 249959229448,
+   "groups": [
+    "tw-26"
+   ]
+  },
+  "3529": {
+   "id": "3529",
+   "market": "TW",
+   "name": "力旺",
+   "yahoo": "3529.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 74686492,
+   "mcap": 259162127240,
+   "groups": [
+    "semi-ip-asic"
+   ]
+  },
+  "3532": {
+   "id": "3532",
+   "market": "TW",
+   "name": "台勝科",
+   "yahoo": "3532.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 387848300,
+   "mcap": 72915480400,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "3563": {
+   "id": "3563",
+   "market": "TW",
+   "name": "牧德",
+   "yahoo": "3563.TW",
+   "board": "L",
+   "industry": "光電業",
+   "shares": 63960858,
+   "mcap": 37864827936,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "3587": {
+   "id": "3587",
+   "market": "TW",
+   "name": "閎康",
+   "yahoo": "3587.TWO",
+   "board": "O",
+   "industry": "其他電子業",
+   "shares": 71684696,
+   "mcap": 11863817188,
+   "groups": [
+    "semi-test-interface"
+   ]
+  },
+  "3653": {
+   "id": "3653",
+   "market": "TW",
+   "name": "健策",
+   "yahoo": "3653.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 147203558,
+   "mcap": 798579302150,
+   "groups": [
+    "tw-28"
+   ]
+  },
+  "3661": {
+   "id": "3661",
+   "market": "TW",
+   "name": "世芯-KY",
+   "yahoo": "3661.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 86409664,
+   "mcap": 396188309440,
+   "groups": [
+    "semi-ip-asic"
+   ]
+  },
+  "3665": {
+   "id": "3665",
+   "market": "TW",
+   "name": "貿聯-KY",
+   "yahoo": "3665.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 199578405,
+   "mcap": 266437170675,
+   "groups": [
+    "tw-31"
+   ]
+  },
+  "3680": {
+   "id": "3680",
+   "market": "TW",
+   "name": "家登",
+   "yahoo": "3680.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 97038990,
+   "mcap": 36583699230,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "3702": {
+   "id": "3702",
+   "market": "TW",
+   "name": "大聯大",
+   "yahoo": "3702.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 1751374307,
+   "mcap": 149217090956,
+   "groups": [
+    "tw-29",
+    "semi-distribution"
+   ]
+  },
+  "3707": {
+   "id": "3707",
+   "market": "TW",
+   "name": "漢磊",
+   "yahoo": "3707.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 401125241,
+   "mcap": 17990467059,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "3711": {
+   "id": "3711",
+   "market": "TW",
+   "name": "日月光投控",
+   "yahoo": "3711.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 4488089243,
+   "mcap": 2360734941818,
+   "groups": [
+    "tw-24",
+    "semi-osat"
+   ]
+  },
+  "4171": {
+   "id": "4171",
+   "market": "TW",
+   "name": "瑞基",
+   "yahoo": "4171.TWO",
+   "board": "O",
+   "industry": "農業科技",
+   "shares": 58057469,
+   "mcap": 708301122,
+   "groups": [
+    "tw-33"
+   ]
+  },
+  "4749": {
+   "id": "4749",
+   "market": "TW",
+   "name": "新應材",
+   "yahoo": "4749.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 94732865,
+   "mcap": 56460787540,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "4763": {
+   "id": "4763",
+   "market": "TW",
+   "name": "材料*-KY",
+   "yahoo": "4763.TW",
+   "board": "L",
+   "industry": "化學工業",
+   "shares": 989146670,
+   "mcap": 30614089437,
+   "groups": [
+    "tw-21"
+   ]
+  },
+  "4766": {
+   "id": "4766",
+   "market": "TW",
+   "name": "南寶",
+   "yahoo": "4766.TW",
+   "board": "L",
+   "industry": "化學工業",
+   "shares": 120570780,
+   "mcap": 34905240810,
+   "groups": [
+    "tw-21"
+   ]
+  },
+  "4772": {
+   "id": "4772",
+   "market": "TW",
+   "name": "台特化",
+   "yahoo": "4772.TWO",
+   "board": "O",
+   "industry": "化學工業",
+   "shares": 147681552,
+   "mcap": 25475067720,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "4904": {
+   "id": "4904",
+   "market": "TW",
+   "name": "遠傳",
+   "yahoo": "4904.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 3607705357,
+   "mcap": 373397504450,
+   "groups": [
+    "tw-27"
+   ]
+  },
+  "4958": {
+   "id": "4958",
+   "market": "TW",
+   "name": "臻鼎-KY",
+   "yahoo": "4958.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 1135510067,
+   "mcap": 333839959698,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "4967": {
+   "id": "4967",
+   "market": "TW",
+   "name": "十銓",
+   "yahoo": "4967.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 98566394,
+   "mcap": 20501809952,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "4991": {
+   "id": "4991",
+   "market": "TW",
+   "name": "環宇-KY",
+   "yahoo": "4991.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 121455705,
+   "mcap": 27813356445,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "5263": {
+   "id": "5263",
+   "market": "TW",
+   "name": "智崴",
+   "yahoo": "5263.TWO",
+   "board": "O",
+   "industry": "文化創意業",
+   "shares": 78936891,
+   "mcap": 7120107568,
+   "groups": [
+    "tw-32"
+   ]
+  },
+  "5269": {
+   "id": "5269",
+   "market": "TW",
+   "name": "祥碩",
+   "yahoo": "5269.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 74155499,
+   "mcap": 89728153790,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "5274": {
+   "id": "5274",
+   "market": "TW",
+   "name": "信驊",
+   "yahoo": "5274.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 41582953,
+   "mcap": 517291935320,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "5289": {
+   "id": "5289",
+   "market": "TW",
+   "name": "宜鼎",
+   "yahoo": "5289.TWO",
+   "board": "O",
+   "industry": "電腦及週邊設備業",
+   "shares": 98340331,
+   "mcap": 74050269243,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "5347": {
+   "id": "5347",
+   "market": "TW",
+   "name": "世界",
+   "yahoo": "5347.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 1878502192,
+   "mcap": 217906254272,
+   "groups": [
+    "semi-foundry"
+   ]
+  },
+  "5351": {
+   "id": "5351",
+   "market": "TW",
+   "name": "鈺創",
+   "yahoo": "5351.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 329020781,
+   "mcap": 27966766385,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "5425": {
+   "id": "5425",
+   "market": "TW",
+   "name": "台半",
+   "yahoo": "5425.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 263485486,
+   "mcap": 17495436270,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "5434": {
+   "id": "5434",
+   "market": "TW",
+   "name": "崇越",
+   "yahoo": "5434.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 194007983,
+   "mcap": 79931288996,
+   "groups": [
+    "tw-29",
+    "semi-materials"
+   ]
+  },
+  "5478": {
+   "id": "5478",
+   "market": "TW",
+   "name": "智冠",
+   "yahoo": "5478.TWO",
+   "board": "O",
+   "industry": "文化創意業",
+   "shares": 156074332,
+   "mcap": 14670987208,
+   "groups": [
+    "tw-32"
+   ]
+  },
+  "5483": {
+   "id": "5483",
+   "market": "TW",
+   "name": "中美晶",
+   "yahoo": "5483.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 641221651,
+   "mcap": 92656528570,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "5522": {
+   "id": "5522",
+   "market": "TW",
+   "name": "遠雄",
+   "yahoo": "5522.TW",
+   "board": "L",
+   "industry": "建材營造",
+   "shares": 781596241,
+   "mcap": 50334797920,
+   "groups": [
+    "tw-14"
+   ]
+  },
+  "5871": {
+   "id": "5871",
+   "market": "TW",
+   "name": "中租-KY",
+   "yahoo": "5871.TW",
+   "board": "L",
+   "industry": "其他",
+   "shares": 1745649584,
+   "mcap": 164789320730,
+   "groups": [
+    "tw-20"
+   ]
+  },
+  "5903": {
+   "id": "5903",
+   "market": "TW",
+   "name": "全家",
+   "yahoo": "5903.TWO",
+   "board": "O",
+   "industry": "居家生活",
+   "shares": 223220000,
+   "mcap": 41742140000,
+   "groups": [
+    "tw-38"
+   ]
+  },
+  "5904": {
+   "id": "5904",
+   "market": "TW",
+   "name": "寶雅*",
+   "yahoo": "5904.TWO",
+   "board": "O",
+   "industry": "居家生活",
+   "shares": 1064438260,
+   "mcap": 63121188818,
+   "groups": [
+    "tw-38"
+   ]
+  },
+  "6101": {
+   "id": "6101",
+   "market": "TW",
+   "name": "寬魚國際",
+   "yahoo": "6101.TWO",
+   "board": "O",
+   "industry": "文化創意業",
+   "shares": 116601850,
+   "mcap": 4407549930,
+   "groups": [
+    "tw-32"
+   ]
+  },
+  "6139": {
+   "id": "6139",
+   "market": "TW",
+   "name": "亞翔",
+   "yahoo": "6139.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 235575724,
+   "mcap": 135456041300,
+   "groups": [
+    "tw-31",
+    "semi-equipment"
+   ]
+  },
+  "6147": {
+   "id": "6147",
+   "market": "TW",
+   "name": "頎邦",
+   "yahoo": "6147.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 744577539,
+   "mcap": 99773390226,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "6180": {
+   "id": "6180",
+   "market": "TW",
+   "name": "橘子",
+   "yahoo": "6180.TWO",
+   "board": "O",
+   "industry": "文化創意業",
+   "shares": 175493573,
+   "mcap": 6782826596,
+   "groups": [
+    "tw-32"
+   ]
+  },
+  "6182": {
+   "id": "6182",
+   "market": "TW",
+   "name": "合晶",
+   "yahoo": "6182.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 640970339,
+   "mcap": 38714608476,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "6187": {
+   "id": "6187",
+   "market": "TW",
+   "name": "萬潤",
+   "yahoo": "6187.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 98262739,
+   "mcap": 69570019212,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "6189": {
+   "id": "6189",
+   "market": "TW",
+   "name": "豐藝",
+   "yahoo": "6189.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 263955379,
+   "mcap": 10215073167,
+   "groups": [
+    "semi-distribution"
+   ]
+  },
+  "6196": {
+   "id": "6196",
+   "market": "TW",
+   "name": "帆宣",
+   "yahoo": "6196.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 220329529,
+   "mcap": 67310671110,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "6213": {
+   "id": "6213",
+   "market": "TW",
+   "name": "聯茂",
+   "yahoo": "6213.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 363617218,
+   "mcap": 171263709678,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "6214": {
+   "id": "6214",
+   "market": "TW",
+   "name": "精誠",
+   "yahoo": "6214.TW",
+   "board": "L",
+   "industry": "資訊服務業",
+   "shares": 272243066,
+   "mcap": 52270668672,
+   "groups": [
+    "tw-30"
+   ]
+  },
+  "6223": {
+   "id": "6223",
+   "market": "TW",
+   "name": "旺矽",
+   "yahoo": "6223.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 97981309,
+   "mcap": 366940002205,
+   "groups": [
+    "semi-test-interface"
+   ]
+  },
+  "6239": {
+   "id": "6239",
+   "market": "TW",
+   "name": "力成",
+   "yahoo": "6239.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 759146634,
+   "mcap": 146135727045,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "6257": {
+   "id": "6257",
+   "market": "TW",
+   "name": "矽格",
+   "yahoo": "6257.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 483912325,
+   "mcap": 65812076200,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "6271": {
+   "id": "6271",
+   "market": "TW",
+   "name": "同欣電",
+   "yahoo": "6271.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 209058024,
+   "mcap": 42334249860,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "6274": {
+   "id": "6274",
+   "market": "TW",
+   "name": "台燿",
+   "yahoo": "6274.TWO",
+   "board": "O",
+   "industry": "電子零組件業",
+   "shares": 299460093,
+   "mcap": 172489013568,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "6415": {
+   "id": "6415",
+   "market": "TW",
+   "name": "矽力*-KY",
+   "yahoo": "6415.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 390362929,
+   "mcap": 129014948035,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "6435": {
+   "id": "6435",
+   "market": "TW",
+   "name": "大中",
+   "yahoo": "6435.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 37460300,
+   "mcap": 6461901750,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "6446": {
+   "id": "6446",
+   "market": "TW",
+   "name": "藥華藥",
+   "yahoo": "6446.TW",
+   "board": "L",
+   "industry": "生技醫療業",
+   "shares": 422442636,
+   "mcap": 517492229100,
+   "groups": [
+    "tw-22"
+   ]
+  },
+  "6488": {
+   "id": "6488",
+   "market": "TW",
+   "name": "環球晶",
+   "yahoo": "6488.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 528113725,
+   "mcap": 279372160525,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "6505": {
+   "id": "6505",
+   "market": "TW",
+   "name": "台塑化",
+   "yahoo": "6505.TW",
+   "board": "L",
+   "industry": "油電燃氣業",
+   "shares": 9525959652,
+   "mcap": 688726882840,
+   "groups": [
+    "tw-23"
+   ]
+  },
+  "6508": {
+   "id": "6508",
+   "market": "TW",
+   "name": "惠光",
+   "yahoo": "6508.TWO",
+   "board": "O",
+   "industry": "農業科技",
+   "shares": 86538864,
+   "mcap": 2202414089,
+   "groups": [
+    "tw-33"
+   ]
+  },
+  "6510": {
+   "id": "6510",
+   "market": "TW",
+   "name": "精測",
+   "yahoo": "6510.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 32929138,
+   "mcap": 66352213070,
+   "groups": [
+    "semi-test-interface"
+   ]
+  },
+  "6515": {
+   "id": "6515",
+   "market": "TW",
+   "name": "穎崴",
+   "yahoo": "6515.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 36478653,
+   "mcap": 113266217565,
+   "groups": [
+    "semi-test-interface"
+   ]
+  },
+  "6526": {
+   "id": "6526",
+   "market": "TW",
+   "name": "達發",
+   "yahoo": "6526.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 167505554,
+   "mcap": 128141748810,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "6531": {
+   "id": "6531",
+   "market": "TW",
+   "name": "愛普*",
+   "yahoo": "6531.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 177991387,
+   "mcap": 78316210280,
+   "groups": [
+    "semi-ip-asic"
+   ]
+  },
+  "6533": {
+   "id": "6533",
+   "market": "TW",
+   "name": "晶心科",
+   "yahoo": "6533.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 57450911,
+   "mcap": 14046747740,
+   "groups": [
+    "semi-ip-asic"
+   ]
+  },
+  "6578": {
+   "id": "6578",
+   "market": "TW",
+   "name": "達邦蛋白",
+   "yahoo": "6578.TWO",
+   "board": "O",
+   "industry": "農業科技",
+   "shares": 71941901,
+   "mcap": 1086322705,
+   "groups": [
+    "tw-33"
+   ]
+  },
+  "6643": {
+   "id": "6643",
+   "market": "TW",
+   "name": "M31",
+   "yahoo": "6643.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 42613160,
+   "mcap": 14190182280,
+   "groups": [
+    "semi-ip-asic"
+   ]
+  },
+  "6669": {
+   "id": "6669",
+   "market": "TW",
+   "name": "緯穎",
+   "yahoo": "6669.TW",
+   "board": "L",
+   "industry": "電腦及週邊設備業",
+   "shares": 584025499,
+   "mcap": 934440798400,
+   "groups": [
+    "tw-25"
+   ]
+  },
+  "6670": {
+   "id": "6670",
+   "market": "TW",
+   "name": "復盛應用",
+   "yahoo": "6670.TW",
+   "board": "L",
+   "industry": "運動休閒",
+   "shares": 139386973,
+   "mcap": 40700996116,
+   "groups": [
+    "tw-37"
+   ]
+  },
+  "6691": {
+   "id": "6691",
+   "market": "TW",
+   "name": "洋基工程",
+   "yahoo": "6691.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 133546930,
+   "mcap": 73317264570,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "6770": {
+   "id": "6770",
+   "market": "TW",
+   "name": "力積電",
+   "yahoo": "6770.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 4719067104,
+   "mcap": 223683780730,
+   "groups": [
+    "semi-foundry"
+   ]
+  },
+  "6803": {
+   "id": "6803",
+   "market": "TW",
+   "name": "崑鼎",
+   "yahoo": "6803.TWO",
+   "board": "O",
+   "industry": "綠能環保",
+   "shares": 72794385,
+   "mcap": 17943815903,
+   "groups": [
+    "tw-35"
+   ]
+  },
+  "6830": {
+   "id": "6830",
+   "market": "TW",
+   "name": "汎銓",
+   "yahoo": "6830.TW",
+   "board": "L",
+   "industry": "其他電子業",
+   "shares": 54413615,
+   "mcap": 18446215485,
+   "groups": [
+    "semi-test-interface"
+   ]
+  },
+  "6919": {
+   "id": "6919",
+   "market": "TW",
+   "name": "康霈*",
+   "yahoo": "6919.TW",
+   "board": "L",
+   "industry": "生技醫療業",
+   "shares": 1560448860,
+   "mcap": 133262332644,
+   "groups": [
+    "tw-22"
+   ]
+  },
+  "6944": {
+   "id": "6944",
+   "market": "TW",
+   "name": "兆聯實業",
+   "yahoo": "6944.TW",
+   "board": "L",
+   "industry": "綠能環保",
+   "shares": 99694286,
+   "mcap": 58321157310,
+   "groups": [
+    "tw-35"
+   ]
+  },
+  "6949": {
+   "id": "6949",
+   "market": "TW",
+   "name": "沛爾*-創",
+   "yahoo": "6949.TW",
+   "board": "L",
+   "industry": "生技醫療業",
+   "shares": 1315601000,
+   "mcap": 62030587150,
+   "groups": [
+    "tw-22"
+   ]
+  },
+  "7610": {
+   "id": "7610",
+   "market": "TW",
+   "name": "聯友金屬-創",
+   "yahoo": "7610.TW",
+   "board": "L",
+   "industry": "綠能環保",
+   "shares": 58813399,
+   "mcap": 44698183240,
+   "groups": [
+    "tw-35"
+   ]
+  },
+  "7722": {
+   "id": "7722",
+   "market": "TW",
+   "name": "LINEPAY",
+   "yahoo": "7722.TW",
+   "board": "L",
+   "industry": "數位雲端",
+   "shares": 71615900,
+   "mcap": 14466411800,
+   "groups": [
+    "tw-36"
+   ]
+  },
+  "7734": {
+   "id": "7734",
+   "market": "TW",
+   "name": "印能科技",
+   "yahoo": "7734.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 112000000,
+   "mcap": 184800000000,
+   "groups": [
+    "semi-equipment"
+   ]
+  },
+  "7765": {
+   "id": "7765",
+   "market": "TW",
+   "name": "中華資安",
+   "yahoo": "7765.TW",
+   "board": "L",
+   "industry": "數位雲端",
+   "shares": 40681000,
+   "mcap": 20991396000,
+   "groups": [
+    "tw-36"
+   ]
+  },
+  "7786": {
+   "id": "7786",
+   "market": "TW",
+   "name": "東方風能",
+   "yahoo": "7786.TW",
+   "board": "L",
+   "industry": "綠能環保",
+   "shares": 175953944,
+   "mcap": 17243486512,
+   "groups": [
+    "tw-35"
+   ]
+  },
+  "7799": {
+   "id": "7799",
+   "market": "TW",
+   "name": "禾榮科",
+   "yahoo": "7799.TW",
+   "board": "L",
+   "industry": "生技醫療業",
+   "shares": 159738500,
+   "mcap": 78990688250,
+   "groups": [
+    "tw-22"
+   ]
+  },
+  "7805": {
+   "id": "7805",
+   "market": "TW",
+   "name": "威聯通",
+   "yahoo": "7805.TWO",
+   "board": "O",
+   "industry": "數位雲端",
+   "shares": 39750122,
+   "mcap": 14349794042,
+   "groups": [
+    "tw-36"
+   ]
+  },
+  "8016": {
+   "id": "8016",
+   "market": "TW",
+   "name": "矽創",
+   "yahoo": "8016.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 120136876,
+   "mcap": 30274492752,
+   "groups": [
+    "semi-fabless"
+   ]
+  },
+  "8028": {
+   "id": "8028",
+   "market": "TW",
+   "name": "昇陽半導體",
+   "yahoo": "8028.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 183550260,
+   "mcap": 25788811530,
+   "groups": [
+    "semi-materials"
+   ]
+  },
+  "8046": {
+   "id": "8046",
+   "market": "TW",
+   "name": "南電",
+   "yahoo": "8046.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 646165487,
+   "mcap": 326313570935,
+   "groups": [
+    "semi-substrate"
+   ]
+  },
+  "8069": {
+   "id": "8069",
+   "market": "TW",
+   "name": "元太",
+   "yahoo": "8069.TWO",
+   "board": "O",
+   "industry": "光電業",
+   "shares": 1155193105,
+   "mcap": 158839051938,
+   "groups": [
+    "tw-26"
+   ]
+  },
+  "8086": {
+   "id": "8086",
+   "market": "TW",
+   "name": "宏捷科",
+   "yahoo": "8086.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 196516123,
+   "mcap": 16075018861,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "8099": {
+   "id": "8099",
+   "market": "TW",
+   "name": "大世科",
+   "yahoo": "8099.TWO",
+   "board": "O",
+   "industry": "資訊服務業",
+   "shares": 100072800,
+   "mcap": 17862994800,
+   "groups": [
+    "tw-30"
+   ]
+  },
+  "8112": {
+   "id": "8112",
+   "market": "TW",
+   "name": "至上",
+   "yahoo": "8112.TW",
+   "board": "L",
+   "industry": "電子通路業",
+   "shares": 565882985,
+   "mcap": 43686166442,
+   "groups": [
+    "tw-29",
+    "semi-distribution"
+   ]
+  },
+  "8150": {
+   "id": "8150",
+   "market": "TW",
+   "name": "南茂",
+   "yahoo": "8150.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 704523126,
+   "mcap": 44807670814,
+   "groups": [
+    "semi-osat"
+   ]
+  },
+  "8255": {
+   "id": "8255",
+   "market": "TW",
+   "name": "朋程",
+   "yahoo": "8255.TWO",
+   "board": "O",
+   "industry": "電機機械",
+   "shares": 101979041,
+   "mcap": 11064725949,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "8261": {
+   "id": "8261",
+   "market": "TW",
+   "name": "富鼎",
+   "yahoo": "8261.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 118878393,
+   "mcap": 11566867639,
+   "groups": [
+    "semi-compound-power"
+   ]
+  },
+  "8299": {
+   "id": "8299",
+   "market": "TW",
+   "name": "群聯",
+   "yahoo": "8299.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 221439247,
+   "mcap": 333266066735,
+   "groups": [
+    "semi-memory"
+   ]
+  },
+  "8415": {
+   "id": "8415",
+   "market": "TW",
+   "name": "大國鋼",
+   "yahoo": "8415.TWO",
+   "board": "O",
+   "industry": "鋼鐵工業",
+   "shares": 1031500000,
+   "mcap": 53844300000,
+   "groups": [
+    "tw-10"
+   ]
+  },
+  "8422": {
+   "id": "8422",
+   "market": "TW",
+   "name": "可寧衛*",
+   "yahoo": "8422.TW",
+   "board": "L",
+   "industry": "綠能環保",
+   "shares": 1359643306,
+   "mcap": 31611706865,
+   "groups": [
+    "tw-35"
+   ]
+  },
+  "8454": {
+   "id": "8454",
+   "market": "TW",
+   "name": "富邦媒",
+   "yahoo": "8454.TW",
+   "board": "L",
+   "industry": "數位雲端",
+   "shares": 264975275,
+   "mcap": 59619436875,
+   "groups": [
+    "tw-36"
+   ]
+  },
+  "8464": {
+   "id": "8464",
+   "market": "TW",
+   "name": "億豐",
+   "yahoo": "8464.TW",
+   "board": "L",
+   "industry": "居家生活",
+   "shares": 293020200,
+   "mcap": 102557070000,
+   "groups": [
+    "tw-38"
+   ]
+  },
+  "8908": {
+   "id": "8908",
+   "market": "TW",
+   "name": "欣雄",
+   "yahoo": "8908.TW",
+   "board": "L",
+   "industry": "油電燃氣業",
+   "shares": 324764524,
+   "mcap": 12535910626,
+   "groups": [
+    "tw-23"
+   ]
+  },
+  "8926": {
+   "id": "8926",
+   "market": "TW",
+   "name": "台汽電",
+   "yahoo": "8926.TW",
+   "board": "L",
+   "industry": "油電燃氣業",
+   "shares": 830282000,
+   "mcap": 45416425400,
+   "groups": [
+    "tw-23"
+   ]
+  },
+  "8932": {
+   "id": "8932",
+   "market": "TW",
+   "name": "智通*",
+   "yahoo": "8932.TWO",
+   "board": "O",
+   "industry": "數位雲端",
+   "shares": 426013152,
+   "mcap": 13099904424,
+   "groups": [
+    "tw-36"
+   ]
+  },
+  "8996": {
+   "id": "8996",
+   "market": "TW",
+   "name": "高力",
+   "yahoo": "8996.TW",
+   "board": "L",
+   "industry": "電機機械",
+   "shares": 93627273,
+   "mcap": 127333091280,
+   "groups": [
+    "tw-05"
+   ]
+  },
+  "9904": {
+   "id": "9904",
+   "market": "TW",
+   "name": "寶成",
+   "yahoo": "9904.TW",
+   "board": "L",
+   "industry": "運動休閒",
+   "shares": 2946787213,
+   "mcap": 70870232473,
+   "groups": [
+    "tw-37"
+   ]
+  },
+  "9908": {
+   "id": "9908",
+   "market": "TW",
+   "name": "大台北",
+   "yahoo": "9908.TW",
+   "board": "L",
+   "industry": "油電燃氣業",
+   "shares": 516358000,
+   "mcap": 14690385100,
+   "groups": [
+    "tw-23"
+   ]
+  },
+  "9910": {
+   "id": "9910",
+   "market": "TW",
+   "name": "豐泰",
+   "yahoo": "9910.TW",
+   "board": "L",
+   "industry": "運動休閒",
+   "shares": 987482831,
+   "mcap": 56681514499,
+   "groups": [
+    "tw-37"
+   ]
+  },
+  "9911": {
+   "id": "9911",
+   "market": "TW",
+   "name": "櫻花",
+   "yahoo": "9911.TW",
+   "board": "L",
+   "industry": "居家生活",
+   "shares": 222332287,
+   "mcap": 17408618072,
+   "groups": [
+    "tw-38"
+   ]
+  },
+  "9917": {
+   "id": "9917",
+   "market": "TW",
+   "name": "中保科",
+   "yahoo": "9917.TW",
+   "board": "L",
+   "industry": "其他",
+   "shares": 473756948,
+   "mcap": 49981358014,
+   "groups": [
+    "tw-20"
+   ]
+  },
+  "9921": {
+   "id": "9921",
+   "market": "TW",
+   "name": "巨大",
+   "yahoo": "9921.TW",
+   "board": "L",
+   "industry": "運動休閒",
+   "shares": 392065395,
+   "mcap": 36579701354,
+   "groups": [
+    "tw-37"
+   ]
+  },
+  "9924": {
+   "id": "9924",
+   "market": "TW",
+   "name": "福興",
+   "yahoo": "9924.TW",
+   "board": "L",
+   "industry": "居家生活",
+   "shares": 150761736,
+   "mcap": 5653565100,
+   "groups": [
+    "tw-38"
+   ]
+  },
+  "9933": {
+   "id": "9933",
+   "market": "TW",
+   "name": "中鼎",
+   "yahoo": "9933.TW",
+   "board": "L",
+   "industry": "其他",
+   "shares": 961796204,
+   "mcap": 54726204008,
+   "groups": [
+    "tw-20"
+   ]
+  },
+  "9937": {
+   "id": "9937",
+   "market": "TW",
+   "name": "全國",
+   "yahoo": "9937.TW",
+   "board": "L",
+   "industry": "油電燃氣業",
+   "shares": 309043000,
+   "mcap": 16286566100,
+   "groups": [
+    "tw-23"
+   ]
+  },
+  "9941": {
+   "id": "9941",
+   "market": "TW",
+   "name": "裕融",
+   "yahoo": "9941.TW",
+   "board": "L",
+   "industry": "其他",
+   "shares": 587149073,
+   "mcap": 39808707149,
+   "groups": [
+    "tw-20"
+   ]
+  },
+  "9945": {
+   "id": "9945",
+   "market": "TW",
+   "name": "潤泰新",
+   "yahoo": "9945.TW",
+   "board": "L",
+   "industry": "其他",
+   "shares": 2844225086,
+   "mcap": 71105627150,
+   "groups": [
+    "tw-20"
+   ]
+  },
+  "AAPL": {
+   "id": "AAPL",
+   "market": "US",
+   "name": "蘋果",
+   "nameEn": "Apple Inc.",
+   "yahoo": "AAPL",
+   "mcap": 4908390023168,
+   "groups": [
+    "us-mega"
+   ]
+  },
+  "GOOGL": {
+   "id": "GOOGL",
+   "market": "US",
+   "name": "Alphabet（Google）",
+   "nameEn": "Alphabet Inc.",
+   "yahoo": "GOOGL",
+   "mcap": 3472931946496,
+   "groups": [
+    "us-mega"
+   ]
+  },
+  "NVDA": {
+   "id": "NVDA",
+   "market": "US",
+   "name": "輝達",
+   "nameEn": "NVIDIA Corporation",
+   "yahoo": "NVDA",
+   "mcap": 3389279961088,
+   "groups": [
+    "us-mega",
+    "us-semi"
+   ]
+  },
+  "MSFT": {
+   "id": "MSFT",
+   "market": "US",
+   "name": "微軟",
+   "nameEn": "Microsoft Corporation",
+   "yahoo": "MSFT",
+   "mcap": 3357753737216,
+   "groups": [
+    "us-mega"
+   ]
+  },
+  "AMZN": {
+   "id": "AMZN",
+   "market": "US",
+   "name": "亞馬遜",
+   "nameEn": "Amazon.com, Inc.",
+   "yahoo": "AMZN",
+   "mcap": 2858777575424,
+   "groups": [
+    "us-mega"
+   ]
+  },
+  "META": {
+   "id": "META",
+   "market": "US",
+   "name": "Meta",
+   "nameEn": "Meta Platforms, Inc.",
+   "yahoo": "META",
+   "mcap": 1821219618816,
+   "groups": [
+    "us-mega"
+   ]
+  },
+  "TSLA": {
+   "id": "TSLA",
+   "market": "US",
+   "name": "特斯拉",
+   "nameEn": "Tesla, Inc.",
+   "yahoo": "TSLA",
+   "mcap": 1554738315264,
+   "groups": [
+    "us-mega"
+   ]
+  },
+  "AVGO": {
+   "id": "AVGO",
+   "market": "US",
+   "name": "博通",
+   "nameEn": "Broadcom Inc.",
+   "yahoo": "AVGO",
+   "mcap": 1870773878784,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "TSM": {
+   "id": "TSM",
+   "market": "US",
+   "name": "台積電 ADR",
+   "nameEn": "Taiwan Semiconductor Manufactur",
+   "yahoo": "TSM",
+   "mcap": 1841509040128,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "MU": {
+   "id": "MU",
+   "market": "US",
+   "name": "美光",
+   "nameEn": "Micron Technology, Inc.",
+   "yahoo": "MU",
+   "mcap": 911726346240,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "AMD": {
+   "id": "AMD",
+   "market": "US",
+   "name": "超微",
+   "nameEn": "Advanced Micro Devices, Inc.",
+   "yahoo": "AMD",
+   "mcap": 848783867904,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "ASML": {
+   "id": "ASML",
+   "market": "US",
+   "name": "艾司摩爾",
+   "nameEn": "ASML Holding N.V. - New York Re",
+   "yahoo": "ASML",
+   "mcap": 552854749184,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "INTC": {
+   "id": "INTC",
+   "market": "US",
+   "name": "英特爾",
+   "nameEn": "Intel Corporation",
+   "yahoo": "INTC",
+   "mcap": 312521981952,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "TXN": {
+   "id": "TXN",
+   "market": "US",
+   "name": "德州儀器",
+   "nameEn": "Texas Instruments Incorporated",
+   "yahoo": "TXN",
+   "mcap": 274039701504,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "AMAT": {
+   "id": "AMAT",
+   "market": "US",
+   "name": "應用材料",
+   "nameEn": "Applied Materials, Inc.",
+   "yahoo": "AMAT",
+   "mcap": 258382495744,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "LRCX": {
+   "id": "LRCX",
+   "market": "US",
+   "name": "科林研發",
+   "nameEn": "Lam Research Corporation",
+   "yahoo": "LRCX",
+   "mcap": 246311518208,
+   "groups": [
+    "us-semi"
+   ]
+  },
+  "PLTR": {
+   "id": "PLTR",
+   "market": "US",
+   "name": "Palantir",
+   "nameEn": "Palantir Technologies Inc.",
+   "yahoo": "PLTR",
+   "mcap": 492163956736,
+   "groups": [
+    "us-software"
+   ]
+  },
+  "PANW": {
+   "id": "PANW",
+   "market": "US",
+   "name": "Palo Alto Networks",
+   "nameEn": "Palo Alto Networks, Inc.",
+   "yahoo": "PANW",
+   "mcap": 400196468736,
+   "groups": [
+    "us-software"
+   ]
+  },
+  "ORCL": {
+   "id": "ORCL",
+   "market": "US",
+   "name": "甲骨文",
+   "nameEn": "Oracle Corporation",
+   "yahoo": "ORCL",
+   "mcap": 378177781760,
+   "groups": [
+    "us-software"
+   ]
+  },
+  "CRWD": {
+   "id": "CRWD",
+   "market": "US",
+   "name": "CrowdStrike",
+   "nameEn": "CrowdStrike Holdings, Inc.",
+   "yahoo": "CRWD",
+   "mcap": 262946406400,
+   "groups": [
+    "us-software"
+   ]
+  },
+  "IBM": {
+   "id": "IBM",
+   "market": "US",
+   "name": "IBM",
+   "nameEn": "International Business Machines",
+   "yahoo": "IBM",
+   "mcap": 261401509888,
+   "groups": [
+    "us-software"
+   ]
+  },
+  "CSCO": {
+   "id": "CSCO",
+   "market": "US",
+   "name": "思科",
+   "nameEn": "Cisco Systems, Inc.",
+   "yahoo": "CSCO",
+   "mcap": 516342448128,
+   "groups": [
+    "us-infra"
+   ]
+  },
+  "ANET": {
+   "id": "ANET",
+   "market": "US",
+   "name": "Arista",
+   "nameEn": "Arista Networks, Inc.",
+   "yahoo": "ANET",
+   "mcap": 285781622784,
+   "groups": [
+    "us-infra"
+   ]
+  },
+  "DELL": {
+   "id": "DELL",
+   "market": "US",
+   "name": "戴爾",
+   "nameEn": "Dell Technologies Inc.",
+   "yahoo": "DELL",
+   "mcap": 220886269952,
+   "groups": [
+    "us-infra"
+   ]
+  },
+  "GLW": {
+   "id": "GLW",
+   "market": "US",
+   "name": "康寧",
+   "nameEn": "Corning Incorporated",
+   "yahoo": "GLW",
+   "mcap": 96149594112,
+   "groups": [
+    "us-infra"
+   ]
+  },
+  "VRT": {
+   "id": "VRT",
+   "market": "US",
+   "name": "Vertiv",
+   "nameEn": "Vertiv Holdings, LLC",
+   "yahoo": "VRT",
+   "mcap": 73858441216,
+   "groups": [
+    "us-infra"
+   ]
+  },
+  "BRK-B": {
+   "id": "BRK-B",
+   "market": "US",
+   "name": "波克夏",
+   "nameEn": "Berkshire Hathaway Inc. New",
+   "yahoo": "BRK-B",
+   "mcap": 1224084291584,
+   "groups": [
+    "us-fin"
+   ]
+  },
+  "JPM": {
+   "id": "JPM",
+   "market": "US",
+   "name": "摩根大通",
+   "nameEn": "JP Morgan Chase & Co.",
+   "yahoo": "JPM",
+   "mcap": 807916142592,
+   "groups": [
+    "us-fin"
+   ]
+  },
+  "V": {
+   "id": "V",
+   "market": "US",
+   "name": "Visa",
+   "nameEn": "Visa Inc.",
+   "yahoo": "V",
+   "mcap": 798311514112,
+   "groups": [
+    "us-fin"
+   ]
+  },
+  "MA": {
+   "id": "MA",
+   "market": "US",
+   "name": "萬事達卡",
+   "nameEn": "Mastercard Incorporated",
+   "yahoo": "MA",
+   "mcap": 570446118912,
+   "groups": [
+    "us-fin"
+   ]
+  },
+  "BAC": {
+   "id": "BAC",
+   "market": "US",
+   "name": "美國銀行",
+   "nameEn": "Bank of America Corporation",
+   "yahoo": "BAC",
+   "mcap": 321273757696,
+   "groups": [
+    "us-fin"
+   ]
+  },
+  "LLY": {
+   "id": "LLY",
+   "market": "US",
+   "name": "禮來",
+   "nameEn": "Eli Lilly and Company",
+   "yahoo": "LLY",
+   "mcap": 1171329646592,
+   "groups": [
+    "us-health"
+   ]
+  },
+  "JNJ": {
+   "id": "JNJ",
+   "market": "US",
+   "name": "嬌生",
+   "nameEn": "Johnson & Johnson",
+   "yahoo": "JNJ",
+   "mcap": 611721609216,
+   "groups": [
+    "us-health"
+   ]
+  },
+  "ABBV": {
+   "id": "ABBV",
+   "market": "US",
+   "name": "艾伯維",
+   "nameEn": "AbbVie Inc.",
+   "yahoo": "ABBV",
+   "mcap": 504071159808,
+   "groups": [
+    "us-health"
+   ]
+  },
+  "MRK": {
+   "id": "MRK",
+   "market": "US",
+   "name": "默克",
+   "nameEn": "Merck & Company, Inc.",
+   "yahoo": "MRK",
+   "mcap": 335322742784,
+   "groups": [
+    "us-health"
+   ]
+  },
+  "UNH": {
+   "id": "UNH",
+   "market": "US",
+   "name": "聯合健康",
+   "nameEn": "UnitedHealth Group Incorporated",
+   "yahoo": "UNH",
+   "mcap": 311170727936,
+   "groups": [
+    "us-health"
+   ]
+  },
+  "WMT": {
+   "id": "WMT",
+   "market": "US",
+   "name": "沃爾瑪",
+   "nameEn": "Walmart Inc.",
+   "yahoo": "WMT",
+   "mcap": 964311252992,
+   "groups": [
+    "us-consumer"
+   ]
+  },
+  "COST": {
+   "id": "COST",
+   "market": "US",
+   "name": "好市多",
+   "nameEn": "Costco Wholesale Corporation",
+   "yahoo": "COST",
+   "mcap": 461976829952,
+   "groups": [
+    "us-consumer"
+   ]
+  },
+  "PG": {
+   "id": "PG",
+   "market": "US",
+   "name": "寶僑",
+   "nameEn": "Procter & Gamble Company (The)",
+   "yahoo": "PG",
+   "mcap": 403943227392,
+   "groups": [
+    "us-consumer"
+   ]
+  },
+  "KO": {
+   "id": "KO",
+   "market": "US",
+   "name": "可口可樂",
+   "nameEn": "Coca-Cola Company (The)",
+   "yahoo": "KO",
+   "mcap": 401711628288,
+   "groups": [
+    "us-consumer"
+   ]
+  },
+  "HD": {
+   "id": "HD",
+   "market": "US",
+   "name": "家得寶",
+   "nameEn": "Home Depot, Inc. (The)",
+   "yahoo": "HD",
+   "mcap": 331486527488,
+   "groups": [
+    "us-consumer"
+   ]
+  },
+  "NFLX": {
+   "id": "NFLX",
+   "market": "US",
+   "name": "Netflix",
+   "nameEn": "Netflix, Inc.",
+   "yahoo": "NFLX",
+   "mcap": 252662235136,
+   "groups": [
+    "us-media"
+   ]
+  },
+  "DIS": {
+   "id": "DIS",
+   "market": "US",
+   "name": "迪士尼",
+   "nameEn": "Walt Disney Company (The)",
+   "yahoo": "DIS",
+   "mcap": 220540780544,
+   "groups": [
+    "us-media"
+   ]
+  },
+  "VZ": {
+   "id": "VZ",
+   "market": "US",
+   "name": "Verizon",
+   "nameEn": "Verizon Communications Inc.",
+   "yahoo": "VZ",
+   "mcap": 207685828608,
+   "groups": [
+    "us-media"
+   ]
+  },
+  "TMUS": {
+   "id": "TMUS",
+   "market": "US",
+   "name": "T-Mobile",
+   "nameEn": "T-Mobile US, Inc.",
+   "yahoo": "TMUS",
+   "mcap": 174737604608,
+   "groups": [
+    "us-media"
+   ]
+  },
+  "T": {
+   "id": "T",
+   "market": "US",
+   "name": "AT&T",
+   "nameEn": "AT&T Inc.",
+   "yahoo": "T",
+   "mcap": 159115509760,
+   "groups": [
+    "us-media"
+   ]
+  },
+  "GE": {
+   "id": "GE",
+   "market": "US",
+   "name": "奇異航太",
+   "nameEn": "GE Aerospace",
+   "yahoo": "GE",
+   "mcap": 350760992768,
+   "groups": [
+    "us-industrial"
+   ]
+  },
+  "RTX": {
+   "id": "RTX",
+   "market": "US",
+   "name": "雷神技術",
+   "nameEn": "RTX Corporation",
+   "yahoo": "RTX",
+   "mcap": 272182149120,
+   "groups": [
+    "us-industrial"
+   ]
+  },
+  "CAT": {
+   "id": "CAT",
+   "market": "US",
+   "name": "開拓重工",
+   "nameEn": "Caterpillar, Inc.",
+   "yahoo": "CAT",
+   "mcap": 261336596480,
+   "groups": [
+    "us-industrial"
+   ]
+  },
+  "DE": {
+   "id": "DE",
+   "market": "US",
+   "name": "強鹿",
+   "nameEn": "Deere & Company",
+   "yahoo": "DE",
+   "mcap": 167897595904,
+   "groups": [
+    "us-industrial"
+   ]
+  },
+  "UNP": {
+   "id": "UNP",
+   "market": "US",
+   "name": "聯合太平洋",
+   "nameEn": "Union Pacific Corporation",
+   "yahoo": "UNP",
+   "mcap": 167531085824,
+   "groups": [
+    "us-industrial"
+   ]
+  },
+  "XOM": {
+   "id": "XOM",
+   "market": "US",
+   "name": "埃克森美孚",
+   "nameEn": "ExxonMobil Holdings Corporation",
+   "yahoo": "XOM",
+   "mcap": 629464825856,
+   "groups": [
+    "us-energy"
+   ]
+  },
+  "CVX": {
+   "id": "CVX",
+   "market": "US",
+   "name": "雪佛龍",
+   "nameEn": "Chevron Corporation",
+   "yahoo": "CVX",
+   "mcap": 391362969600,
+   "groups": [
+    "us-energy"
+   ]
+  },
+  "NEE": {
+   "id": "NEE",
+   "market": "US",
+   "name": "NextEra Energy",
+   "nameEn": "NextEra Energy, Inc.",
+   "yahoo": "NEE",
+   "mcap": 172482445312,
+   "groups": [
+    "us-energy"
+   ]
+  },
+  "COP": {
+   "id": "COP",
+   "market": "US",
+   "name": "康菲石油",
+   "nameEn": "ConocoPhillips",
+   "yahoo": "COP",
+   "mcap": 153478922240,
+   "groups": [
+    "us-energy"
+   ]
+  },
+  "SO": {
+   "id": "SO",
+   "market": "US",
+   "name": "南方電力",
+   "nameEn": "Southern Company (The)",
+   "yahoo": "SO",
+   "mcap": 106855874560,
+   "groups": [
+    "us-energy"
+   ]
+  }
+ },
+ "twIndustries": [
+  {
+   "id": "tw-24",
+   "name": "半導體業",
+   "total": 209,
+   "mcapSum": 75085569538451,
+   "members": [
+    "2330",
+    "2454",
+    "3711",
+    "2303",
+    "2408"
+   ]
+  },
+  {
+   "id": "tw-28",
+   "name": "電子零組件業",
+   "total": 209,
+   "mcapSum": 11349456019964,
+   "members": [
+    "2308",
+    "2383",
+    "3037",
+    "3653",
+    "2327"
+   ]
+  },
+  {
+   "id": "tw-17",
+   "name": "金融保險業",
+   "total": 40,
+   "mcapSum": 10991659369091,
+   "members": [
+    "2881",
+    "2882",
+    "2891",
+    "2885",
+    "2887"
+   ]
+  },
+  {
+   "id": "tw-25",
+   "name": "電腦及週邊設備業",
+   "total": 110,
+   "mcapSum": 7240686819494,
+   "members": [
+    "2382",
+    "3017",
+    "6669",
+    "2395",
+    "2357"
+   ]
+  },
+  {
+   "id": "tw-31",
+   "name": "其他電子業",
+   "total": 95,
+   "mcapSum": 5337067711213,
+   "members": [
+    "2317",
+    "2360",
+    "3665",
+    "2404",
+    "6139"
+   ]
+  },
+  {
+   "id": "tw-27",
+   "name": "通信網路業",
+   "total": 92,
+   "mcapSum": 4330427425766,
+   "members": [
+    "2412",
+    "2345",
+    "3045",
+    "4904",
+    "3081"
+   ]
+  },
+  {
+   "id": "tw-03",
+   "name": "塑膠工業",
+   "total": 24,
+   "mcapSum": 2401059528169,
+   "members": [
+    "1303",
+    "1301",
+    "1326",
+    "1314",
+    "1312"
+   ]
+  },
+  {
+   "id": "tw-26",
+   "name": "光電業",
+   "total": 116,
+   "mcapSum": 2050475622041,
+   "members": [
+    "3008",
+    "3481",
+    "2409",
+    "8069",
+    "3406"
+   ]
+  },
+  {
+   "id": "tw-15",
+   "name": "航運業",
+   "total": 34,
+   "mcapSum": 2042959741119,
+   "members": [
+    "2603",
+    "2615",
+    "2618",
+    "2609",
+    "2633"
+   ]
+  },
+  {
+   "id": "tw-05",
+   "name": "電機機械",
+   "total": 101,
+   "mcapSum": 1705951242137,
+   "members": [
+    "1519",
+    "1590",
+    "1504",
+    "8996",
+    "2049"
+   ]
+  },
+  {
+   "id": "tw-22",
+   "name": "生技醫療業",
+   "total": 156,
+   "mcapSum": 1662760990875,
+   "members": [
+    "6446",
+    "6919",
+    "7799",
+    "6949",
+    "1795"
+   ]
+  },
+  {
+   "id": "tw-14",
+   "name": "建材營造",
+   "total": 88,
+   "mcapSum": 915509968845,
+   "members": [
+    "2542",
+    "2597",
+    "5522",
+    "2923",
+    "2540"
+   ]
+  },
+  {
+   "id": "tw-20",
+   "name": "其他",
+   "total": 91,
+   "mcapSum": 890827143985,
+   "members": [
+    "5871",
+    "9945",
+    "9933",
+    "9917",
+    "9941"
+   ]
+  },
+  {
+   "id": "tw-29",
+   "name": "電子通路業",
+   "total": 37,
+   "mcapSum": 862181092959,
+   "members": [
+    "3036",
+    "3702",
+    "2347",
+    "5434",
+    "8112"
+   ]
+  },
+  {
+   "id": "tw-10",
+   "name": "鋼鐵工業",
+   "total": 47,
+   "mcapSum": 843699594353,
+   "members": [
+    "2002",
+    "2027",
+    "2006",
+    "8415",
+    "2015"
+   ]
+  },
+  {
+   "id": "tw-23",
+   "name": "油電燃氣業",
+   "total": 12,
+   "mcapSum": 817181878337,
+   "members": [
+    "6505",
+    "8926",
+    "9937",
+    "9908",
+    "8908"
+   ]
+  },
+  {
+   "id": "tw-02",
+   "name": "食品工業",
+   "total": 34,
+   "mcapSum": 786641157029,
+   "members": [
+    "1216",
+    "1229",
+    "1210",
+    "1215",
+    "1232"
+   ]
+  },
+  {
+   "id": "tw-12",
+   "name": "汽車工業",
+   "total": 44,
+   "mcapSum": 688246511576,
+   "members": [
+    "2207",
+    "2258",
+    "2206",
+    "1319",
+    "2204"
+   ]
+  },
+  {
+   "id": "tw-04",
+   "name": "紡織纖維",
+   "total": 52,
+   "mcapSum": 524105557810,
+   "members": [
+    "1402",
+    "1476",
+    "1477",
+    "1409",
+    "1434"
+   ]
+  },
+  {
+   "id": "tw-21",
+   "name": "化學工業",
+   "total": 42,
+   "mcapSum": 483433866555,
+   "members": [
+    "1717",
+    "1773",
+    "1722",
+    "4766",
+    "4763"
+   ]
+  },
+  {
+   "id": "tw-37",
+   "name": "運動休閒",
+   "total": 26,
+   "mcapSum": 398770432431,
+   "members": [
+    "9904",
+    "9910",
+    "6670",
+    "9921",
+    "1736"
+   ]
+  },
+  {
+   "id": "tw-18",
+   "name": "貿易百貨",
+   "total": 18,
+   "mcapSum": 339891356199,
+   "members": [
+    "2912",
+    "2915",
+    "2903",
+    "2905",
+    "2908"
+   ]
+  },
+  {
+   "id": "tw-35",
+   "name": "綠能環保",
+   "total": 45,
+   "mcapSum": 339752009791,
+   "members": [
+    "6944",
+    "7610",
+    "8422",
+    "6803",
+    "7786"
+   ]
+  },
+  {
+   "id": "tw-01",
+   "name": "水泥工業",
+   "total": 7,
+   "mcapSum": 335925167137,
+   "members": [
+    "1101",
+    "1102",
+    "1104",
+    "1103",
+    "1110"
+   ]
+  },
+  {
+   "id": "tw-30",
+   "name": "資訊服務業",
+   "total": 48,
+   "mcapSum": 297675564447,
+   "members": [
+    "6214",
+    "3029",
+    "2480",
+    "8099",
+    "3147"
+   ]
+  },
+  {
+   "id": "tw-32",
+   "name": "文化創意業",
+   "total": 25,
+   "mcapSum": 293993380900,
+   "members": [
+    "3293",
+    "5478",
+    "5263",
+    "6180",
+    "6101"
+   ]
+  },
+  {
+   "id": "tw-38",
+   "name": "居家生活",
+   "total": 36,
+   "mcapSum": 287918966809,
+   "members": [
+    "8464",
+    "5904",
+    "5903",
+    "9911",
+    "9924"
+   ]
+  },
+  {
+   "id": "tw-36",
+   "name": "數位雲端",
+   "total": 37,
+   "mcapSum": 244072666911,
+   "members": [
+    "8454",
+    "7765",
+    "7722",
+    "7805",
+    "8932"
+   ]
+  },
+  {
+   "id": "tw-06",
+   "name": "電器電纜",
+   "total": 17,
+   "mcapSum": 239609180551,
+   "members": [
+    "1605",
+    "1609",
+    "1608",
+    "1623",
+    "1612"
+   ]
+  },
+  {
+   "id": "tw-11",
+   "name": "橡膠工業",
+   "total": 11,
+   "mcapSum": 186494723780,
+   "members": [
+    "2105",
+    "2101",
+    "2103",
+    "2106",
+    "2108"
+   ]
+  },
+  {
+   "id": "tw-16",
+   "name": "觀光餐旅",
+   "total": 47,
+   "mcapSum": 184655795262,
+   "members": [
+    "2707",
+    "2727",
+    "2704",
+    "2731",
+    "2753"
+   ]
+  },
+  {
+   "id": "tw-08",
+   "name": "玻璃陶瓷",
+   "total": 5,
+   "mcapSum": 173046731149,
+   "members": [
+    "1802",
+    "1810",
+    "1809",
+    "1817",
+    "1806"
+   ]
+  },
+  {
+   "id": "tw-09",
+   "name": "造紙工業",
+   "total": 7,
+   "mcapSum": 103793658784,
+   "members": [
+    "1907",
+    "1904",
+    "1909",
+    "1903",
+    "1905"
+   ]
+  },
+  {
+   "id": "tw-33",
+   "name": "農業科技",
+   "total": 4,
+   "mcapSum": 6412125500,
+   "members": [
+    "1240",
+    "6508",
+    "6578",
+    "4171"
+   ]
+  }
+ ],
+ "semis": [
+  {
+   "id": "semi-foundry",
+   "name": "晶圓代工",
+   "desc": "替 IC 設計公司代工製造晶片",
+   "total": 5,
+   "members": [
+    "2330",
+    "2303",
+    "6770",
+    "5347",
+    "2342"
+   ]
+  },
+  {
+   "id": "semi-fabless",
+   "name": "IC 設計",
+   "desc": "只設計晶片、製造委外的公司",
+   "total": 20,
+   "members": [
+    "2454",
+    "5274",
+    "2379",
+    "3034",
+    "6415",
+    "6526",
+    "5269",
+    "2458",
+    "8016",
+    "3227"
+   ]
+  },
+  {
+   "id": "semi-ip-asic",
+   "name": "矽智財與 ASIC 設計服務",
+   "desc": "授權晶片設計模組（IP）或替客戶客製晶片",
+   "total": 7,
+   "members": [
+    "3443",
+    "3661",
+    "3529",
+    "6531",
+    "3035",
+    "6643",
+    "6533"
+   ]
+  },
+  {
+   "id": "semi-memory",
+   "name": "記憶體",
+   "desc": "DRAM／Flash 製造、控制晶片與模組",
+   "total": 13,
+   "members": [
+    "2408",
+    "2344",
+    "8299",
+    "2337",
+    "3260",
+    "2451",
+    "5289",
+    "3006",
+    "5351",
+    "4967"
+   ]
+  },
+  {
+   "id": "semi-osat",
+   "name": "封裝測試",
+   "desc": "晶片製造完成後的封裝與測試",
+   "total": 13,
+   "members": [
+    "3711",
+    "2449",
+    "6239",
+    "6147",
+    "3374",
+    "3264",
+    "6257",
+    "2441",
+    "8150",
+    "6271"
+   ]
+  },
+  {
+   "id": "semi-test-interface",
+   "name": "測試介面與檢測分析",
+   "desc": "探針卡、測試座與材料／故障分析實驗室",
+   "total": 6,
+   "members": [
+    "6223",
+    "6515",
+    "6510",
+    "6830",
+    "3587",
+    "3289"
+   ]
+  },
+  {
+   "id": "semi-equipment",
+   "name": "半導體設備與廠務",
+   "desc": "製程／封裝設備、無塵室與廠務工程",
+   "total": 17,
+   "members": [
+    "7734",
+    "2404",
+    "6139",
+    "6691",
+    "6187",
+    "6196",
+    "2464",
+    "2467",
+    "3563",
+    "3680"
+   ]
+  },
+  {
+   "id": "semi-materials",
+   "name": "矽晶圓與材料",
+   "desc": "矽晶圓、再生晶圓、特用化學品與耗材",
+   "total": 14,
+   "members": [
+    "6488",
+    "1560",
+    "5483",
+    "5434",
+    "3532",
+    "4749",
+    "1773",
+    "6182",
+    "8028",
+    "4772"
+   ]
+  },
+  {
+   "id": "semi-substrate",
+   "name": "載板與高階電路板",
+   "desc": "IC 載板、銅箔基板與伺服器用電路板",
+   "total": 11,
+   "members": [
+    "2383",
+    "3037",
+    "2368",
+    "4958",
+    "8046",
+    "3044",
+    "2313",
+    "3189",
+    "6274",
+    "6213"
+   ]
+  },
+  {
+   "id": "semi-compound-power",
+   "name": "化合物與功率半導體",
+   "desc": "砷化鎵／碳化矽／氮化鎵與功率元件",
+   "total": 11,
+   "members": [
+    "3105",
+    "2455",
+    "2481",
+    "4991",
+    "3707",
+    "5425",
+    "8086",
+    "8261",
+    "8255",
+    "6435"
+   ]
+  },
+  {
+   "id": "semi-distribution",
+   "name": "半導體通路",
+   "desc": "代理與經銷晶片的通路商",
+   "total": 10,
+   "members": [
+    "3036",
+    "3702",
+    "8112",
+    "3010",
+    "3033",
+    "3028",
+    "3048",
+    "3209",
+    "6189",
+    "2459"
+   ]
+  }
+ ],
+ "us": [
+  {
+   "id": "us-mega",
+   "name": "科技巨頭",
+   "total": 7,
+   "members": [
+    "AAPL",
+    "GOOGL",
+    "NVDA",
+    "MSFT",
+    "AMZN",
+    "META",
+    "TSLA"
+   ]
+  },
+  {
+   "id": "us-semi",
+   "name": "半導體",
+   "total": 15,
+   "members": [
+    "NVDA",
+    "AVGO",
+    "TSM",
+    "MU",
+    "AMD",
+    "ASML",
+    "INTC",
+    "TXN",
+    "AMAT",
+    "LRCX"
+   ]
+  },
+  {
+   "id": "us-software",
+   "name": "軟體與雲端",
+   "total": 10,
+   "members": [
+    "PLTR",
+    "PANW",
+    "ORCL",
+    "CRWD",
+    "IBM"
+   ]
+  },
+  {
+   "id": "us-infra",
+   "name": "網通與 AI 基礎設施",
+   "total": 7,
+   "members": [
+    "CSCO",
+    "ANET",
+    "DELL",
+    "GLW",
+    "VRT"
+   ]
+  },
+  {
+   "id": "us-fin",
+   "name": "金融",
+   "total": 8,
+   "members": [
+    "BRK-B",
+    "JPM",
+    "V",
+    "MA",
+    "BAC"
+   ]
+  },
+  {
+   "id": "us-health",
+   "name": "醫療保健",
+   "total": 8,
+   "members": [
+    "LLY",
+    "JNJ",
+    "ABBV",
+    "MRK",
+    "UNH"
+   ]
+  },
+  {
+   "id": "us-consumer",
+   "name": "消費與零售",
+   "total": 8,
+   "members": [
+    "WMT",
+    "COST",
+    "PG",
+    "KO",
+    "HD"
+   ]
+  },
+  {
+   "id": "us-media",
+   "name": "通訊與媒體",
+   "total": 6,
+   "members": [
+    "NFLX",
+    "DIS",
+    "VZ",
+    "TMUS",
+    "T"
+   ]
+  },
+  {
+   "id": "us-industrial",
+   "name": "工業與國防",
+   "total": 8,
+   "members": [
+    "GE",
+    "RTX",
+    "CAT",
+    "DE",
+    "UNP"
+   ]
+  },
+  {
+   "id": "us-energy",
+   "name": "能源與電力",
+   "total": 7,
+   "members": [
+    "XOM",
+    "CVX",
+    "NEE",
+    "COP",
+    "SO"
+   ]
+  }
+ ],
+ "indices": [
+  {
+   "id": "^TWII",
+   "name": "加權指數"
+  },
+  {
+   "id": "^GSPC",
+   "name": "S&P 500"
+  },
+  {
+   "id": "^IXIC",
+   "name": "那斯達克"
+  },
+  {
+   "id": "^SOX",
+   "name": "費城半導體"
+  },
+  {
+   "id": "^DJI",
+   "name": "道瓊工業"
+  },
+  {
+   "id": "^VIX",
+   "name": "VIX 恐慌指數"
+  },
+  {
+   "id": "^TNX",
+   "name": "美 10 年期殖利率",
+   "unit": "%"
+  },
+  {
+   "id": "TWD=X",
+   "name": "美元兌台幣"
+  },
+  {
+   "id": "CL=F",
+   "name": "西德州原油"
+  },
+  {
+   "id": "GC=F",
+   "name": "黃金"
+  }
+ ]
+}

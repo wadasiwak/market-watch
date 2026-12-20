@@ -1,0 +1,41 @@
+{
+ "id": "ABBV",
+ "name": "艾伯維",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "艾伯維第三季營收年增10%，新藥 Skyrizi 與 Rinvoq 接棒成長",
+   "stance": "偏多",
+   "stanceReason": "新藥成長強勁、全年獲利財測上調，已足以抵銷 Humira 衰退；但第四季財測偏保守，需持續觀察。",
+   "business": "艾伯維是美國大型生技製藥公司，主要賣免疫、神經科學、腫瘤與醫美藥品。最大宗收入來自治療自體免疫疾病的 Skyrizi、Rinvoq，以及逐年衰退的老藥 Humira，主要市場在美國。",
+   "latest": "2026 年第 3 季營收 174.04 億美元，年增 10.3%。調整後每股盈餘 3.82 美元（含每股 0.11 美元的研發併購相關費用）。Skyrizi 營收 57.76 億美元，年增 22.7%；Rinvoq 營收 27.06 億美元，年增 23.9%；Humira 年減 31.2% 至 6.83 億美元。公司把 2026 年調整後每股盈餘財測上調至 13.95 至 13.99 美元。",
+   "bull": [
+    "Skyrizi 與 Rinvoq 單季合計超過 84 億美元，兩者年增都超過 20%，已成為營收主力。",
+    "全年調整後每股盈餘財測上調，Skyrizi 克隆氏症皮下誘導療法也獲美國 FDA 核准。",
+    "Rinvoq 預計在白斑與圓形禿等新適應症（可使用的疾病類型）上市，有機會擴大使用範圍。"
+   ],
+   "bear": [
+    "Humira 仍在快速下滑，單季年減 31.2%，新藥成長必須持續才能補上缺口。",
+    "有媒體指出第四季每股盈餘財測低於分析師預期。",
+    "藥價政策與同類藥競爭，可能影響免疫領域的未來成長。"
+   ],
+   "watch": [
+    "第四季與全年財報，公司尚未公告確切日期。",
+    "Rinvoq 白斑、圓形禿等新適應症的美國上市進度。",
+    "公司對 2027 年的營收與獲利展望。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "SEC 8-K：AbbVie 2026 年第三季財報新聞稿（Exhibit 99.1）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    },
+    {
+     "title": "Morningstar／PR Newswire：AbbVie Reports Third-Quarter 2026 Financial Results",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261030cg85147/abbvie-reports-third-quarter-2026-financial-results"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

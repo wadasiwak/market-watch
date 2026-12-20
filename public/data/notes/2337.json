@@ -1,0 +1,44 @@
+{
+ "id": "2337",
+ "name": "旺宏",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Q3毛利率70.5%創高，11月營收年增逾兩倍",
+   "stance": "偏多",
+   "stanceReason": "記憶體合約價上漲帶動營收與毛利率大增；但成長主要靠漲價，新產能要到2027年下半年才放量，景氣反轉時波動大。",
+   "business": "旺宏是台灣少數的記憶體晶片廠，主要產品為NOR Flash（常用來存放開機程式的快閃記憶體）與NAND Flash（含eMMC，可大量存資料）。客戶涵蓋車用、工業、消費電子與網通等。",
+   "latest": "2026年11月營收79.80億元，月增-5.1%、年增226.5%，今年累計年增167.5%（交易所公告）。第三季合併營收242.37億元，季增27%、年增195%；毛利率70.5%（含約7.5億元存貨回轉利益），營益率53.4%；稅後純益109.51億元，單季EPS 5.52元（第二季3.91元），前三季累計EPS 10.34元。產品占比：NAND（含eMMC）47%、NOR 46%。",
+   "bull": [
+    "合約價調漲讓營收、毛利率同步創高，獲利體質比過去明顯改善。",
+    "產品結構轉向NAND與eMMC，公司表示新增投資集中在這兩項，未來產品組合更多元。"
+   ],
+   "bear": [
+    "目前成長主要來自價格調漲，若記憶體報價轉弱，獲利可能快速回落。",
+    "公司表示不再擴充NOR產能，新的3D eMMC與NAND產能要到2027年下半年才放量，短期供給有限。",
+    "11月營收較10月下滑5.1%，高檔是否持續仍需觀察。"
+   ],
+   "watch": [
+    "12月營收與第四季財報（公司尚未確認日期，預估落在2027年1月下旬）。",
+    "記憶體合約價在2027年第一季的走向。",
+    "3D eMMC與NAND擴產進度。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "優分析：〈旺宏法說〉Q3毛利率70.5% EPS 5.52元創新高",
+     "url": "https://uanalyze.com.tw/articles/6457657776"
+    },
+    {
+     "title": "科技新報：Macronix's third quarter financial report hit a record high",
+     "url": "https://finance.technews.tw/2026/10/27/macronixs-third-quarter-financial-report-hit-a-record-high/"
+    },
+    {
+     "title": "財報狗：旺宏Q3獲利首度破百億",
+     "url": "https://statementdog.com/news/17939"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

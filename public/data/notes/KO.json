@@ -1,0 +1,41 @@
+{
+ "id": "KO",
+ "name": "可口可樂",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "可口可樂第三季超預期並調高全年展望，北美銷量持平",
+   "stance": "偏多",
+   "stanceReason": "營收與獲利成長優於預期，公司調高全年展望；但北美銷量停滯、匯率有利是部分助力，因此不算一面倒。",
+   "business": "可口可樂主要把飲料濃縮液賣給全球各地的裝瓶廠，再由裝瓶廠製成飲料銷售，旗下有可口可樂、雪碧、芬達、Costa咖啡等品牌。主要市場分布在北美、歐非中東、拉丁美洲與亞太。",
+   "latest": "2026年第三季（10月27日公布）：淨營收134億美元，年增7%；有機營收（扣除匯率與併購影響）年增7%，其中濃縮液銷量增7%、價格與產品組合增1%。全球飲料銷量年增5%，北美持平。可比營業利益率32.9%，去年同期31.9%。可比每股盈餘（EPS）0.91美元，年增11%，其中含約2個百分點的匯率利多。公司調高全年展望，並表示2027年展望將在第四季財報時提供。",
+   "bull": [
+    "全球銷量年增5%，印度、中國、墨西哥、巴西領先，新興市場需求強。",
+    "可比營業利益率提升約1個百分點，顯示定價與成本控管有成效。",
+    "公司調高全年展望，可比EPS成長由原先的9%至10%上調為至少11%。"
+   ],
+   "bear": [
+    "北美銷量持平，水、運動飲料、咖啡與茶類下滑，被可口可樂本品牌成長抵銷。",
+    "第三季EPS成長中約2個百分點來自匯率，匯率若轉向，獲利成長會縮水。",
+    "歐非中東區在法國與英國的價值市占率下滑；全球運動飲料銷量下降3%。"
+   ],
+   "watch": [
+    "第四季財報與2027年全年展望（公司尚未公告確切日期）。",
+    "北美銷量能否由持平回到成長。",
+    "匯率變動對獲利的影響，以及第四季比去年少6個營業天的影響。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance（可口可樂官網）",
+     "url": "https://www.coca-colacompany.com/media-center/coca-cola-reports-third-quarter-2026-results"
+    },
+    {
+     "title": "Coca-Cola raises 2026 earnings outlook after Q3 revenue and profit exceed estimates（Finviz）",
+     "url": "https://finviz.com/news/408889/coca-cola-raises-2026-earnings-outlook-after-q3-revenue-and-profit-exceed-estimates"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

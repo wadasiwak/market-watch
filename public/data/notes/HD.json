@@ -1,0 +1,44 @@
+{
+ "id": "HD",
+ "name": "家得寶",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "家得寶第三季銷售成長 4.9%，上調全年營收展望",
+   "stance": "中性",
+   "stanceReason": "可比銷售轉為正成長且全年展望上調，但來客數仍下滑，成長主要靠客單價墊高，房市對需求的壓力仍在。",
+   "business": "家得寶是美國最大的居家修繕連鎖通路，賣建材、工具、家電與園藝用品。客人有一般屋主，也有水電、裝修等專業承包商。主要市場在美國，另有加拿大與墨西哥。",
+   "latest": "2026 會計年度第三季（截至 11 月 1 日）銷售額約 434 億美元，年增 4.9%。可比銷售（開業滿一年門市的銷售）年增 2.2%，去年同期僅 0.2%。來客交易數減少 0.5%，平均每筆消費增加 3% 到 93.09 美元。調整後每股盈餘 3.86 美元，去年同期 3.74 美元。公司預期全年銷售成長約 4.5%、可比銷售約 1.4%。",
+   "bull": [
+    "可比銷售由去年同期的 0.2% 升到 2.2%，顯示居家修繕需求在回溫，公司也上調全年銷售展望。",
+    "調整後每股盈餘年增，顯示在需求偏弱時仍守住獲利，專業承包商客群也有助於拉高單筆金額。"
+   ],
+   "bear": [
+    "來客交易數年減 0.5%，成長靠客單價墊高，若價格漲幅放緩，銷售可能受影響。",
+    "居家修繕與房市往來相關，若房貸利率居高、換屋意願低，大型整修案可能延後。",
+    "各來源對全年每股盈餘成長的說法基準不同，實際數字以公司公告為準。"
+   ],
+   "watch": [
+    "下一次財報（預估落在 2027 年 2 月下旬，公司尚未確認），看全年結果與新一年展望。",
+    "來客交易數是否由負轉正。",
+    "美國房貸利率與成屋交易量的走向。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Home Depot 第三季 2026 財報新聞稿（SEC 8-K）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000354950/000035495026000184/hd_exhibit991x11012026.htm"
+    },
+    {
+     "title": "Retail Insider：Home Depot reports 4.9% sales growth in third quarter, raises fiscal 2026 outlook",
+     "url": "https://retail-insider.com/retail-insider/2026/11/home-depot-reports-4-9-sales-growth-in-third-quarter-raises-fiscal-2026-outlook/"
+    },
+    {
+     "title": "Home Depot 公司 IR 新聞稿",
+     "url": "https://corporate.homedepot.com/node/2042"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

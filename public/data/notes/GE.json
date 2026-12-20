@@ -1,0 +1,48 @@
+{
+ "id": "GE",
+ "name": "奇異航太",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "GE航太上調2026全年財測，第三季訂單年增49%",
+   "stance": "偏多",
+   "stanceReason": "引擎與維修服務需求強、財測全面上調、服務積壓訂單龐大；但單季現金流下滑，關稅與供應鏈風險仍在。",
+   "business": "奇異航太（GE Aerospace）製造民航與軍用噴射引擎，並靠長期維修與零件服務賺錢，維修服務是獲利的重要來源。客戶包括波音、空巴等飛機製造商、全球航空公司與軍方。",
+   "latest": "2026年第三季調整後營收133億美元，年增18%；調整後EPS 2.25美元，年增36%；訂單190億美元，年增49%；自由現金流20億美元，年減14%。民航引擎與服務營收103億美元，年增21%；國防與推進技術營收約35億美元，年增7%。公司把2026年調整後EPS財測上調到8.00至8.10美元（原為7.65至7.85美元）。12月宣布季股利每股0.47美元。",
+   "bull": [
+    "財測全面上調：調整後營收成長約19%至20%、營業利潤109億至110億美元、自由現金流91億至94億美元。",
+    "民航服務積壓訂單逾1,700億美元，公司預期2027年商用服務營收成長低雙位數百分比。",
+    "第三季引擎設備營收年增38%、服務營收年增17%，公司說優先供應商的材料供應量年增兩位數。"
+   ],
+   "bear": [
+    "第三季營運現金流與自由現金流各年減14%，現金流表現不如獲利。",
+    "關稅、制裁與貿易緊張、供應鏈中斷與中東衝突，都列為公司自述風險，且新聞稿未量化關稅影響。",
+    "GE9X引擎的收入要等認證完成才能入帳，交機節奏存在不確定性。"
+   ],
+   "watch": [
+    "2027-01-21美東時間上午7:30的第四季財報，以及公司對2027年的說法。",
+    "LEAP與GE9X引擎的交機進度，以及供應商供料是否持續改善。"
+   ],
+   "earningsDate": "2027-01-21",
+   "sources": [
+    {
+     "title": "GE Aerospace：第三季2026財報新聞稿",
+     "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-announces-third-quarter-2026-results"
+    },
+    {
+     "title": "SEC 8-K：GE 2026年第三季財報公告",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000040545/000004054526000063/ge3q2026earningsrelease.htm"
+    },
+    {
+     "title": "GE Aerospace 投資人活動與報告頁（第四季財報日程）",
+     "url": "https://www.geaerospace.com/investor-relations/events-reports"
+    },
+    {
+     "title": "GE Aerospace：董事會宣布季度股利",
+     "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

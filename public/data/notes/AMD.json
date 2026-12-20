@@ -1,0 +1,45 @@
+{
+ "id": "AMD",
+ "name": "超微",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "超微資料中心業務倍增，第三季營收年增 45%",
+   "stance": "偏多",
+   "stanceReason": "AI 與伺服器帶動資料中心大幅成長、獲利提升；但個人電腦與遊戲業務下滑。",
+   "business": "超微設計處理器與繪圖晶片，產品包括伺服器 CPU、AI 加速器（用於訓練與執行 AI 的晶片）、個人電腦處理器與遊戲主機晶片。客戶有雲端業者、企業與電腦品牌。",
+   "latest": "2026 年第三季營收約 134 億美元，年增 45%、季增約 16%。非 GAAP 毛利率 56%，非 GAAP 每股盈餘 2.09 美元，年增 74%。資料中心業務營收 85 億美元，年增 97%；客戶端與遊戲合計 37 億美元，年減 8%。第四季數字版的營收與毛利率預測，本次查無公開資料；管理層僅表示成長與獲利將加速。",
+   "bull": [
+    "資料中心營收年增 97%，成為最大成長動力。",
+    "非 GAAP 每股盈餘年增 74%，獲利成長快於營收。",
+    "管理層表示第四季營收與獲利成長將加速。"
+   ],
+   "bear": [
+    "客戶端與遊戲業務年減 8%，個人電腦與遊戲需求偏弱。",
+    "AI 晶片市場競爭激烈，成長依賴少數大型雲端客戶的採購。",
+    "本次未找到明確的第四季數字預測，不易判斷成長幅度。"
+   ],
+   "watch": [
+    "下一次財報（第四季）公司尚未確認日期，Yahoo 預估為 2027 年 2 月 2 日。",
+    "AI 加速器新產品的出貨進度與大客戶訂單。",
+    "毛利率能否維持在 56% 左右。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "AMD 投資人關係：AMD Reports Third Quarter 2026 Financial Results",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "title": "SEC 8-K：AMD 2026 年第三季財報公告",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+    },
+    {
+     "title": "AMD Newsroom：AMD Reports Third Quarter 2026 Financial Results",
+     "url": "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

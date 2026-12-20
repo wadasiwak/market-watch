@@ -1,0 +1,45 @@
+{
+ "id": "PLTR",
+ "name": "Palantir",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Palantir 第三季營收年增96%首破20億美元，美國商業業務是主力",
+   "stance": "偏多",
+   "stanceReason": "營收成長加速、財測大幅上調，美國商業客戶快速增加；但國際商業成長偏慢，是主要缺口。",
+   "business": "Palantir 提供資料分析與 AI 軟體平台，協助政府與企業整合資料、做決策。客戶分為政府（美國及盟國國防、情報單位）與商業企業兩大類，以美國市場為主。",
+   "latest": "2026 年第 3 季營收約 23.1 億美元，年增 96%，首度單季突破 20 億美元。美國商業營收 9.84 億美元，年增 148%，首度超過美國政府營收（9.53 億美元，年增 96%）。公司把 2026 年全年營收財測上調至約 85.3 億美元，第 4 季財測為 26.49 億至 26.53 億美元，調整後自由現金流財測 48 億至 50 億美元。",
+   "bull": [
+    "美國商業營收年增 148%，並首度超過政府營收，客戶來源更分散。",
+    "第 4 季營收財測 26.49 億至 26.53 億美元，明顯高於市場原先預期的約 24.6 億美元。",
+    "全年調整後自由現金流財測 48 億至 50 億美元，公司獲利與現金創造能力強。"
+   ],
+   "bear": [
+    "國際商業營收僅年增 21%、較上一季僅增 1%，海外擴張相對落後。",
+    "成長大幅依賴 AI 需求與少數大型合約，若企業預算收緊，成長可能放緩。",
+    "有財經資料網站認為本季表現未達市場的「耳語預期」，顯示市場期待很高。"
+   ],
+   "watch": [
+    "2026 年第 4 季財報，公司尚未公告確切日期。",
+    "美國商業客戶數與大型合約的後續增長。",
+    "國際商業業務是否改善。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "SiliconANGLE：Palantir beats Q3 forecasts as US commercial revenue overtakes government for first time",
+     "url": "https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/"
+    },
+    {
+     "title": "Constellation Research：Palantir's Q3 highlights enterprise inflection point",
+     "url": "https://www.constellationr.com/insights/news/palantirs-q3-highlights-enterprise-inflection-point"
+    },
+    {
+     "title": "GuruFocus：Palantir Q3 2026 Earnings Call Highlights",
+     "url": "https://www.gurufocus.com/news/9164063"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

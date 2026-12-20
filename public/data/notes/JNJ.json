@@ -1,0 +1,49 @@
+{
+ "id": "JNJ",
+ "name": "嬌生",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "嬌生第三季營收成長、調高全年財測，但骨科分拆與訴訟費用仍是變數",
+   "stance": "中性",
+   "stanceReason": "新藥成長強、財測上調，但關節骨科事業預計分拆、滑石粉訴訟費用壓低帳面獲利，2027年每股盈餘預期也略低於今年，多空相抵。",
+   "business": "嬌生是美國大型醫療集團，主要有兩大塊：創新藥（治療免疫、腫瘤、神經等疾病的處方藥）和醫療器材（手術、心血管、骨科等設備）。客戶遍及全球醫院、醫師與病患，美國是最大市場。",
+   "latest": "2026年第三季營收約254億美元，年增5.9%。創新藥營收168億美元、年增7.7%，其中乾癬藥 Tremfya 年增68%至24億美元；醫療器材營收86億美元，營運面年增2.5%。經調整每股盈餘2.59美元，較去年同期的2.80美元下滑7.5%；帳面（GAAP）每股盈餘僅0.09美元，主因滑石粉訴訟和解相關的一次性費用與併購成本。公司把2026年經調整每股盈餘預期上調至11.05至11.15美元。2026年12月8日的投資人說明會給出2027年經調整每股盈餘10.90至11.10美元，已納入併購的稀釋影響。",
+   "bull": [
+    "Tremfya 等新藥成長快，足以抵銷舊藥 Stelara 因學名藥（專利到期後的低價仿製藥）競爭而下滑的衝擊，創新藥連續維持高個位數成長。",
+    "公司上調2026年財測，並提出2026至2032年整體營收年均成長7%至9%的長期目標，顯示管理層對中長期有信心。",
+    "骨科事業預計2027年中完成分拆，若順利，剩下的業務結構會更聚焦在成長較快的藥品與高階器材。"
+   ],
+   "bear": [
+    "醫療器材第三季成長僅2.5%，明顯慢於藥品，市場對這塊事業的疑慮是財報公布當天股價走弱的原因之一。",
+    "滑石粉訴訟的和解費用造成帳面獲利大幅下滑，後續金額與時程仍有不確定性。",
+    "2027年經調整每股盈餘預期區間低於2026年預期，主因併購稀釋與匯率逆風，短期獲利成長有限。"
+   ],
+   "watch": [
+    "2027-01-26 第四季財報與法說會：看全年實績與2027年財測是否維持。",
+    "骨科事業分拆的方式（免稅分割或其他）與時間表是否有新公告。",
+    "Stelara 學名藥衝擊與 Tremfya 成長之間的消長。"
+   ],
+   "earningsDate": "2027-01-26",
+   "sources": [
+    {
+     "title": "J&J 新聞稿：Reports Q3 2026 Results, Raises 2026 Guidance",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-q3-2026-results-raises-2026-guidance"
+    },
+    {
+     "title": "SEC 8-K：J&J 2026 年第三季財報附件",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000189/a2026q3exhibit991.htm"
+    },
+    {
+     "title": "J&J：Host Investor Conference Call on Fourth Quarter Results 2027",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-investor-conference-call-on-fourth-quarter-results-2027"
+    },
+    {
+     "title": "Pharma Executive：J&J growth and innovation strategy（2026-12-08）",
+     "url": "https://www.pharmexec.com/view/johnson-johnson-growth-innovation-strategy-2027"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

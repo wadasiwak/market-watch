@@ -1,0 +1,45 @@
+{
+ "id": "BAC",
+ "name": "美國銀行",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "美國銀行第三季營收年增 3%，利息收入成長 8%，但被和解費用拖累",
+   "stance": "中性",
+   "stanceReason": "利息收入與財富管理成長，但一次性罰款壓低帳面獲利，且交易業務獲利下滑，利率與信用品質仍需觀察。",
+   "business": "美國銀行是美國大型銀行，業務有一般消費金融、財富管理、企業與投資銀行，以及債券股票交易。靠放款利差、手續費與交易賺錢，客戶涵蓋個人、企業與機構。",
+   "latest": "2026 年第三季營收 300 億美元，年增 3%；淨利息收入（放款利息收入扣掉存款利息成本）164 億美元，年增 8%。淨利 69 億美元，每股 0.91 美元，去年同期 83 億美元、1.04 美元，其中含 12 億美元監管和解費用；排除後調整每股盈餘 1.08 美元。財富管理營收 71 億美元，年增 13%；全球市場部門淨利 12 億美元，低於去年同期約 16 億美元。",
+   "bull": [
+    "淨利息收入年增 8%，是核心獲利來源，顯示放款利差走強。",
+    "財富管理營收年增 13%，手續費收入相對穩定。",
+    "和解費用屬一次性，排除後獲利仍達 81 億美元。"
+   ],
+   "bear": [
+    "調整後每股盈餘 1.08 美元，有來源稱低於市場預期的 1.11 美元，預期落差需留意。",
+    "全球市場部門獲利年減，交易收入波動大。",
+    "若經濟轉弱，壞帳費用可能上升，利率下降也可能壓縮利差。"
+   ],
+   "watch": [
+    "第四季財報（Yahoo 預估 2027 年 1 月 15 日，公司尚未確認）。",
+    "淨利息收入展望與壞帳準備金變化。",
+    "監管事項是否再有額外費用。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Bank of America 第三季 2026 財報新聞稿",
+     "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/10/bank-of-america-reports-third-quarter-2026-financial-results.html"
+    },
+    {
+     "title": "Pulse 2.0：Bank of America Q3 Revenue Rises 3% To $30 Billion",
+     "url": "https://pulse2.com/bank-of-america-q3-2026-results/"
+    },
+    {
+     "title": "Vested Finance：Bank of America Q3 2026 results",
+     "url": "https://vestedfinance.com/blog/us-stocks/bank-of-america-q3-earnings-2026/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

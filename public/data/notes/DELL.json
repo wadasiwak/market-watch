@@ -1,0 +1,49 @@
+{
+ "id": "DELL",
+ "name": "戴爾",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "AI伺服器訂單與待交貨量創高，公司上調本財年營收展望",
+   "stance": "偏多",
+   "stanceReason": "AI伺服器營收與待交貨訂單大增，公司調高全年財測；但營收成長集中在AI，且毛利較薄、供應與客戶集中度是風險。",
+   "business": "戴爾是美國電腦與伺服器大廠，賣企業用伺服器、儲存設備、網路設備，以及個人電腦與顯示器。近年主力成長來自AI伺服器（搭載輝達等AI晶片、供雲端與企業訓練AI用的機器）。",
+   "latest": "2026年11月24日公布的2027會計年度第三季（約8至10月）：營收創高達549億美元，年增103%；非GAAP每股盈餘9.45美元。AI伺服器營收220億美元，年增291%；傳統伺服器與網路營收150億美元，年增235%。本季AI伺服器新訂單602億美元，待交貨訂單達1,323億美元。公司把全年營收財測由1,920億上調到2,020億美元，第四季營收預期中間值約562.5億美元。",
+   "bull": [
+    "AI伺服器待交貨訂單達1,323億美元，未來幾季的營收能見度高。",
+    "傳統伺服器也年增235%，顯示AI應用擴大後，一般伺服器需求同步回升。",
+    "公司上調全年營收與AI伺服器財測，並表示明年AI需求可能仍大於供給。"
+   ],
+   "bear": [
+    "AI伺服器多為代工組裝型產品，毛利率通常低於傳統業務，營收大增不一定等於獲利等比例增加。",
+    "營收高度依賴少數大型客戶與AI晶片供應，晶片缺貨或客戶縮減投資會直接影響出貨。",
+    "年增率基期墊高後，明年成長率勢必放緩，市場期待已很高。"
+   ],
+   "watch": [
+    "2027年2月下旬的第四季財報（日期尚未由公司確認）。",
+    "AI伺服器出貨能否如財測消化待交貨訂單。",
+    "AI伺服器的獲利率與記憶體等零組件成本變化。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Dell Technologies Form 8-K：第三季FY27財報新聞稿（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+    },
+    {
+     "title": "TechPowerUp：Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results",
+     "url": "https://www.techpowerup.com/355180/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"
+    },
+    {
+     "title": "Futurum：Dell Q3 FY 2027 分析",
+     "url": "https://futurumgroup.com/insights/dell-q3-fy-2027-agentic-ai-creates-new-demand-for-cpu-servers/"
+    },
+    {
+     "title": "Constellation Research：Dell delivers blowout Q3",
+     "url": "https://www.constellationr.com/insights/news/dell-delivers-blowout-q3-gains-operating-leverage"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

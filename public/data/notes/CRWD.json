@@ -1,0 +1,41 @@
+{
+ "id": "CRWD",
+ "name": "CrowdStrike",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "年度經常性收入年增27%創高，同時宣布以約439億美元併購Zscaler",
+   "stance": "中性",
+   "stanceReason": "本業成長加速、現金流強，但整合大型併購的成本與執行風險很高，兩者拉扯，證據不足以偏向任一方。",
+   "business": "CrowdStrike 提供雲端資安平台Falcon，用軟體保護企業電腦、伺服器與雲端不被駭客入侵，靠訂閱費賺錢。客戶遍及全球各產業的企業與政府機關。",
+   "latest": "2026年第三季（截至10月底，公司財年為FY2027）營收15.8億美元，年增28%；年度經常性收入（ARR，訂閱合約換算成一年的收入）62.6億美元，年增27%；新增ARR 4.19億美元，年增58%。非GAAP每股盈餘0.34美元，自由現金流4.74億美元，年增60%。公司預估第四季營收16.38至16.44億美元，全年營收60.78至60.84億美元。",
+   "bull": [
+    "新增ARR年增58%創紀錄，公司把全年新增ARR成長預期上調至約45%。",
+    "獲利與現金流同步改善：非GAAP營業利益4.06億美元年增53%，自由現金流4.74億美元。",
+    "新產品如Falcon Guardian在財報後ARR已超過1億美元，產品線擴張有成果。"
+   ],
+   "bear": [
+    "以全股票方式併購Zscaler，價值約439億美元，交易仍待監管與股東同意，整合難度與稀釋效應不小。",
+    "依一般會計準則，本季獲利僅約0.02美元每股，營業仍接近損益兩平，帳面獲利薄。",
+    "2024年7月的大當機事件曾影響信任；資安市場競爭激烈，對價格與成長形成壓力。"
+   ],
+   "watch": [
+    "Zscaler併購的監管審查與Zscaler股東投票進度",
+    "第四季財報（預估2027年3月初）對ARR與下一年度展望的說明",
+    "新增ARR成長能否維持高檔"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Pulse 2.0：CrowdStrike Reports Record ARR And Cash Flow",
+     "url": "https://pulse2.com/crowdstrike-reports-record-arr-and-cash-flow-as-falcon-platform-adoption-accelerates/"
+    },
+    {
+     "title": "Quiver Quantitative：CrowdStrike Reports $1.58 Billion Revenue and Agreement to Acquire Zscaler",
+     "url": "https://www.quiverquant.com/news/CrowdStrike+Reports+%241.58+Billion+Revenue+and+Agreement+to+Acquire+Zscaler"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

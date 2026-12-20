@@ -1,0 +1,42 @@
+{
+ "id": "TXN",
+ "name": "德州儀器",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "德儀第三季營收年增28%，第四季預期與第三季大致持平",
+   "stance": "偏多",
+   "stanceReason": "工業、車用與資料中心需求同步回升，獲利大增；但第四季展望持平，且擴廠折舊會壓縮獲利。",
+   "business": "德州儀器（TI）是美國的類比晶片大廠，類比晶片負責處理電壓、電流、聲音等真實世界訊號。產品賣給工業設備、汽車、個人電子與資料中心等數萬家客戶，自家工廠生產是其特色。",
+   "latest": "2026年第三季營收60.6億美元，年增28%、季增11%；毛利約39億美元，毛利率約64%；稀釋後每股盈餘（EPS）2.62美元，去年同期為1.48美元；淨利約24.3億美元。資料中心營收幾乎翻倍，約占總營收13%。第四季展望：營收58億至63億美元、EPS 2.45至2.79美元，中間值略低於第三季，公司表示優於一般季節性下滑。",
+   "bull": [
+    "工業、車用與資料中心三大市場同步成長，其中資料中心營收近乎翻倍，成為新增動能。",
+    "第四季展望中間值僅小幅低於第三季，在傳統淡季下算相對穩健，公司說明優於往常季節性。"
+   ],
+   "bear": [
+    "第四季展望持平，代表本季的年增與季增高成長不一定能延續。",
+    "公司近年擴建300mm（較大尺寸晶圓）新廠，折舊費用上升會壓縮淨利；半導體景氣循環大，需求回落時獲利波動也大。"
+   ],
+   "watch": [
+    "第四季實際財報與2027年展望，TI通常在1月下旬公布，確切日期目前查無官方公告。",
+    "資料中心占比能否繼續提高，以及工業與車用需求的回升力道。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Texas Instruments Form 8-K：2026年第三季財報新聞稿（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000097476/000009747626000165/q32026txnex99-eredgar.htm"
+    },
+    {
+     "title": "TI reports third quarter 2026 financial results（StockTitan）",
+     "url": "https://www.stocktitan.net/news/TXN/ti-reports-third-quarter-2026-financial-results-and-shareholder-4p1drg4ycvfb.html"
+    },
+    {
+     "title": "Texas Instruments Q3 2026 Earnings: Revenue, EPS and Q4 Guidance（iTechGuides）",
+     "url": "https://www.itechguides.com/texas-instruments-q3-2026-revenue-rises-28-to-6-06b-beats-estimates/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}
