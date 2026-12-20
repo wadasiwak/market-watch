@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:54:14.375Z",
+ "generatedAt": "2026-12-20T13:07:10.206Z",
  "twPriceDate": "2026-12-18",
  "companies": {
   "1101": {
@@ -1316,6 +1316,17 @@
     "tw-15"
    ]
   },
+  "2610": {
+   "id": "2610",
+   "market": "TW",
+   "name": "華航",
+   "yahoo": "2610.TW",
+   "board": "L",
+   "industry": "航運業",
+   "shares": 6144988558,
+   "mcap": 130888256285,
+   "groups": []
+  },
   "2615": {
    "id": "2615",
    "market": "TW",
@@ -1445,6 +1456,17 @@
    "groups": [
     "tw-17"
    ]
+  },
+  "2884": {
+   "id": "2884",
+   "market": "TW",
+   "name": "玉山金",
+   "yahoo": "2884.TW",
+   "board": "L",
+   "industry": "金融保險業",
+   "shares": 17723510471,
+   "mcap": 673493397898,
+   "groups": []
   },
   "2885": {
    "id": "2885",
@@ -2186,6 +2208,17 @@
     "tw-33"
    ]
   },
+  "4743": {
+   "id": "4743",
+   "market": "TW",
+   "name": "合一",
+   "yahoo": "4743.TWO",
+   "board": "O",
+   "industry": "生技醫療業",
+   "shares": 480548486,
+   "mcap": 22273422326,
+   "groups": []
+  },
   "4749": {
    "id": "4749",
    "market": "TW",
@@ -2774,6 +2807,17 @@
     "tw-22"
    ]
   },
+  "6472": {
+   "id": "6472",
+   "market": "TW",
+   "name": "保瑞",
+   "yahoo": "6472.TW",
+   "board": "L",
+   "industry": "生技醫療業",
+   "shares": 128013306,
+   "mcap": 42628430898,
+   "groups": []
+  },
   "6488": {
    "id": "6488",
    "market": "TW",
@@ -2942,6 +2986,17 @@
    "groups": [
     "semi-equipment"
    ]
+  },
+  "6757": {
+   "id": "6757",
+   "market": "TW",
+   "name": "台灣虎航",
+   "yahoo": "6757.TW",
+   "board": "L",
+   "industry": "航運業",
+   "shares": 459530000,
+   "mcap": 24492949000,
+   "groups": []
   },
   "6770": {
    "id": "6770",
@@ -4282,6 +4337,15 @@
    "mcap": 125497360384,
    "groups": []
   },
+  "ANT": {
+   "id": "ANT",
+   "market": "US",
+   "name": "Anthropic",
+   "nameEn": "Anthropic, PBC",
+   "yahoo": "ANT",
+   "mcap": 2072765399040,
+   "groups": []
+  },
   "GS": {
    "id": "GS",
    "market": "US",
@@ -4299,6 +4363,207 @@
    "yahoo": "MS",
    "mcap": 262919618560,
    "groups": []
+  },
+  "SNPS": {
+   "id": "SNPS",
+   "market": "US",
+   "name": "新思科技",
+   "nameEn": "Synopsys, Inc.",
+   "yahoo": "SNPS",
+   "mcap": 91506065408,
+   "groups": []
+  },
+  "CDNS": {
+   "id": "CDNS",
+   "market": "US",
+   "name": "益華電腦",
+   "nameEn": "Cadence Design Systems, Inc.",
+   "yahoo": "CDNS",
+   "mcap": 88989343744,
+   "groups": []
+  },
+  "ARM": {
+   "id": "ARM",
+   "market": "US",
+   "name": "安謀",
+   "nameEn": "Arm Holdings plc",
+   "yahoo": "ARM",
+   "mcap": 208917495808,
+   "groups": []
+  },
+  "ISRG": {
+   "id": "ISRG",
+   "market": "US",
+   "name": "直覺外科",
+   "nameEn": "Intuitive Surgical, Inc.",
+   "yahoo": "ISRG",
+   "mcap": 144720281600,
+   "groups": []
+  },
+  "NVO": {
+   "id": "NVO",
+   "market": "US",
+   "name": "諾和諾德",
+   "nameEn": "Novo Nordisk A/S",
+   "yahoo": "NVO",
+   "mcap": 169469444096,
+   "groups": []
+  },
+  "ABT": {
+   "id": "ABT",
+   "market": "US",
+   "name": "亞培",
+   "nameEn": "Abbott Laboratories",
+   "yahoo": "ABT",
+   "mcap": 181732638720,
+   "groups": []
+  },
+  "DAL": {
+   "id": "DAL",
+   "market": "US",
+   "name": "達美航空",
+   "nameEn": "Delta Air Lines, Inc.",
+   "yahoo": "DAL",
+   "mcap": 53718548480,
+   "groups": []
+  },
+  "UAL": {
+   "id": "UAL",
+   "market": "US",
+   "name": "聯合航空",
+   "nameEn": "United Airlines Holdings, Inc.",
+   "yahoo": "UAL",
+   "mcap": 34705215488,
+   "groups": []
+  },
+  "BKNG": {
+   "id": "BKNG",
+   "market": "US",
+   "name": "Booking",
+   "nameEn": "Booking Holdings Inc. Common St",
+   "yahoo": "BKNG",
+   "mcap": 113949908992,
+   "groups": []
+  },
+  "0050": {
+   "id": "0050",
+   "market": "TW",
+   "name": "元大台灣50",
+   "yahoo": "0050.TW",
+   "industry": "ETF",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-tw"
+   ]
+  },
+  "006208": {
+   "id": "006208",
+   "market": "TW",
+   "name": "富邦台50",
+   "yahoo": "006208.TW",
+   "industry": "ETF",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-tw"
+   ]
+  },
+  "0056": {
+   "id": "0056",
+   "market": "TW",
+   "name": "元大高股息",
+   "yahoo": "0056.TW",
+   "industry": "ETF",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-tw"
+   ]
+  },
+  "00878": {
+   "id": "00878",
+   "market": "TW",
+   "name": "國泰永續高股息",
+   "yahoo": "00878.TW",
+   "industry": "ETF",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-tw"
+   ]
+  },
+  "00919": {
+   "id": "00919",
+   "market": "TW",
+   "name": "群益台灣精選高息",
+   "yahoo": "00919.TW",
+   "industry": "ETF",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-tw"
+   ]
+  },
+  "SPY": {
+   "id": "SPY",
+   "market": "US",
+   "name": "SPDR 標普 500",
+   "nameEn": "SPY",
+   "yahoo": "SPY",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-us"
+   ]
+  },
+  "VOO": {
+   "id": "VOO",
+   "market": "US",
+   "name": "Vanguard 標普 500",
+   "nameEn": "VOO",
+   "yahoo": "VOO",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-us"
+   ]
+  },
+  "QQQ": {
+   "id": "QQQ",
+   "market": "US",
+   "name": "Invesco 那斯達克 100",
+   "nameEn": "QQQ",
+   "yahoo": "QQQ",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-us"
+   ]
+  },
+  "VTI": {
+   "id": "VTI",
+   "market": "US",
+   "name": "Vanguard 整體股市",
+   "nameEn": "VTI",
+   "yahoo": "VTI",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-us"
+   ]
+  },
+  "SOXX": {
+   "id": "SOXX",
+   "market": "US",
+   "name": "iShares 半導體",
+   "nameEn": "SOXX",
+   "yahoo": "SOXX",
+   "mcap": null,
+   "etf": true,
+   "groups": [
+    "etf-us"
+   ]
   }
  },
  "twIndustries": [
@@ -5061,6 +5326,34 @@
    ]
   }
  ],
+ "etfs": [
+  {
+   "id": "etf-tw",
+   "name": "常見台股 ETF",
+   "desc": "追蹤一籃子股票的基金，不是單一公司",
+   "total": 5,
+   "members": [
+    "0050",
+    "006208",
+    "0056",
+    "00878",
+    "00919"
+   ]
+  },
+  {
+   "id": "etf-us",
+   "name": "常見美股 ETF",
+   "desc": "追蹤一籃子股票的基金，不是單一公司",
+   "total": 5,
+   "members": [
+    "SPY",
+    "VOO",
+    "QQQ",
+    "VTI",
+    "SOXX"
+   ]
+  }
+ ],
  "themes": [
   {
    "id": "th-ai-chip",
@@ -5195,7 +5488,8 @@
     "ORCL",
     "NOW",
     "CRM",
-    "PLTR"
+    "PLTR",
+    "ANT"
    ],
    "tw": [
     "2471",
@@ -5217,8 +5511,58 @@
    "tw": [
     "2881",
     "2882",
+    "2884",
     "2886",
     "2891"
+   ]
+  },
+  {
+   "id": "th-eda-ip",
+   "name": "晶片設計工具與矽智財",
+   "desc": "設計晶片要用的軟體（EDA）與可授權的設計模組（IP）",
+   "us": [
+    "SNPS",
+    "CDNS",
+    "ARM"
+   ],
+   "tw": [
+    "3035",
+    "3529",
+    "6533",
+    "6643"
+   ]
+  },
+  {
+   "id": "th-health",
+   "name": "醫療與生技",
+   "desc": "藥廠、醫療器材與生技公司",
+   "us": [
+    "LLY",
+    "ISRG",
+    "NVO",
+    "ABT"
+   ],
+   "tw": [
+    "1795",
+    "4743",
+    "6446",
+    "6472"
+   ]
+  },
+  {
+   "id": "th-travel",
+   "name": "航空與旅遊",
+   "desc": "航空公司與旅遊服務",
+   "us": [
+    "DAL",
+    "UAL",
+    "BKNG"
+   ],
+   "tw": [
+    "2610",
+    "2618",
+    "2731",
+    "6757"
    ]
   }
  ],

@@ -259,7 +259,7 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
   const q = data.quotes.quotes[id]
   const ev = data.calendar.earnings[id]
   const rev = data.revenue[id]
-  const allGroups = [...data.universe.twIndustries, ...data.universe.semis, ...data.universe.us]
+  const allGroups = [...data.universe.twIndustries, ...data.universe.semis, ...data.universe.us, ...data.universe.etfs]
   const groups = allGroups.filter((g) => c.groups.includes(g.id))
   const pos52 = q?.hi52 && q.lo52 != null && q.hi52 > q.lo52 ? Math.min(100, Math.max(0, ((q.p - q.lo52) / (q.hi52 - q.lo52)) * 100)) : null
   const yahooUrl = `https://tw.stock.yahoo.com/quote/${encodeURIComponent(c.yahoo)}`
@@ -271,12 +271,12 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
           <div>
             <h1><Star id={id} name={c.name} /> {c.name} <span className="muted code">{id}</span></h1>
             <div className="muted small">
-              {c.market === 'TW' ? `台股${c.board === 'O' ? '上櫃' : '上市'}・${c.industry}` : `美股・${c.nameEn ?? ''}`}
+              {c.etf ? `${c.market === 'TW' ? '台股' : '美股'} ETF（追蹤一籃子股票的基金）` : c.market === 'TW' ? `台股${c.board === 'O' ? '上櫃' : '上市'}・${c.industry}` : `美股・${c.nameEn ?? ''}`}
             </div>
             <div className="chips">
               {groups.map((g) => {
-                const page = g.id.startsWith('tw-') ? 'tw' : g.id.startsWith('semi-') ? 'semi' : 'us'
-                return <a className="chip link" key={g.id} href={`#/${page}/${g.id}`}>{g.name} 第 {g.members.indexOf(id) + 1} 名</a>
+                const page = g.id.startsWith('tw-') || g.id === 'etf-tw' ? 'tw' : g.id.startsWith('semi-') ? 'semi' : 'us'
+                return <a className="chip link" key={g.id} href={`#/${page}/${g.id}`}>{g.name}{c.etf ? '' : ` 第 ${g.members.indexOf(id) + 1} 名`}</a>
               })}
               {data.universe.themes.filter((t) => t.us.includes(id) || t.tw.includes(id)).map((t) => <a className="chip link" key={t.id} href="#/heat/themes">主題：{t.name}</a>)}
             </div>
@@ -293,8 +293,8 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
           <div className="stats">
             <div><span className="muted small">近一週</span><Pct v={q.w1} /></div>
             <div><span className="muted small">近一月</span><Pct v={q.m1} /></div>
-            <div><span className="muted small">市值</span><span className="num">{marketCap(c, q)}</span></div>
-            <div><span className="muted small">下次財報</span><span>{ev ? `${fmtDate(ev.date)}${ev.estimated ? '（預估）' : ''}` : '尚未公告'}</span></div>
+            {!c.etf && <div><span className="muted small">市值</span><span className="num">{marketCap(c, q)}</span></div>}
+            {!c.etf && <div><span className="muted small">下次財報</span><span>{ev ? `${fmtDate(ev.date)}${ev.estimated ? '（預估）' : ''}` : '尚未公告'}</span></div>}
             {pos52 != null && (
               <div className="stat-wide">
                 <span className="muted small">52 週區間　{fmtPrice(q.lo52)} – {fmtPrice(q.hi52)}</span>
@@ -318,7 +318,7 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
         <section className="card"><p className="muted">載入公司說明中…</p></section>
       ) : note ? (
         <NoteCards note={note} />
-      ) : (
+      ) : c.etf ? null : (
         <section className="card"><h2>📝 公司說明</h2><p className="muted">這家公司的說明還在撰寫排程中，請過幾天再來看看。</p></section>
       )}
 

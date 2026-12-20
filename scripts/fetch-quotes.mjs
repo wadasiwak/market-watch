@@ -65,7 +65,8 @@ async function quote(id, symbol) {
 }
 
 const etfs = universe.sectors ? [universe.sectors.benchmark, ...universe.sectors.etfs] : []
-const targets = [...Object.values(universe.companies).map((c) => [c.id, c.yahoo]), ...[...universe.indices, ...etfs].map((i) => [i.id, i.id])]
+// 同一個 id 只抓一次（SPY 既是大盤基準也在 ETF 榜）
+const targets = [...new Map([...Object.values(universe.companies).map((c) => [c.id, c.yahoo]), ...[...universe.indices, ...etfs].map((i) => [i.id, i.id])]).entries()]
 const quotes = {}
 let ok = 0
 await pmap(targets, async ([id, symbol]) => {

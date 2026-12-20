@@ -1,0 +1,50 @@
+{
+ "id": "MOD",
+ "name": "Modine",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Modine分拆車用業務後專攻資料中心散熱，單季資料中心營收年增95%",
+   "stance": "偏多",
+   "stanceReason": "資料中心散熱訂單與營收快速成長，並公布中長期成長目標；但獲利不如預期，擴產使現金流轉負。",
+   "business": "Modine是熱管理（散熱與溫度控制）設備公司。2026年10月1日分拆車用等業務後，剩下資料中心散熱與商用空調兩塊，資料中心散熱設備賣給北美大型雲端業者，是目前成長主力。",
+   "latest": "2026年9月底止的2027會計年度第2季，資料中心營收4.397億美元，年增95%，主要來自北美大型雲端業者。調整後每股盈餘1.35美元，低於市場預期的約1.5美元；依一般會計準則（GAAP）為0.56美元，受分拆相關一次性稅務費用影響。資料中心調整後EBITDA（未計利息、稅與折舊攤銷的獲利）利潤率15.4%。前六個月自由現金流為淨流出約1.456億美元。分拆後全年營收財測為31億至32億美元。",
+   "bull": [
+    "資料中心營收年增95%，公司表示訂單與在手訂單（尚未出貨的訂單）創高。",
+    "2026年11月投資人日提出目標：2029會計年度營收三年年複合成長率40%至55%、調整後EBITDA利潤率19%至21%。"
+   ],
+   "bear": [
+    "本季調整後每股盈餘低於市場預期，顯示擴產與成本壓力已影響獲利。",
+    "擴建產能與備貨使前六個月自由現金流轉為淨流出；營收高度依賴少數大型雲端業者，若資本支出放緩影響會很大。"
+   ],
+   "watch": [
+    "2027會計年度第3季財報（通常在2月前後）的資料中心營收與利潤率。",
+    "新產能開出的進度，以及自由現金流何時轉正。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Modine 2027會計年度第2季新聞稿（SEC 8-K 附件）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926122032/mod-ex99d1.htm"
+    },
+    {
+     "title": "Finviz：Modine Reports Second Quarter Fiscal 2027 Results",
+     "url": "https://finviz.com/news/414807/modine-reports-second-quarter-fiscal-2027-results"
+    },
+    {
+     "title": "247WallSt：Modine Q2 2027, Data Center Sales Nearly Doubled, But EPS Disappointed",
+     "url": "https://247wallst.com/cards/modine-q2-2027-earnings-mod-01m6hnsrvakgdzqpbeyhbtcpj9"
+    },
+    {
+     "title": "Finviz：Modexus Solutions 2026 Investor Day 長期財務目標",
+     "url": "https://finviz.com/news/424880/modexus-solutions-outlines-next-phase-of-growth-and-introduces-new-long-term-financial-targets-at-2026-investor-day"
+    },
+    {
+     "title": "Finviz：Modine完成Performance Technologies分拆並與Gentherm合併",
+     "url": "https://finviz.com/news/398104/modine-completes-spin-off-and-combination-of-its-performance-technologies-business-with-gentherm"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

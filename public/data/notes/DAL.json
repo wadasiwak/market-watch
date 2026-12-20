@@ -1,0 +1,45 @@
+{
+ "id": "DAL",
+ "name": "達美航空",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "達美航空營收創高但燃油成本飆升，全年獲利預期被大幅下修",
+   "stance": "中性",
+   "stanceReason": "旅客需求與營收穩健，但油價大漲壓縮獲利，公司已大幅下修全年每股盈餘。需求強、成本高，兩股力量互相抵消。",
+   "business": "達美航空是美國大型航空公司，靠客運機票賺錢，也有貨運、聯名信用卡合作與自有煉油廠。主要客群是美國國內與跨洋的旅客，高價艙等與企業差旅占重要比重。",
+   "latest": "2026 年 9 月當季（2026 年 10 月 9 日公布）營收 202 億美元，年增約 21%。調整後每股盈餘 1.72 美元，低於部分市場預期；GAAP 每股盈餘 1.15 美元，調整後營業利益率 9.4%。12 月當季公司預期營收年增約 20%、營業利益率 7% 至 9%、每股盈餘 1.15 至 1.65 美元，並假設含煉油廠效益後燃油約每加侖 4.25 美元。全年調整後每股盈餘預期下修為 5.10 至 5.60 美元（原 6.50 至 7.50 美元），自由現金流約 25 億美元。",
+   "bull": [
+    "營收年增約 21%，公司表示旅客需求仍強，高價艙等與企業差旅是支撐。",
+    "自有煉油廠可部分抵銷油價上漲，12 月當季預期有每加侖約 0.40 美元的效益。",
+    "聯名信用卡合作等非機票收入較穩定，能分散景氣波動。"
+   ],
+   "bear": [
+    "油價大漲讓燃油成本一季約 44 億美元（第三方統計），公司已把全年每股盈餘預期從 6.50 至 7.50 美元降到 5.10 至 5.60 美元。",
+    "第三季調整後每股盈餘低於部分市場預期，若燃油價格繼續高檔，第四季也可能承壓。",
+    "航空業對景氣與消費力敏感，需求若轉弱，高成本更難轉嫁給旅客。"
+   ],
+   "watch": [
+    "第四季財報預計落在 2027 年 1 月中旬，Delta 尚未公告確切日期（第三方日曆曾列 1 月 11 日、Yahoo 預估 1 月 13 日）。",
+    "燃油價格走勢與公司對 2027 年的展望。",
+    "假期旅運量與票價（單位營收）表現。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Delta 新聞中心：Delta Air Lines Announces September Quarter 2026 Financial Results",
+     "url": "https://news.delta.com/delta-air-lines-announces-september-quarter-2026-financial-results"
+    },
+    {
+     "title": "SEC：Delta 8-K（2026 年 9 月當季財報）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000027904/000002790426000035/deltaairlinesannouncessept.htm"
+    },
+    {
+     "title": "CNBC：Delta Air Lines cuts 2026 forecast on fuel surge, but CEO says demand is still strong",
+     "url": "https://www.cnbc.com/2026/10/09/delta-air-lines-dal-q3-2026-earnings.html"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

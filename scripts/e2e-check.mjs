@@ -53,7 +53,8 @@ try {
   for (const [route, key] of [['tw', 'twIndustries'], ['semi', 'semis'], ['us', 'us']]) {
     await page.goto(BASE + '#/' + route)
     await page.waitForSelector('section.group')
-    ok((await page.locator('section.group').count()) === universe[key].length, `#/${route} 榜單數 = ${universe[key].length}`)
+    const want = universe[key].length + (route === 'semi' ? 0 : 1) // 台股、美股頁尾各多一張 ETF 榜
+    ok((await page.locator('section.group').count()) === want, `#/${route} 榜單數 = ${want}`)
     const rows = await page.locator('section.group').first().locator('tbody tr').count()
     ok(rows === universe[key][0].members.length, `#/${route} 第一榜列數 = ${universe[key][0].members.length}`)
     await page.screenshot({ path: join(SHOTS, `2-${route}.png`) })

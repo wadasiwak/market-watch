@@ -1,0 +1,46 @@
+{
+ "id": "FN",
+ "name": "Fabrinet",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "光通訊代工廠Fabrinet營收年增51%，連兩季高於自家財測",
+   "stance": "偏多",
+   "stanceReason": "AI資料中心需求帶動營收與獲利創高，下一季財測仍續增；但大客戶集中與擴產拖累現金流是主要風險。",
+   "business": "Fabrinet是替光通訊與高階電子產品做代工的公司，工廠主要在泰國，服務包含設計、製造與組裝（俗稱EMS）。主要客戶是光通訊、資料中心與車用電子業者，例如Cisco、Nokia、Amazon與NVIDIA等。",
+   "latest": "2026年9月底止的2027會計年度第1季，營收創高達14.745億美元，比去年同期9.781億美元成長約51%；非GAAP（排除特定項目）每股盈餘4.34美元，去年同期2.92美元，高於公司財測上限。資料中心營收年增約78%、達約7.77億美元。第1季自由現金流為淨流出約1.37億美元，原因是擴產投資。下一季財測：營收16億至16.5億美元、非GAAP每股盈餘4.77至4.92美元。",
+   "bull": [
+    "AI資料中心帶動光收發模組與高效能運算需求，資料中心營收年增約78%，下季財測仍高於本季。",
+    "公司規劃產能在2027年1月前提高到年營收約100億美元（2026會計年度底約58億美元），並與多家客戶洽談CPO（把光學元件直接封裝在晶片旁的技術）等新產品。"
+   ],
+   "bear": [
+    "擴產投入大，第1季自由現金流為淨流出約1.37億美元，若需求放緩，折舊與閒置產能會壓縮獲利。",
+    "營收集中在少數大客戶，單一客戶的拉貨變化就會明顯影響業績；工廠集中在泰國，也有地緣與匯率風險。"
+   ],
+   "watch": [
+    "2027會計年度第2季（截至2026年12月25日）實際營收是否落在16億至16.5億美元。",
+    "CPO等新產品何時開始貢獻營收，以及擴產後的現金流變化。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Finviz／公司新聞稿：Fabrinet Announces First Quarter Fiscal Year 2027 Financial Results",
+     "url": "https://finviz.com/news/413587/fabrinet-announces-first-quarter-fiscal-year-2027-financial-results"
+    },
+    {
+     "title": "Zacks：Fabrinet Q1 Earnings Call Highlights Capacity Expansion and AI Demand",
+     "url": "https://zacks.com/stock/news/3021838/fabrinet-q1-earnings-call-highlights-capacity-expansion-and-ai-demand"
+    },
+    {
+     "title": "Zacks：FN Q1 Earnings Beat Estimates, Data Center Demand Aids Revenues",
+     "url": "https://www.zacks.com/stock/news/3021947/fn-q1-earnings-beat-estimates,-data-center-demand-aids-revenues"
+    },
+    {
+     "title": "財報狗：Fabrinet 2027 Q1 法說會逐字稿",
+     "url": "https://statementdog.com/analysis/FN/earnings-calls/321641"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

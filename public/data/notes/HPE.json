@@ -1,0 +1,41 @@
+{
+ "id": "HPE",
+ "name": "HPE",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "AI 伺服器推升營收年增50%，2027 財年財測上調",
+   "stance": "偏多",
+   "stanceReason": "AI 伺服器需求讓營收與獲利率同步改善，公司也調高財測；但伺服器本身毛利偏低，成長高度仰賴 AI 客戶。",
+   "business": "HPE 賣企業用伺服器、儲存設備與網路設備，也提供雲端式管理服務。近年受惠 AI 資料中心建置，大型雲端與企業客戶採購 AI 伺服器，另有網路產品線負責園區與資料中心連線。",
+   "latest": "2026 財年第四季（截至 10 月）營收 145 億美元，年增 50%。雲端與 AI 部門 113 億美元，年增 68.6%，其中伺服器 88 億美元、年增 94.7%；網路部門 31 億美元，年增 12.3%。非 GAAP 每股盈餘 1.43 美元，高於公司預期的 1.20 至 1.30 美元；非 GAAP 毛利率 38.2%。自由現金流 19 億美元。",
+   "bull": [
+    "雲端與 AI 部門營業利益率由 9.3% 升至 18.4%，顯示成長同時獲利也在改善。",
+    "公司預期 2027 財年營收成長 27% 至 35%，非 GAAP 每股盈餘 5.05 至 5.35 美元，並預計自由現金流至少 55 億美元。",
+    "公司目標將至少 75% 自由現金流回饋股東，並增加 50 億美元庫藏股額度。"
+   ],
+   "bear": [
+    "網路部門營業利益率由 23.4% 降至 22.1%，且資安業務年減 1.8%。",
+    "營收大增主要來自單價高但毛利偏低的 AI 伺服器，獲利率仍可能受客戶組合影響。",
+    "AI 投資循環若放緩，客戶拉貨節奏可能改變，公司預期的高成長也會受影響。"
+   ],
+   "watch": [
+    "2027 財年第一季財報（公司預期營收 140 億至 146 億美元），日期尚未公告。",
+    "AI 伺服器毛利率與網路部門利益率變化。",
+    "自由現金流是否朝全年至少 55 億美元前進。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "HPE Reports Fiscal 2026 Fourth Quarter Results（Business Wire 轉載，finviz）",
+     "url": "https://finviz.com/news/426451/hpe-reports-fiscal-2026-fourth-quarter-results"
+    },
+    {
+     "title": "HPE 新聞稿：fiscal 2026 fourth quarter results",
+     "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

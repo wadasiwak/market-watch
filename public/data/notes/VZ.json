@@ -1,0 +1,45 @@
+{
+ "id": "VZ",
+ "name": "Verizon",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Verizon 第三季用戶成長亮眼，連續三季調高全年財測",
+   "stance": "中性",
+   "stanceReason": "用戶數與現金流表現強，財測連續上調；但總營收低於預期，且負債仍高達約 1,361 億美元，成長空間與負債壓力並存。",
+   "business": "Verizon 是美國最大電信業者之一，主要靠手機與家用網路的月租費賺錢，客戶是個人與企業。另外也賣手機等設備，並經營固網寬頻與企業網路服務。",
+   "latest": "2026 年第三季營收 343 億美元，年增 1.5%，低於市場預期的約 347.7 億美元。調整後每股盈餘 1.31 美元，年增 8.3%，高於預期約 1.28 美元。後付費手機淨增 40.6 萬戶，為五年來最強的第三季；自由現金流（扣掉資本支出後可自由運用的現金）78 億美元，年增 12.1%。截至季末無擔保債務 1,361 億美元，淨債務對調整後 EBITDA 為 2.3 倍。",
+   "bull": [
+    "後付費手機淨增 40.6 萬戶，是五年來最佳第三季，顯示用戶留存與吸客能力改善。",
+    "全年財測連續三季上調：調整後每股盈餘 5.04 至 5.06 美元、自由現金流成長接近 12%。",
+    "自由現金流年增 12.1%，有助支應股利與債務；公司前九個月已發放 88 億美元股利。"
+   ],
+   "bear": [
+    "總營收季增有限且低於預期，設備營收年減 9.0%，成長主要來自服務費。",
+    "總債務仍達 1,361 億美元，利息負擔與資本支出（全年 160 億至 165 億美元）壓縮彈性。",
+    "美國電信市場競爭激烈，用戶成長若靠優惠與忠誠方案維持，可能壓低獲利率。"
+   ],
+   "watch": [
+    "第四季與全年財報：公司尚未公告日期，Yahoo 預估為 2027-01-28，需待官方確認。",
+    "全年後付費手機淨增能否達到 110 萬至 120 萬戶的財測。",
+    "債務水準與淨債務對 EBITDA 倍數能否持續下降。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Verizon 新聞稿：Verizon delivers another record-breaking quarter（3Q 2026）",
+     "url": "https://www.verizon.com/about/news/verizon-delivers-another-record-breaking-quarter"
+    },
+    {
+     "title": "Finviz／Fiona Craig：Verizon beats third-quarter profit estimates and raises 2026 earnings guidance",
+     "url": "https://finviz.com/news/407810/verizon-beats-third-quarter-profit-estimates-and-raises-2026-earnings-guidance"
+    },
+    {
+     "title": "RTTNews：Verizon raises 2026 guidance",
+     "url": "https://www.rttnews.com/3702854/verizon-raises-2026-guidance.aspx?type=alleco"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

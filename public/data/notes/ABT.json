@@ -1,0 +1,49 @@
+{
+ "id": "ABT",
+ "name": "亞培",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "亞培第 3 季每股盈餘符合預期，但下修全年銷售成長並將分拆營養品",
+   "stance": "中性",
+   "stanceReason": "獲利符合預期、診斷與醫材仍成長，但心臟與血糖監測產品疲弱使全年銷售展望下修，整體多空相當。",
+   "business": "亞培是美國大型醫療保健公司，業務分為醫療器材（血糖監測、心臟設備）、診斷檢測、營養品與學名藥。靠銷售醫療設備、檢測試劑與嬰幼兒及成人營養品賺錢，市場遍及全球醫院、藥局與消費者。",
+   "latest": "2026 年第 3 季銷售額約 130.1 億美元，帳面年增 14.5%，同基礎年增 7.0%，其中納入 3 月收購的 Exact Sciences。醫療器材 58.3 億美元，略低於市場預期的 58.8 億美元；診斷 33.1 億美元；營養品 22.6 億美元。調整後每股盈餘 1.42 美元，去年同期 1.30 美元。全年調整後每股盈餘預估收斂至 5.50 至 5.55 美元，全年同基礎銷售成長預估約 6%，原為 6.5% 至 7.5%。",
+   "bull": [
+    "調整後每股盈餘年增約 9%，且符合預期，全年每股盈餘預估區間維持中間值不變。",
+    "診斷與營養品同基礎銷售仍成長，收購 Exact Sciences 補強癌症檢測布局。",
+    "公司宣布分拆營養品業務，分拆後可讓經營重心更集中在醫材與診斷。"
+   ],
+   "bear": [
+    "全年銷售成長預估由 6.5% 至 7.5% 下修至約 6%，是市場主要擔憂。",
+    "心臟設備（如預防中風的左心耳封堵器）需求不如預期，連續血糖監測的保險給付也沒有明顯擴大。",
+    "收購 Exact Sciences 帶來短期獲利稀釋與負債增加，2026 年初已因此調降過每股盈餘預估。"
+   ],
+   "watch": [
+    "第 4 季與全年財報，Yahoo 預估日為 2027-01-28，公司尚未公告確切日期。",
+    "2027 年全年財測，以及營養品分拆的時程與細節。",
+    "心臟設備與血糖監測產品的銷售是否回穩。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Finviz：亞培公布 2026 年第 3 季財報並重申全年每股盈餘預估",
+     "url": "https://finviz.com/news/405133/abbott-reports-third-quarter-2026-results-and-reaffirms-full-year-eps-guidance"
+    },
+    {
+     "title": "Reuters 經 KFGO 轉載：亞培因醫材疲弱下修 2026 年銷售成長預估",
+     "url": "https://kfgo.com/2026/10/21/abbott-lowers-2026-sales-growth-forecast-on-medical-device-weakness/"
+    },
+    {
+     "title": "StockStory：亞培 2026 年第 3 季財報",
+     "url": "https://stockstory.org/us/stocks/nyse/abt/news/earnings/abbott-laboratoriess-nyseabt-q3-2026-earnings-results-revenue-in-line-with-expectations"
+    },
+    {
+     "title": "MD+DI：亞培第 3 季財測調整分析",
+     "url": "https://www.mddionline.com/business/how-laa-and-diabetes-pressures-shaped-abbott-s-q3-guidance-cut"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

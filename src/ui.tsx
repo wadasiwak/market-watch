@@ -57,7 +57,7 @@ export function GroupTable({ group, data }: { group: Group; data: AppData }) {
         <h3>{group.name}</h3>
         <span className="muted small">
           {group.desc ? `${group.desc}・` : ''}
-          {group.total > group.members.length ? `${group.total} 家中市值前 ${group.members.length}` : `共 ${group.members.length} 家`}・點走勢圖可展開 K 線
+          {group.total > group.members.length ? `${group.total} 家中市值前 ${group.members.length}` : `共 ${group.members.length} ${group.id.startsWith('etf-') ? '檔' : '家'}`}・點走勢圖可展開 K 線
         </span>
       </header>
       <div className="table-wrap">
@@ -103,7 +103,7 @@ export function GroupTable({ group, data }: { group: Group; data: AppData }) {
                         </button>
                       ) : '—'}
                     </td>
-                    <td className="hide-s">{n ? <StanceChip stance={n.stance} /> : <span className="muted small">撰寫中</span>}</td>
+                    <td className="hide-s">{n ? <StanceChip stance={n.stance} /> : <span className="muted small">{c.etf ? '—' : '撰寫中'}</span>}</td>
                   </tr>
                   {open === id && (
                     <tr className="chart-row">

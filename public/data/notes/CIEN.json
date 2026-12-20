@@ -1,0 +1,45 @@
+{
+ "id": "CIEN",
+ "name": "Ciena",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Ciena 最新一季營收年增 33%，下一年度營收目標約 86 億美元，但庫存費用壓低毛利率",
+   "stance": "偏多",
+   "stanceReason": "營收成長快、全年指引上調且新產品訂單到位；短期有庫存提列損失拉低毛利率與每股盈餘。",
+   "business": "Ciena 做光纖網路設備，把資料在城市之間、國家之間與資料中心之間高速傳送。客戶有電信業者、雲端業者與大型網路公司，主力是長距離光傳輸系統。",
+   "latest": "2026 會計年度第四季營收約 17.98 億美元，年增 33.0%；非 GAAP 每股盈餘 1.89 美元（去年同期 0.91 美元），GAAP 每股盈餘 1.47 美元，低於市場預期。毛利率受過剩及過時庫存費用影響，約壓低 3.4 個百分點。公司預期 2027 會計年度營收 86 億美元，上下 2 億美元，第一季營收 18.5 億美元，上下 0.5 億美元。",
+   "bull": [
+    "全年營收指引中間值年增約 33%，顯示資料中心互連與網路升級需求強。",
+    "公司表示已取得超過 5 億美元的 Hyper-Rail 新產品訂單，產品預計 2027 會計年度第一季開始正式供貨。",
+    "董事會核准新的 50 億美元庫藏股計畫。"
+   ],
+   "bear": [
+    "本季每股盈餘低於市場預期，主因是與路由交換與舊型 6500 產品有關的庫存提列。",
+    "營收仰賴少數大型雲端與電信客戶，客戶支出放緩會直接影響訂單。",
+    "新產品開始量產時，成本與良率可能影響毛利率。"
+   ],
+   "watch": [
+    "2027 會計年度第一季財報（預計 2027 年 3 月，公司尚未公告確切日期）：營收是否落在 18.0 億至 19.0 億美元。",
+    "毛利率是否回到庫存費用影響以前的水準。",
+    "Hyper-Rail 的實際供貨時程與新增訂單。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Finviz／公司新聞稿：Ciena Reports Fiscal Fourth Quarter 2026 and Year-End Financial Results",
+     "url": "https://finviz.com/news/432166/ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results"
+    },
+    {
+     "title": "StockAnalysis：Ciena raises fiscal 2027 revenue outlook to $8.6B as inventory charge cuts Q4 margin",
+     "url": "https://stockanalysis.com/news/ciena-q4-fy2026-earnings-raises-outlook/"
+    },
+    {
+     "title": "Quiver Quantitative：Ciena Q4 Revenue Rises 33% to $1.80 Billion",
+     "url": "https://www.quiverquant.com/news/Ciena+Q4+Revenue+Rises+33%25+to+%241.80+Billion"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

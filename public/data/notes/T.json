@@ -1,0 +1,48 @@
+{
+ "id": "T",
+ "name": "AT&T",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "AT&T 第三季光纖與家用網路新增創紀錄，全年獲利預期上調",
+   "stance": "偏多",
+   "stanceReason": "營收與調整後獲利雙雙成長，光纖與家用網路客戶創紀錄，且公司上調全年獲利預期；但手機新增略低於預期，且收購帶來整合成本。",
+   "business": "AT&T 是美國大型電信公司，靠行動電話月租費、家用光纖與固定無線網路、企業連網服務賺錢。客戶遍及美國個人、家庭與企業，近年把資源集中在光纖與 5G。",
+   "latest": "2026 年第三季（10 月 21 日公布）：營收約 323 億美元，年增 5.3%；調整後每股盈餘 0.65 美元，去年同期 0.54 美元。網路客戶淨新增 76.9 萬，其中光纖 44.2 萬、固定無線 32.7 萬，為單季紀錄。手機新增 37.9 萬，略低於彭博統計的預期約 38.7 萬。依一般會計準則的每股盈餘為 0.13 美元，因去年同期含出售 DIRECTV 投資的一次性利益。",
+   "bull": [
+    "光纖覆蓋已超過 3,900 萬個據點，公司稱年底可望超過 4,000 萬，家用網路客戶持續成長。",
+    "公司上調 2026 年調整後每股盈餘預期，原為 2.25 至 2.35 美元，新預期約 2.40 美元。",
+    "自由現金流目標為 2026 年 180 億美元以上、2027 年 190 億美元以上，並持續以股利與買回股票回饋股東。"
+   ],
+   "bear": [
+    "手機淨新增低於分析師預期，美國手機市場競爭激烈，促銷可能壓縮利潤。",
+    "收購 Lumen 與 EchoStar 相關資產，使 2026 年每股盈餘受到約 0.05 美元的整合成本與利息費用影響。",
+    "光纖建設與頻譜取得都需要大量資金，債務與利息負擔值得留意。"
+   ],
+   "watch": [
+    "第四季財報與 2027 年展望，公司尚未公告確切日期，Yahoo 預估為 2027-01-27。",
+    "光纖覆蓋是否如期在 2026 年底達到 4,000 萬個據點以上。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Benton Institute 轉載：AT&T Delivers Strong Third-Quarter 2026 Results",
+     "url": "https://www.benton.org/headlines/att-delivers-strong-third-quarter-2026-results"
+    },
+    {
+     "title": "Cord Cutters News：AT&T 第三季新增 76.9 萬網路客戶創紀錄",
+     "url": "https://cordcuttersnews.com/att-added-a-record-769000-internet-customers-in-q3-2026-as-cable-tv-providers-keep-losing-home-internet/"
+    },
+    {
+     "title": "TelecomLead：AT&T 2026 年第三季營收成長 5.3% 至 323 億美元",
+     "url": "https://telecomlead.com/5g/att-q3-2026-revenue-rises-5-3-to-32-3-billion-as-fiber-5g-and-broadband-growth-drives-earnings-128270?amp=1"
+    },
+    {
+     "title": "AT&T 官方：2026 年第二季財報公告",
+     "url": "https://about.att.com/story/2026/2q-earnings.html"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

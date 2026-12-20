@@ -11,6 +11,7 @@ export interface Company {
   shares?: number
   mcap: number | null // 產生榜單當下的市值（台幣元／美元）
   groups: string[]
+  etf?: boolean // ETF：只有行情與線圖，沒有公司說明
 }
 
 export interface Group {
@@ -37,6 +38,7 @@ export interface Universe {
   twIndustries: Group[]
   semis: Group[]
   us: Group[]
+  etfs: Group[]
   themes: Theme[]
   sectors: { benchmark: { id: string; name: string }; etfs: { id: string; name: string }[] }
   indices: { id: string; name: string; unit?: string }[]

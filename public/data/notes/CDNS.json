@@ -1,0 +1,45 @@
+{
+ "id": "CDNS",
+ "name": "益華電腦",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "益華電腦第三季營收年增 22%，在手訂單創高並調升全年展望",
+   "stance": "偏多",
+   "stanceReason": "營收成長加速、在手訂單創高，公司又調高全年目標，需求有 AI 晶片設計撐腰。不過 GAAP 營業利益率下滑，成長持續性仍待檢驗。",
+   "business": "益華電腦做 EDA（設計晶片用的電腦軟體）、晶片設計用的現成電路模組，以及模擬與驗證用的硬體設備。客戶是半導體公司、系統廠與大型雲端業者，收入多數來自軟體授權與維護的經常性合約。",
+   "latest": "2026 年第三季營收 16.33 億美元，年增 22%，高於公司預期區間 15.95 億至 16.25 億美元。非 GAAP 每股盈餘 2.11 美元（去年同期 1.93 美元），GAAP 每股盈餘 1.05 美元。非 GAAP 營業利益率 44.1%，在手訂單創高達 82 億美元。公司將 2026 全年營收目標調升為 63.87 億至 64.17 億美元，非 GAAP 每股盈餘 8.37 至 8.43 美元；第四季營收目標 16.95 億至 17.25 億美元。",
+   "bull": [
+    "AI 與先進製程使晶片設計更複雜，在手訂單達 82 億美元的新高，營收能見度佳。",
+    "第三季營收高於公司預期，且全年營收與每股盈餘目標都往上調。",
+    "經常性收入占比高，景氣波動時營收相對穩定。"
+   ],
+   "bear": [
+    "GAAP 營業利益率由去年同期 31.8% 降到 26.2%，與非 GAAP 的 44.1% 差距明顯，併購與攤銷成本拉低帳面獲利。",
+    "客戶集中在大型半導體與雲端公司，若它們縮減研發支出，需求可能放緩。",
+    "美中出口管制與地緣政治可能影響中國市場業務。"
+   ],
+   "watch": [
+    "Cadence 通常在 1 月初公告第四季財報日期，目前尚未公告；公司給的第四季營收目標為 16.95 億至 17.25 億美元。",
+    "2027 年全年展望（通常在第四季財報時提出）。",
+    "在手訂單能否持續創高。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Cadence 新聞稿：Cadence Reports Third Quarter 2026 Financial Results",
+     "url": "https://newsroom.cadence.com/press-releases/press-release-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+     "title": "SEC：Cadence 8-K 附件 99.01（2026-10-26）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"
+    },
+    {
+     "title": "Yahoo Finance：Cadence Q3 Earnings Beat Estimates on AI Demand, Outlook Raised",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cadence-q3-earnings-beat-estimates-152500710.html"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

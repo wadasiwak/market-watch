@@ -1,0 +1,48 @@
+{
+ "id": "NEE",
+ "name": "NextEra Energy",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "NextEra 第三季調整後獲利年增近一成，與 Dominion 合併仍待監管機構核准",
+   "stance": "偏多",
+   "stanceReason": "核心獲利穩定成長、再生能源訂單量大，並維持全年預期的高標；但合併案要過多道監管關卡，不確定性不小。",
+   "business": "NextEra 旗下有佛羅里達電力公司（FPL，受管制的電力公司）與 NextEra Energy Resources（美國最大風能與太陽能開發商之一）。收入來自佛州用戶電費，以及賣電與再生能源專案給美國各地客戶。",
+   "latest": "2026 年第三季（10 月 21 日公布）：調整後每股盈餘 1.24 美元，去年同期 1.13 美元，年增約 9.7%；調整後獲利約 25.9 億美元。FPL 貢獻每股 0.77 美元，NextEra Energy Resources 貢獻 0.59 美元。再生能源待施工訂單（backlog）新增 3.7 吉瓦，累計約 36.7 吉瓦。公司維持 2026 年調整後每股盈餘 3.92 至 4.02 美元的預期，並以區間高端為目標。",
+   "bull": [
+    "前三季調整後每股盈餘 3.47 美元，高於去年同期的 3.17 美元，全年達標的能見度高。",
+    "再生能源待施工訂單累計約 36.7 吉瓦，未來數年有穩定的專案可以完工與認列。",
+    "受管制電力公司的電費收入相對穩定，能緩衝再生能源專案的景氣波動。"
+   ],
+   "bear": [
+    "與 Dominion Energy 的全股票合併案規模約 670 億美元，需經維吉尼亞、北卡、南卡等州監管機構與聯邦機構核准，維吉尼亞州長也已介入審查。",
+    "各來源對合併完成時間說法不一，從 2027 年下半年到第四季都有，時程可能延後。",
+    "電力公司與再生能源開發商都需大量資本支出，利率與政策變動會影響成本與專案報酬。"
+   ],
+   "watch": [
+    "維吉尼亞州公司委員會的審查結果，一份報導指其決定期限在 2027 年 1 月。",
+    "第四季財報與 2027 年展望，公司尚未公告確切日期，Yahoo 預估為 2027-01-27。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Quartr：NextEra Energy Q3 2026 財報摘要",
+     "url": "https://quartr.com/events/nextera-energy-inc-nee-q3-2026_3gZXav4T"
+    },
+    {
+     "title": "Securities.io：NextEra 第三季調整後每股盈餘年增 9.7%，待施工訂單達 36.7 吉瓦",
+     "url": "https://www.securities.io/nextera-energy-q3-adjusted-eps-rises-9-7-as-backlog-reaches-36-7-gw/"
+    },
+    {
+     "title": "Power Technology：NextEra、Dominion 合併案股東核准",
+     "url": "https://www.power-technology.com/news/nextera-dominion-merger-shareholder-approval/"
+    },
+    {
+     "title": "S&P Global：NextEra 與 Dominion 合併面臨的監管關卡",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/05/regulatory-hurdles-await-massive-nextera-dominion-energy-merger"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "CRM",
+ "name": "Salesforce",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Salesforce 上季營收年增13%，但下季展望偏保守",
+   "stance": "中性",
+   "stanceReason": "上季營收與獲利優於預期，全年財測小幅上調；但下季成長放緩到8%至10%，且現金流量年減，多空互見。",
+   "business": "Salesforce 提供企業用的雲端軟體，包含客戶關係管理（CRM，幫企業管理客戶與銷售）、客服、行銷與資料分析，靠訂閱費賺錢。近年主打 AI 代理服務 Agentforce，並併購資料整合公司 Informatica。客戶遍及全球各產業的企業。",
+   "latest": "2027 會計年度第三季（截至2026年10月31日）營收約116億美元，年增13%，其中 Informatica 貢獻約4.7億美元。訂閱與支援營收111億美元，年增14%。未來12個月預期認列的合約營收（cRPO）336億美元，年增14%。非 GAAP 每股盈餘4.14美元，年增27%；非 GAAP 營業利益率36.4%。營運現金流16億美元，年減29%。",
+   "bull": [
+    "訂閱營收與 cRPO 都維持約14%的年增，顯示企業客戶續約與新增合約穩定，營收可見度高。",
+    "公司表示第三季 AI 相關訂單年增180%，資料平台 Data 360 的資料量也大幅成長，AI 產品開始帶來實際動能。",
+    "$250億美元的加速股票回購已完成，流通股數減少約14%，每股盈餘因此受惠。"
+   ],
+   "bear": [
+    "第四季營收財測為121.4億至122.9億美元，年增8%至10%，低於市場原先預期，成長明顯放緩。",
+    "美元走強使匯率利多縮水，全年營收財測的名目上調幅度小於固定匯率下的上調幅度。",
+    "營運現金流與自由現金流分別年減29%與33%，且 AI 軟體競爭激烈，能否轉成穩定獲利仍待觀察。"
+   ],
+   "watch": [
+    "第四季（截至2027年1月）財報與2028會計年度財測，公司尚未公告日期。",
+    "cRPO 成長率能否維持在14%上下，以及 AI 產品的實際營收貢獻。",
+    "Informatica 整合後的利益率變化與現金流量是否回升。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Salesforce 新聞稿：Record Third Quarter Fiscal 2027 Results",
+     "url": "https://www.salesforce.com/news/press-releases/2026/12/03/fy27-q3-earnings"
+    },
+    {
+     "title": "Constellation Research：Salesforce delivers strong Q3, Q4 outlook hit by strong US dollar",
+     "url": "https://www.constellationr.com/insights/news/salesforce-delivers-strong-q3-q4-outlook-hit-strong-us-dollar"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

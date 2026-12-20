@@ -1,0 +1,45 @@
+{
+ "id": "COHR",
+ "name": "Coherent",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Coherent 最新一季營收年增約五成，光通訊需求帶動，公司上調全年成長目標",
+   "stance": "偏多",
+   "stanceReason": "營收、毛利率與每股盈餘都優於公司先前預期，下一季指引再往上，但景氣與客戶集中度仍是變數。",
+   "business": "Coherent 做雷射與光通訊零組件。主要產品是資料中心用的光收發模組（插在伺服器與交換器上、把電訊號轉成光訊號的零件），另有工業雷射與材料。客戶包含大型雲端業者與 AI 伺服器供應鏈。",
+   "latest": "2026 會計年度第一季（截至 2026 年 9 月底）營收約 23.70 億美元，年增約 49.9%，扣除已出售事業後年增約 56%。非 GAAP 毛利率 40.6%，年增約 1.84 個百分點；非 GAAP 每股盈餘 2.09 美元，GAAP 每股盈餘 1.90 美元。公司預期下一季營收 25.5 億至 27.5 億美元，非 GAAP 毛利率 40% 至 42%。",
+   "bull": [
+    "本季營收與每股盈餘都高於公司先前指引與市場預期，AI 資料中心的光通訊需求是主要推力。",
+    "公司預期 2027 會計年度扣除出售事業後營收年增超過 60%，並以 2028 年底前非 GAAP 毛利率超過 45% 為目標。",
+    "下一季指引營收 25.5 億至 27.5 億美元，顯示訂單動能仍在。"
+   ],
+   "bear": [
+    "營收高度仰賴 AI 資料中心投資，若雲端業者放緩支出，需求可能快速降溫。",
+    "光模組市場競爭激烈，毛利率目標需要產能擴充與良率配合，達不到就會壓縮獲利。",
+    "公司已給出很高的成長目標，只要實際成績略低於預期，市場反應可能偏負面。"
+   ],
+   "watch": [
+    "下一季財報（預計 2027 年 2 月，公司尚未公告確切日期）：營收是否落在 25.5 億至 27.5 億美元。",
+    "非 GAAP 毛利率能否維持在 40% 至 42% 區間。",
+    "主要雲端客戶資本支出的最新說法。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Finviz／公司新聞稿：Coherent Corp. Reports First Quarter Fiscal 2027 Results",
+     "url": "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results"
+    },
+    {
+     "title": "Zacks：Coherent's Margin Expansion Steals the Spotlight in Q1 FY27",
+     "url": "https://www.zacks.com/stock/news/3029800/coherent-s-margin-expansion-steals-the-spotlight-in-q1-fy27"
+    },
+    {
+     "title": "247WallSt：Coherent Q1 2027: Optical Boom Pushes Revenue to $2.37 Billion",
+     "url": "https://247wallst.com/cards/coherent-q1-2027-earnings-cohr-01m6m6c8nses8fzp5jba8fverb"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "SNDK",
+ "name": "SanDisk",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "SanDisk 上季營收年增近四倍，資料中心需求是主力",
+   "stance": "偏多",
+   "stanceReason": "營收、毛利率與下季財測都優於預期，資料中心需求強勁；但記憶體產業循環明顯，高獲利能否持續需觀察。",
+   "business": "SanDisk 是快閃記憶體（NAND，斷電後仍能存資料的記憶體）大廠，產品包含企業用固態硬碟、手機與電腦用儲存，以及記憶卡等消費產品。客戶涵蓋資料中心業者、品牌廠與零售通路。",
+   "latest": "2027會計年度第一季（截至2026年10月2日）營收110.31億美元，季增23%、年增378%。非 GAAP 毛利率85.1%。非 GAAP 每股盈餘49.51美元（分割前）。資料中心營收48.02億美元，季增61%；邊緣裝置58.32億美元，季增7%；消費型3.97億美元，季減29%。當季花50億美元回購約320萬股。",
+   "bull": [
+    "資料中心營收單季成長61%，AI 帶動的儲存需求成為主要動能。",
+    "下季營收財測122億至126億美元，非 GAAP 毛利率84.5%至85.5%，仍高於前季。",
+    "公司持續回購股票，近兩季合計回購約4%的流通股數。"
+   ],
+   "bear": [
+    "記憶體產業景氣循環明顯，價格若回落，毛利率與獲利可能快速下滑。",
+    "消費型產品營收季減29%，需求相對疲弱。",
+    "目前獲利處於歷史高檔，後續成長的比較基期越來越高。"
+   ],
+   "watch": [
+    "第二季財報（截至2026年底），公司尚未公告日期。",
+    "NAND 報價走勢與資料中心客戶需求是否延續。",
+    "1股拆8股已於2026年11月20日生效，之後財報每股數字須以分割後計算。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Business Wire：Sandisk Reports Fiscal First Quarter 2027 Financial Results",
+     "url": "https://finviz.com/news/412099/sandisk-reports-fiscal-first-quarter-2027-financial-results"
+    },
+    {
+     "title": "StorageNewsletter：Sandisk Fiscal 1Q27 Financial Results",
+     "url": "https://www.storagenewsletter.com/2026/11/10/sandisk-fiscal-1q27-financial-results/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

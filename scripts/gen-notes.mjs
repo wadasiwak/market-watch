@@ -46,7 +46,7 @@ const log = (s) => {
 // ───── 1. 挑對象 → [{ id, kind }] ─────
 function pickTargets() {
   if (arg('ids')) return String(arg('ids')).split(',').map((id) => ({ id, kind: arg('kind', 'regular') }))
-  const all = Object.values(universe.companies).sort((a, b) => (b.mcap ?? 0) - (a.mcap ?? 0))
+  const all = Object.values(universe.companies).filter((c) => !c.etf).sort((a, b) => (b.mcap ?? 0) - (a.mcap ?? 0))
   const post = []
   const pre = []
   const missing = []

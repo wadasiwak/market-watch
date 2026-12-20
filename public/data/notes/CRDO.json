@@ -1,0 +1,44 @@
+{
+ "id": "CRDO",
+ "name": "Credo",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Credo 營收翻倍成長，但毛利率展望下滑且客戶高度集中",
+   "stance": "中性",
+   "stanceReason": "AI 連接需求讓營收大增、財測樂觀，但新產品拉低毛利率，且單一客戶約占一半營收，風險集中。",
+   "business": "Credo 設計高速連接晶片與線纜，例如主動式電纜（AEC，連接伺服器的高速銅線纜），用於 AI 資料中心內部傳輸資料。客戶為大型雲端與 AI 業者。",
+   "latest": "2026 會計年度第二季（截至 10 月 31 日）營收 5.402 億美元，年增 101.5%、季增 12.8%，高於公司預期的 5.25–5.35 億美元。非 GAAP 毛利率 67.6%。第三季營收預估 6.45–6.55 億美元，非 GAAP 毛利率預估 65–67%，低於本季。公司預期 2027 會計年度營收成長逾 85%。",
+   "bull": [
+    "營收年增逾一倍，且連續超出自家財測，第三季預估再季增約 20%。",
+    "公司預期 2027 會計年度營收成長逾 85%，並指下半年成長加速，光學產品開始放量。",
+    "非 GAAP 毛利率仍在 65% 以上，高於多數半導體同業。"
+   ],
+   "bear": [
+    "管理層表示 ZeroFlap 光學產品初期毛利率較低，第三、四季毛利率將受壓；毛利率財測低於市場預期，財報後股價下跌。",
+    "單一客戶 xAI 約占總營收 50%，該客戶採購變動會直接影響業績。",
+    "財測假設現行關稅制度，關稅變動可能影響成本。"
+   ],
+   "watch": [
+    "第三季（截至 1 月）財報，預計 2027 年 3 月初公布，日期尚未公告。",
+    "光學產品放量後毛利率的走勢，以及客戶集中度是否下降。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Credo 8-K：2027 會計年度第二季新聞稿（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026076473/credoq22027ex-991.htm"
+    },
+    {
+     "title": "Zacks：Credo Q2 earnings beat estimates on AI connectivity demand",
+     "url": "https://www.zacks.com/stock/news/3038397/credo-q2-earnings-beat-estimates-on-ai-connectivity-demand"
+    },
+    {
+     "title": "Motley Fool：Why Credo Technology Group Stock Tumbled Today",
+     "url": "https://fool.com/investing/2026/12/02/why-credo-technology-group-stock-tumbled-today"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

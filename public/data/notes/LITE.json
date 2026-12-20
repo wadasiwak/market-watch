@@ -1,0 +1,45 @@
+{
+ "id": "LITE",
+ "name": "Lumentum",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "營收年增136%，但已同意被 Marvell 以股票收購",
+   "stance": "偏多",
+   "stanceReason": "AI 光通訊需求讓營收與獲利率大幅提升、下季財測更高；但收購案要到 2028 年上半年才預計完成，期間變數多。",
+   "business": "Lumentum 製造光通訊用的雷射與光學零件，包括資料中心用的泵浦雷射、光交換器（OCS，用光直接切換訊號而不轉成電）及光收發模組，客戶以雲端與通訊設備商為主。另有工業用高功率雷射。",
+   "latest": "2026 財年第一季（截至 9 月 26 日）營收 12.63 億美元，年增 136.5%、季增 25.5%。非 GAAP 毛利率 53.2%，營業利益率 42.3%，非 GAAP 每股盈餘 4.57 美元；GAAP 每股盈餘 3.54 美元。下一季財測營收 15.75 億至 16.25 億美元，非 GAAP 每股盈餘 5.90 至 6.20 美元。季底現金與短期投資約 20 億美元。11 月 2 日宣布 Marvell 將以全股票方式收購。",
+   "bull": [
+    "營收年增逾一倍，非 GAAP 營業利益率較去年同期提高 23.6 個百分點。",
+    "下一季財測營收中點約 16 億美元，比本季再增約 3.4 億美元，顯示 AI 需求仍強。",
+    "光交換器與 CPO（把光元件封裝進晶片旁）題材，是 Marvell 收購的主要原因，顯示技術受重視。"
+   ],
+   "bear": [
+    "收購為固定換股比例（1 股換 4.5 股 Marvell），預期 2028 年上半年才完成，需通過股東與監管審查，過程變數多。",
+    "報導指出公司業績與 AI 投資循環高度連動，市場擔心 AI 基礎建設成長無法持續。",
+    "交易完成後，工業雷射等非 AI 業務的去向尚不明朗。"
+   ],
+   "watch": [
+    "2027 財年第二季財報，公司尚未公告日期。",
+    "收購案的股東投票與監管審查進度。",
+    "光交換器出貨量與供應是否跟得上需求。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Lumentum Announces First Quarter of Fiscal Year 2027 Financial Results（公司新聞稿）",
+     "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
+    },
+    {
+     "title": "SiliconANGLE：Marvell to acquire Lumentum",
+     "url": "https://siliconangle.com/2026/11/02/marvell-to-acquire-optical-component-maker-lumentum-in-massive-115b-deal/"
+    },
+    {
+     "title": "Quartr：Lumentum Q1 2027 earnings summary",
+     "url": "https://quartr.com/events/lumentum-holdings-inc-lite-q1-2027_3PpxDQiF"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

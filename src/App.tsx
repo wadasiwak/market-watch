@@ -61,11 +61,11 @@ export default function App() {
               行情更新：{fmtTime(data.quotes.generatedAt)}（台灣時間，延遲報價）・<span className="up">紅漲</span><span className="down">綠跌</span>
             </div>
             {page === 'tw' ? (
-              <ListPage data={data} title="台股各產業市值前五大" intro="依證交所／櫃買中心的官方產業分類，上市櫃公司合併計算，每個產業列出市值最大的五家。產業依總市值由大到小排列。" groups={data.universe.twIndustries} />
+              <ListPage data={data} title="台股各產業市值前五大" intro="依證交所／櫃買中心的官方產業分類，上市櫃公司合併計算，每個產業列出市值最大的五家。產業依總市值由大到小排列。" groups={[...data.universe.twIndustries, ...data.universe.etfs.filter((g) => g.id === 'etf-tw')]} />
             ) : page === 'semi' ? (
               <ListPage data={data} title="台灣半導體各環節前十大" intro="把半導體產業鏈拆成 11 個環節，每個環節依市值列出前十大（不足十家則全列）。" groups={data.universe.semis} />
             ) : page === 'us' ? (
-              <ListPage data={data} title="美股主要類別龍頭" intro="美股各主要類別依市值排序的代表公司；半導體列前十大。" groups={data.universe.us} />
+              <ListPage data={data} title="美股主要類別龍頭" intro="美股各主要類別依市值排序的代表公司；半導體列前十大。" groups={[...data.universe.us, ...data.universe.etfs.filter((g) => g.id === 'etf-us')]} />
             ) : page === 'heat' ? (
               <HeatPage data={data} />
             ) : page === 'watch' ? (

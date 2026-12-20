@@ -33,6 +33,9 @@ const closeOf = new Map()
 for (const r of twseDay) closeOf.set(r.Code, num(r.ClosingPrice))
 for (const r of tpexDay) closeOf.set(r.SecuritiesCompanyCode, num(r.Close))
 const priceDate = rocDate(twseDay[0]?.Date)
+// ETF 不在公司基本資料裡，名稱用每日收盤表核對
+const dayName = new Map([...twseDay.map((r) => [r.Code, norm(r.Name)]), ...tpexDay.map((r) => [r.SecuritiesCompanyCode, norm(r.CompanyName)])])
+const twseCodes = new Set(twseDay.map((r) => r.Code))
 
 /** code → { id, name, board, indCode, shares, mcap } */
 const tw = new Map()
@@ -90,6 +93,12 @@ for (const th of cfg.themes) {
     const c = tw.get(code)
     if (!c) problems.push(`[${th.id}] ${code} ${expected}：官方上市櫃名單查無此代號`)
     else if (c.name !== norm(expected)) problems.push(`[${th.id}] ${code} 預期「${expected}」但官方簡稱是「${c.name}」`)
+  }
+}
+for (const g of cfg.etfs.filter((g) => g.market === 'TW')) {
+  for (const [code, expected] of Object.entries(g.pool)) {
+    if (!dayName.has(code)) problems.push(`[${g.id}] ${code} ${expected}：每日收盤表查無此代號`)
+    else if (dayName.get(code) !== norm(expected)) problems.push(`[${g.id}] ${code} 預期「${expected}」但官方名稱是「${dayName.get(code)}」`)
   }
 }
 if (problems.length) {
@@ -150,11 +159,20 @@ for (const th of themes) {
   }
   th.us = th.us.filter((id) => companies[id])
 }
+// ETF：只有行情與線圖，不寫公司說明（etf: true），依設定順序排列
+const etfs = cfg.etfs.map((g) => {
+  for (const [id, name] of Object.entries(g.pool)) {
+    companies[id] = g.market === 'TW'
+      ? { id, market: 'TW', name, yahoo: `${id}.${twseCodes.has(id) ? 'TW' : 'TWO'}`, industry: 'ETF', mcap: null, etf: true }
+      : { id, market: 'US', name, nameEn: id, yahoo: id, mcap: null, etf: true }
+  }
+  return { id: g.id, name: g.name, desc: g.desc, total: Object.keys(g.pool).length, members: Object.keys(g.pool) }
+})
 for (const c of Object.values(companies)) c.groups = []
 // 每家公司反查所屬榜單，公司頁用
-for (const g of [...twIndustries, ...semis, ...us]) for (const id of g.members) companies[id].groups.push(g.id)
+for (const g of [...twIndustries, ...semis, ...us, ...etfs]) for (const id of g.members) companies[id].groups.push(g.id)
 
-writeJson(join(DATA, 'universe.json'), { generatedAt: new Date().toISOString(), twPriceDate: priceDate, companies, twIndustries, semis, us, themes, sectors: { benchmark: cfg.sectorBenchmark, etfs: cfg.sectorEtfs }, indices: cfg.indices })
+writeJson(join(DATA, 'universe.json'), { generatedAt: new Date().toISOString(), twPriceDate: priceDate, companies, twIndustries, semis, us, etfs, themes, sectors: { benchmark: cfg.sectorBenchmark, etfs: cfg.sectorEtfs }, indices: cfg.indices })
 
 // ───── 月營收（官方，單位千元）：逐月累積，每家留 13 個月 ─────
 const revenue = readJson(join(DATA, 'revenue.json'), {})

@@ -41,7 +41,7 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
   }
   checkNoteFile(note, universe).forEach((m) => errors.push(`notes/${f}: ${m}`))
 }
-const noNote = ids.filter((id) => !seen.has(id))
+const noNote = ids.filter((id) => !seen.has(id) && !universe.companies[id].etf)
 if (noNote.length) warns.push(`${noNote.length} 家還沒有說明`)
 
 // 總經週報

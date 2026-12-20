@@ -1,0 +1,49 @@
+{
+ "id": "ANT",
+ "name": "Anthropic",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "Anthropic 年化營收衝破 470 億美元，仍是未上市公司，財報不公開",
+   "stance": "中性",
+   "stanceReason": "營收成長極快，但公司尚未上市、無公開財報，獲利與用電成本等關鍵資料查無公開資料，證據不足以判斷方向。",
+   "business": "Anthropic 是美國人工智慧公司，開發 Claude 系列聊天與寫程式用的 AI 模型。主要靠企業與開發者付費串接模型（API）、企業與個人訂閱方案賺錢，客戶涵蓋各產業的企業。",
+   "latest": "公司於 2026 年 5 月宣布完成 H 輪募資 650 億美元，募資後估值 9,650 億美元，並表示年化營收（把當月營收乘以 12 推算的一年規模）已超過 470 億美元。同年 2 月 G 輪募資 300 億美元，當時估值 3,800 億美元；2025 年底年化營收約 90 億美元以上。目前未上市，沒有經會計師查核的季報，獲利與毛利率查無公開資料。",
+   "bull": [
+    "年化營收在一年內從約 90 億美元以上成長到 470 億美元以上，顯示企業與開發者對其模型需求強勁。",
+    "H 輪募到大量資金，並有亞馬遜、Google 等大型雲端業者參與，營運與運算資源的資金來源充足。",
+    "媒體報導公司可能準備公開上市，一旦上市將需定期公布經查核的財報，透明度會提高。"
+   ],
+   "bear": [
+    "年化營收是推算數字，不等於已認列的實際營收，也看不到獲利狀況；訓練與運行 AI 的運算成本很高。",
+    "AI 模型競爭激烈，OpenAI、Google 等對手持續推出新模型，價格與效能競爭可能壓縮利潤。",
+    "估值已達近兆美元，外界對成長的期待很高，若成長放緩，市場評價可能出現大幅波動。"
+   ],
+   "watch": [
+    "是否正式遞交上市文件並公開財務數字；目前查無確定日期。",
+    "年化營收是否持續成長，以及公司是否公布獲利或現金流狀況。",
+    "新一代 Claude 模型的推出，以及企業客戶採用程度的變化。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Anthropic 官方公告：Series H 募資",
+     "url": "https://www.anthropic.com/news/series-h"
+    },
+    {
+     "title": "TechCrunch：Anthropic 募資 650 億美元，估值逼近 1 兆美元",
+     "url": "https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo/"
+    },
+    {
+     "title": "Anthropic 官方公告：Series G 募資 300 億美元",
+     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
+    },
+    {
+     "title": "Crunchbase News：Anthropic H 輪報導",
+     "url": "https://news.crunchbase.com/ai/anthropic-nears-1t-valuation-65b-seriesh/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

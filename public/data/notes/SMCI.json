@@ -1,0 +1,44 @@
+{
+ "id": "SMCI",
+ "name": "美超微",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "美超微營收大增至 199 億美元，但毛利率僅約 13% 且客戶集中",
+   "stance": "中性",
+   "stanceReason": "AI 伺服器出貨量暴增、全年財測上調，但毛利率偏低且單一客戶占比高，獲利品質仍有疑慮。",
+   "business": "美超微設計與組裝伺服器、儲存與機櫃式系統，主打 AI 伺服器與液冷散熱方案，客戶包含雲端業者、AI 新創與企業。靠出貨整套伺服器賺取營收，毛利率相對較低。",
+   "latest": "2027 會計年度第一季（截至 2026 年 9 月）營收 199 億美元，上一季為 111 億美元，去年同期為 50 億美元。GAAP 毛利率 12.7%，非 GAAP 毛利率 12.8%。第二季營收預估 195–215 億美元；全年營收財測上調至 720–820 億美元，全年毛利率預估 11.8–12.2%。EPS 數字查無完整公開資料。",
+   "bull": [
+    "營收約為去年同期的 4 倍，高於市場預期的 163.9 億美元。",
+    "全年營收財測由 650–720 億美元上調至 720–820 億美元，需求能見度高。",
+    "毛利率較去年同期的 9.3% 回升，顯示規模與產品組合有所改善。"
+   ],
+   "bear": [
+    "單一客戶占營收 44%，若該客戶減少採購，業績會大幅波動。",
+    "毛利率僅約 12–13%，全年預估 11.8–12.2% 隱含下半年更低，產品組合偏向低毛利大單。",
+    "營收暴增使營運資金需求大，供應鏈或零組件供給出問題時，交貨與獲利都可能受影響。"
+   ],
+   "watch": [
+    "第二季（截至 12 月）財報，預計 2027 年 2 月初公布，日期尚未公告。",
+    "毛利率能否守住 12% 左右，以及最大客戶占比是否下降。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Supermicro 新聞稿：2027 會計年度第一季財報",
+     "url": "https://www.supermicro.com/en/pressreleases/supermicro-announces-first-quarter-fiscal-year-2027-financial-results"
+    },
+    {
+     "title": "Supermicro FQ127 Prepared Remarks",
+     "url": "https://s204.q4cdn.com/707617056/files/content_files/FQ127-Prepared-Remarks.pdf"
+    },
+    {
+     "title": "StorageNewsletter：Supermicro Fiscal 1Q27 Financial Results",
+     "url": "https://www.storagenewsletter.com/2026/12/15/supermicro-fiscal-1q27-financial-results/"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

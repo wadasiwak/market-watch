@@ -1,0 +1,42 @@
+{
+ "id": "UAL",
+ "name": "聯合航空",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "營收創高成長，但油價大漲壓縮獲利，第四季獲利預期明顯偏低",
+   "stance": "中性",
+   "stanceReason": "營收年增約17%、需求強勁，但燃油成本暴增，第四季每股盈餘預估區間低於市場原先預期，多空拉鋸。",
+   "business": "聯合航空是美國三大航空公司之一，靠客運機票、貨運與哩程忠誠計畫賺錢。主要市場為美國國內與跨洋國際航線，商務客與高艙等旅客是重要收入來源。",
+   "latest": "2026年第三季（公司於10月20日公布）總營收約179億美元，年增約17.4%，但運力僅增約1.3%，代表每個座位賺得更多。調整後每股盈餘2.54美元，略低於市場預期的2.57美元；依一般會計準則為3.14美元。燃油費用年增約18億美元、增幅約61.6%。公司預告第四季營收年增逾20%，但調整後每股盈餘僅0.50至1.50美元，低於市場預期約1.76美元。",
+   "bull": [
+    "營收成長明顯快於運力成長，顯示票價與高價艙等需求強，公司預告第四季營收年增幅度將更大。",
+    "高價艙位與忠誠計畫收入較不易受景氣波動影響，有助於穩定獲利。"
+   ],
+   "bear": [
+    "燃油費用年增逾六成，若油價持續高檔，會直接侵蝕獲利，第四季每股盈餘預估區間已明顯低於市場預期。",
+    "航空業對景氣與國際情勢敏感，需求若轉弱，高成本結構將放大獲利波動。"
+   ],
+   "watch": [
+    "第四季財報與2027年展望：Yahoo預估日為2027-01-26，公司正式日期尚待公告。",
+    "國際油價走勢與公司對燃油成本的說明。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "United Delivers Record 17% Revenue Growth in Q3（公司新聞稿，Finviz轉載）",
+     "url": "https://finviz.com/news/404790/united-delivers-record-17-revenue-growth-in-q3-and-expects-record-q4-revenue-growth-underpinned-by-accelerating-customer-investments"
+    },
+    {
+     "title": "Airways Magazine：United record Q3 revenue, fuel costs 2026",
+     "url": "https://www.airwaysmag.com/new-post/united-record-q3-revenue-fuel-costs-2026"
+    },
+    {
+     "title": "Quartr：United Airlines Q3 2026 earnings summary",
+     "url": "https://quartr.com/events/united-airlines-holdings-inc-ual-q3-2026_3gKYAXUn"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

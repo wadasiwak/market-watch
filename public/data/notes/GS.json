@@ -1,0 +1,49 @@
+{
+ "id": "GS",
+ "name": "高盛",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "高盛第三季獲利年增，股票交易營收大增72%",
+   "stance": "中性",
+   "stanceReason": "營收與獲利年增且優於預期，但獲利較第二季下滑20%，且高度依賴交易與投資銀行景氣，後續動能有不確定性。",
+   "business": "高盛是美國大型投資銀行，主要收入來自全球銀行與市場業務（投資銀行承銷、併購顧問、股票與固定收益交易），以及資產與財富管理，客戶以企業、金融機構、政府與高資產個人為主。",
+   "latest": "2026年第三季淨營收186.8億美元，年增23%、季減8%；每股盈餘17.01美元，去年同期12.25美元；淨利52.9億美元，去年同期40.9億美元，但較第二季的66.3億美元減少20%。全球銀行與市場業務營收134.6億美元，年增32%；其中股票交易營收64.4億美元，年增72%。資產與財富管理營收50.5億美元，年增14%。",
+   "bull": [
+    "股票交易營收年增72%，顯示市場活動熱絡，帶動全球銀行與市場業務年增32%。",
+    "資產與財富管理營收年增14%，有助提高收入的穩定度。",
+    "第三季營收與每股盈餘皆優於市場預期，獲利較去年同期明顯成長。"
+   ],
+   "bear": [
+    "淨利較第二季減少20%，營收也季減8%，顯示高點後動能有放緩跡象。",
+    "業績高度依賴交易與投資銀行，市場波動降低或交易量下滑時，收入可能明顯回落。",
+    "公司不提供季度數字財測，後續表現能見度有限；監管與總體經濟不確定性亦是風險。"
+   ],
+   "watch": [
+    "2027年1月19日公布第四季及2026全年財報。",
+    "投資銀行承銷與併購案量是否延續回升。",
+    "資產與財富管理業務的長期成長與獲利貢獻。"
+   ],
+   "earningsDate": "2027-01-19",
+   "sources": [
+    {
+     "title": "高盛SEC 8-K：2026年第三季財報新聞稿",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000886982/000088698226000529/a3q26gsearningsresults.htm"
+    },
+    {
+     "title": "Zacks：Goldman Q3 Earnings Beat on Strong Equities, IB Revenues",
+     "url": "https://www.zacks.com/stock/news/3006356/goldman-q3-earnings-beat-on-strong-equities-ib-revenues-shares-rise"
+    },
+    {
+     "title": "高盛：2027年財報電話會議日程公告",
+     "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/conference-call-dates-to-announce-2027-earnings-results"
+    },
+    {
+     "title": "Private Banker International：Goldman Sachs Q3 profit climbs 29% on equities boom",
+     "url": "https://www.privatebankerinternational.com/news/goldman-sachs-q3-profit-climbs-29-on-equities-boom"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

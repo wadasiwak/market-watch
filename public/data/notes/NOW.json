@@ -1,0 +1,41 @@
+{
+ "id": "NOW",
+ "name": "ServiceNow",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "第三季訂閱營收年增21%，全年財測小幅上調",
+   "stance": "偏多",
+   "stanceReason": "訂閱營收與合約積壓穩定成長、獲利率維持三成以上，但併購攤提讓會計獲利偏低，且軟體業競爭與 AI 變數仍多。",
+   "business": "ServiceNow 提供雲端工作流程軟體，企業用它處理 IT 服務、員工與客戶服務等流程，主要靠按年訂閱收費。近年把 AI 代理（能自動執行任務的 AI 程式）放進產品，客戶以大型企業與政府機構為主。",
+   "latest": "2026 年第三季（截至 9 月）訂閱營收 39.88 億美元，年增 21%；總營收 41.06 億美元，年增 20.5%。非 GAAP 營業利益率 32.5%，非 GAAP 每股盈餘 1.00 美元，自由現金流 8.22 億美元。未來 12 個月預期認列的合約金額（cRPO）136.5 億美元，年增 20.5%。公司預期第四季訂閱營收 42.45 億至 42.55 億美元，全年 157.8 億至 157.9 億美元。",
+   "bull": [
+    "訂閱營收連續維持約兩成成長，且高於公司自己先前給的財測區間，顯示企業續約與擴大採用穩定。",
+    "自由現金流率約兩成，全年自由現金流率財測調高 1 個百分點，財務體質穩健。",
+    "資安等新能力（如 Armis、Veza 相關技術）併入平台，有機會增加單一客戶的銷售項目。"
+   ],
+   "bear": [
+    "併購使 GAAP 營業利益率僅 9.5%，遠低於非 GAAP 的 32.5%，會計獲利與調整後數字落差大。",
+    "第四季 cRPO 成長預期為 18.5%，低於第三季的 20.5%，成長動能有放緩跡象。",
+    "企業軟體競爭激烈，AI 工具可能改變客戶採購方式，成長能否持續仍有不確定性。"
+   ],
+   "watch": [
+    "第四季財報與 2027 年財測，公司尚未公告日期。",
+    "cRPO 成長率是否守住 18% 以上。",
+    "併購整合進度與 GAAP 獲利率變化。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "ServiceNow Reports Third Quarter 2026 Financial Results（公司新聞稿）",
+     "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+     "title": "Quartr：ServiceNow Q3 2026 earnings summary",
+     "url": "https://quartr.com/events/servicenow-now-q3-2026_3gnKPsN5"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}
