@@ -1,7 +1,7 @@
 // 類別強弱頁（含美台對應）與我的追蹤頁
 import { useEffect, useState } from 'react'
 import type { AppData, Theme } from './types'
-import { KIND_LABEL, PERIOD_LABEL, type Period, addDays, avgChange, companyHref, fmtDate, markSeen, setWatch, unseenIds, useSeen, useWatch } from './lib'
+import { KIND_LABEL, PERIOD_LABEL, type Period, addDays, avgChange, fmtYi, foreignValue, companyHref, fmtDate, markSeen, setWatch, unseenIds, useSeen, useWatch } from './lib'
 import { DivergingBar, GroupTable, Pct, StanceChip } from './ui'
 
 // ───────────────────────── 類別強弱 ─────────────────────────
@@ -44,6 +44,7 @@ export function HeatPage({ data }: { data: AppData }) {
         <RankCard title="半導體各環節強弱" note={`各環節前十大的${PERIOD_LABEL[period]}平均漲跌`} rows={groupRows(universe.semis, 'semi')} />
       </div>
       <RankCard title="台股各產業強弱" note={`各產業市值前五大的${PERIOD_LABEL[period]}平均漲跌・點產業名稱看成員`} rows={groupRows(universe.twIndustries, 'tw')} twoCol />
+      <FlowRank data={data} period={period} />
       <RankCard title="美股各類別強弱" note={`本站美股榜單各類別成員的${PERIOD_LABEL[period]}平均漲跌`} rows={groupRows(universe.us, 'us')} />
     </>
   )
@@ -77,6 +78,40 @@ function ThemeCard({ th, data, period }: { th: Theme; data: AppData; period: Per
         <Side label="台股" ids={th.tw} avg={tw} />
       </div>
     </article>
+  )
+}
+
+/** 外資資金流向：各產業榜單成員的外資買賣超估計金額加總。期間對應：今日=1 日、近一週=5 日、近一月=全部已累積天數（最多 20） */
+function FlowRank({ data, period }: { data: AppData; period: Period }) {
+  const n = data.flows.dates.length
+  if (!n) return null
+  const days = Math.min(n, period === 'pct' ? 1 : period === 'w1' ? 5 : 20)
+  const rows = [...data.universe.twIndustries.map((g) => ({ g, page: 'tw' })), ...data.universe.semis.map((g) => ({ g, page: 'semi' }))]
+    .map(({ g, page }) => {
+      const vs = g.members.map((id) => foreignValue(id, data, days)).filter((v): v is number => v != null)
+      return { key: g.id, label: g.name, href: `#/${page}/${g.id}`, v: vs.length ? vs.reduce((a, b) => a + b, 0) : null }
+    })
+    .filter((r): r is typeof r & { v: number } => r.v != null)
+    .sort((a, b) => b.v - a.v)
+  const max = Math.max(...rows.map((r) => Math.abs(r.v)), 1)
+  return (
+    <section className="card" id="flow-rank">
+      <header className="card-head">
+        <h2>外資資金流向（台股）</h2>
+        <span className="muted small">各類別榜單成員近 {days} 個交易日外資買賣超的估計金額加總（至 {fmtDate(data.flows.dates[n - 1])}）{days < (period === 'm1' ? 20 : period === 'w1' ? 5 : 1) ? '・資料逐日累積中' : ''}</span>
+      </header>
+      <ol className="rank-list two">
+        {rows.map((r, i) => (
+          <li key={r.key}>
+            <span className="rank-n muted small">{i + 1}</span>
+            <span className="rank-label"><a href={r.href}>{r.label}</a></span>
+            <DivergingBar v={r.v} max={max} />
+            <span className={`num ${r.v > 0 ? 'up' : r.v < 0 ? 'down' : 'flat'}`}>{fmtYi(r.v)}</span>
+          </li>
+        ))}
+      </ol>
+      <p className="small muted">只計入各類別榜單上的公司（產業前五大、各環節前十大），不是整個產業的總額；同一家公司可能同時出現在產業與半導體環節。</p>
+    </section>
   )
 }
 

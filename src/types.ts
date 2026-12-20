@@ -53,6 +53,8 @@ export interface Quote {
   hi52: number | null
   lo52: number | null
   spark: number[]
+  vol?: number | null // 最新成交量（股）
+  vr?: number | null // 量比：相對前 20 日均量的倍數
   t: number // 報價時間（epoch 秒）
   cur: string
 }
@@ -133,6 +135,14 @@ export interface Fundamental {
   official: boolean
 }
 
+/** 三大法人買賣超（台股）：dates 由舊到新；items[id] 的 f/t/d 與 dates 等長，單位為股 */
+export interface Flows {
+  generatedAt: string
+  dates: string[]
+  market: Record<string, { f: number; t: number; d: number; total: number } | null> // 上市全市場，單位元
+  items: Record<string, { f: number[]; t: number[]; d: number[] }>
+}
+
 export interface AppData {
   universe: Universe
   quotes: Quotes
@@ -140,5 +150,6 @@ export interface AppData {
   macro: Macro | null
   notesIndex: NotesIndex
   revenue: Record<string, RevenueRow[]>
+  flows: Flows
   fundamentals: { generatedAt: string; officialDate: string | null; items: Record<string, Fundamental> }
 }

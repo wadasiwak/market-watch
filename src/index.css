@@ -290,3 +290,5 @@ button.term:hover { color: var(--accent); }
 .alerts a { color: var(--ink); }
 .chip.new { background: var(--up); color: #fff; font-weight: 600; flex-shrink: 0; }
 .chip.soon { background: var(--accent); color: #fff; font-weight: 600; flex-shrink: 0; }
+.hot { color: var(--up); font-weight: 650; }
+td .dbar { min-width: 8rem; }

@@ -3,7 +3,7 @@ import type { AppData, Group, MacroRow, Note, NoteEntry } from './types'
 import { KIND_LABEL, addDays, companyHref, dir, fmtDate, fmtPct, fmtPrice, fmtTime, loadNote, marketCap, todayTW } from './lib'
 import { DivergingBar, GroupTable, Pct, StanceChip, Star } from './ui'
 import { Chart } from './chart'
-import { avgChange, isWatched, markSeen } from './lib'
+import { avgChange, fmtLots, fmtYi, foreignValue, isWatched, markSeen } from './lib'
 import { GlossaryList, Term, gloss } from './glossary'
 
 // ───────────────────────── 總覽 ─────────────────────────
@@ -36,6 +36,7 @@ export function Home({ data }: { data: AppData }) {
       <TodayBrief data={data} />
       <HeatTeaser data={data} />
       {macro && <MacroCard data={data} />}
+      <FlowsCard data={data} />
       <EarningsCard data={data} />
       <Movers data={data} />
       <LatestNotes data={data} />
@@ -169,6 +170,64 @@ function MacroCard({ data }: { data: AppData }) {
   )
 }
 const RegionTag = ({ r }: { r: MacroRow }) => <span className={`tag region-${r.region === '美國' ? 'us' : r.region === '台灣' ? 'tw' : 'x'}`}>{r.region}</span>
+
+/** 首頁：外資與量能。金額是「買賣超股數 × 最新股價」的估計值 */
+function FlowsCard({ data }: { data: AppData }) {
+  const { flows, universe, quotes } = data
+  const last = flows.dates.at(-1)
+  if (!last) return null
+  const m = flows.market[last]
+  const rows = Object.keys(flows.items)
+    .filter((id) => universe.companies[id] && !universe.companies[id].etf)
+    .map((id) => ({ c: universe.companies[id], v: foreignValue(id, data, 1) }))
+    .filter((r): r is typeof r & { v: number } => r.v != null && r.v !== 0)
+    .sort((a, b) => b.v - a.v)
+  const hot = Object.values(universe.companies)
+    .filter((c) => !c.etf && quotes.quotes[c.id]?.vr != null)
+    .map((c) => ({ c, vr: quotes.quotes[c.id].vr!, pct: quotes.quotes[c.id].pct }))
+    .sort((a, b) => b.vr - a.vr)
+  const List = ({ title, list }: { title: string; list: typeof rows }) => (
+    <div>
+      <h4>{title}</h4>
+      <ol className="movers">
+        {list.map(({ c, v }) => (
+          <li key={c.id}><a href={companyHref(c.id)}>{c.name} <span className="muted small">{c.id}</span></a><span className={`num ${v > 0 ? 'up' : 'down'}`}>{fmtYi(v)}</span></li>
+        ))}
+      </ol>
+    </div>
+  )
+  const Hot = ({ title, market }: { title: string; market: 'TW' | 'US' }) => (
+    <div>
+      <h4>{title}</h4>
+      <ol className="movers">
+        {hot.filter((r) => r.c.market === market).slice(0, 5).map(({ c, vr, pct }) => (
+          <li key={c.id}><a href={companyHref(c.id)}>{c.name} <span className="muted small">{c.id}</span></a><span className="num">{vr.toFixed(1)} 倍　<Pct v={pct} /></span></li>
+        ))}
+      </ol>
+    </div>
+  )
+  return (
+    <section className="card" id="flows">
+      <header className="card-head">
+        <h2>🏦 外資動向與量能</h2>
+        <span className="muted small">法人資料：證交所、櫃買中心（{fmtDate(last)}）・只統計本站榜單內的公司</span>
+      </header>
+      {m && (
+        <p>
+          <strong>上市<Term name="三大法人" />當天合計{m.total >= 0 ? '買超' : '賣超'} <span className={m.total >= 0 ? 'up' : 'down'}>{fmtYi(Math.abs(m.total)).replace('+', '')}</span>元：</strong>
+          <Term name="外資" /> <span className={`num ${m.f >= 0 ? 'up' : 'down'}`}>{fmtYi(m.f)}</span>、<Term name="投信" /> <span className={`num ${m.t >= 0 ? 'up' : 'down'}`}>{fmtYi(m.t)}</span>、<Term name="自營商" /> <span className={`num ${m.d >= 0 ? 'up' : 'down'}`}>{fmtYi(m.d)}</span>。
+        </p>
+      )}
+      <div className="grid4">
+        <List title="外資買超前五（估計金額）" list={rows.slice(0, 5)} />
+        <List title="外資賣超前五（估計金額）" list={rows.slice(-5).reverse()} />
+        <Hot title="台股量能放大前五（量比）" market="TW" />
+        <Hot title="美股量能放大前五（量比）" market="US" />
+      </div>
+      <p className="small muted">估計金額＝<Term name="買賣超" />股數 × 最新股價。<Term name="量比" />＝當天成交量 ÷ 前 20 日平均量。法人買超或爆量都不代表股價之後會漲。</p>
+    </section>
+  )
+}
 
 function EarningsCard({ data }: { data: AppData }) {
   const today = todayTW()
@@ -371,6 +430,7 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
         <section className="card"><h2>📝 公司說明</h2><p className="muted">這家公司的說明還在撰寫排程中，請過幾天再來看看。</p></section>
       )}
 
+      <VolumeFlowCard data={data} id={id} />
       <FundamentalsCard data={data} id={id} />
       {rev && rev.length > 0 && <RevenueCard rows={rev} />}
     </>
@@ -437,6 +497,56 @@ function Sources({ list }: { list: { title: string; url: string }[] }) {
         {list.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a></li>)}
       </ul>
     </details>
+  )
+}
+
+/** 公司頁：量能（台美股都有）＋三大法人逐日買賣超（僅台股） */
+function VolumeFlowCard({ data, id }: { data: AppData; id: string }) {
+  const c = data.universe.companies[id]
+  const q = data.quotes.quotes[id]
+  const it = data.flows.items[id]
+  const dates = data.flows.dates
+  if (!q || (q.vol == null && !it)) return null
+  const tw = c.market === 'TW'
+  const volText = q.vol == null ? '—' : tw ? `${Math.round(q.vol / 1000).toLocaleString('en-US')} 張` : q.vol >= 1e6 ? `${(q.vol / 1e6).toFixed(1)} 百萬股` : `${q.vol.toLocaleString('en-US')} 股`
+  const sum = (a: number[], n: number) => a.slice(-n).reduce((x, y) => x + y, 0)
+  const show = it ? dates.map((d, i) => ({ d, f: it.f[i], t: it.t[i], dl: it.d[i] })).slice(-10).reverse() : []
+  const max = Math.max(...show.map((r) => Math.abs(r.f)), 1)
+  const Lots = ({ v }: { v: number }) => <span className={`num ${v > 0 ? 'up' : v < 0 ? 'down' : 'flat'}`}>{fmtLots(v)}</span>
+  return (
+    <section className="card" id="volflow">
+      <header className="card-head">
+        <h2>🏦 量能{it ? '與三大法人' : ''}</h2>
+        <span className="muted small">{it ? `法人資料：${c.board === 'O' ? '櫃買中心' : '證交所'}・單位：張（1 張＝1,000 股）` : '成交量來源：Yahoo 財經'}</span>
+      </header>
+      <div className="stats flat">
+        <div><span className="muted small">最新成交量</span><span className="num stat-v">{volText}</span></div>
+        <div><span className="muted small"><Term name="量比" /></span><span className={`num stat-v ${q.vr != null && q.vr >= 2 ? 'hot' : ''}`}>{q.vr == null ? '—' : `${q.vr.toFixed(1)} 倍`}</span><span className="muted small">{q.vr == null ? '' : q.vr >= 2 ? '明顯比平常熱絡' : q.vr >= 1.2 ? '比平常多' : q.vr <= 0.7 ? '比平常清淡' : '和平常差不多'}</span></div>
+        {it && <div><span className="muted small"><Term name="外資" />近 {Math.min(5, dates.length)} 日合計</span><span className="stat-v"><Lots v={sum(it.f, 5)} /> 張</span><span className="muted small">約 {fmtYi(foreignValue(id, data, 5))}元</span></div>}
+        {it && <div><span className="muted small"><Term name="投信" />近 {Math.min(5, dates.length)} 日合計</span><span className="stat-v"><Lots v={sum(it.t, 5)} /> 張</span></div>}
+      </div>
+      {it && (
+        <div className="table-wrap">
+          <table>
+            <thead><tr><th>日期</th><th className="r"><Term name="外資" /></th><th className="hide-s" /><th className="r"><Term name="投信" /></th><th className="r"><Term name="自營商" /></th><th className="r">合計</th></tr></thead>
+            <tbody>
+              {show.map((r) => (
+                <tr key={r.d}>
+                  <td className="nowrap">{fmtDate(r.d)}</td>
+                  <td className="r"><Lots v={r.f} /></td>
+                  <td className="hide-s"><DivergingBar v={r.f} max={max} /></td>
+                  <td className="r"><Lots v={r.t} /></td>
+                  <td className="r"><Lots v={r.dl} /></td>
+                  <td className="r"><strong><Lots v={r.f + r.t + r.dl} /></strong></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {it && dates.length < 10 && <p className="small muted">本站自 2026 年 12 月起逐日累積，之後會顯示最近 10 個交易日。</p>}
+      <p className="small muted">{it ? '正數是買超、負數是賣超。' : ''}法人買賣與成交量只是已發生的事實，不能用來預測股價。</p>
+    </section>
   )
 }
 
@@ -551,6 +661,8 @@ export function About({ data }: { data: AppData }) {
             <tr><td>台股產業分類、股本、月營收</td><td>臺灣證券交易所、櫃買中心開放資料</td><td>每日</td></tr>
             <tr><td>半導體各環節分類</td><td>本站整理（公司代號與官方名單逐一比對）</td><td>不定期</td></tr>
             <tr><td>K 線與技術指標</td><td>Yahoo 財經日線；均線、布林通道、KD、RSI、MACD 由本站依公開公式計算</td><td>同行情</td></tr>
+            <tr><td>三大法人買賣超（台股）</td><td>臺灣證券交易所、櫃買中心每日公布資料；金額為「股數 × 最新股價」的估計</td><td>每個交易日收盤後</td></tr>
+            <tr><td>成交量、量比</td><td>Yahoo 財經；量比由本站計算（當天量 ÷ 前 20 日均量）</td><td>同行情</td></tr>
             <tr><td>類別強弱、美台對應主題</td><td>榜單成員漲跌幅的等權平均；美股類股採對應 ETF；主題成員為本站整理</td><td>同行情</td></tr>
             <tr><td>財報日期、近四季 EPS、配息</td><td>Yahoo 財經</td><td>每日</td></tr>
             <tr><td>台股本益比、殖利率、股價淨值比</td><td>臺灣證券交易所、櫃買中心開放資料</td><td>每日</td></tr>

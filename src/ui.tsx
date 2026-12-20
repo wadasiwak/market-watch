@@ -71,6 +71,7 @@ export function GroupTable({ group, data }: { group: Group; data: AppData }) {
               <th className="r hide-s">近一週</th>
               <th className="r hide-s">近一月</th>
               <th className="r hide-m">市值</th>
+              <th className="r hide-m">量比</th>
               <th>近 30 日</th>
               <th className="hide-s">觀點傾向</th>
             </tr>
@@ -96,6 +97,7 @@ export function GroupTable({ group, data }: { group: Group; data: AppData }) {
                     <td className="r hide-s"><Pct v={q?.w1} /></td>
                     <td className="r hide-s"><Pct v={q?.m1} /></td>
                     <td className="r hide-m num">{marketCap(c, q)}</td>
+                    <td className="r hide-m num">{q?.vr == null ? '—' : <span className={q.vr >= 2 ? 'hot' : ''}>{q.vr.toFixed(1)} 倍</span>}</td>
                     <td>
                       {q ? (
                         <button className={`spark-btn ${open === id ? 'on' : ''}`} onClick={() => toggle(id)} aria-expanded={open === id} aria-label={`${open === id ? '收合' : '展開'}${c.name}的 K 線圖`} title="展開 K 線與技術指標">
@@ -107,7 +109,7 @@ export function GroupTable({ group, data }: { group: Group; data: AppData }) {
                   </tr>
                   {open === id && (
                     <tr className="chart-row">
-                      <td colSpan={9}><Chart id={id} market={c.market} /></td>
+                      <td colSpan={10}><Chart id={id} market={c.market} /></td>
                     </tr>
                   )}
                 </Fragment>

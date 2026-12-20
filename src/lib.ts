@@ -15,7 +15,7 @@ async function getJson<T>(name: string, fallback?: T): Promise<T> {
 }
 
 export async function loadAll(): Promise<AppData> {
-  const [universe, quotes, calendar, macro, notesIndex, revenue, fundamentals] = await Promise.all([
+  const [universe, quotes, calendar, macro, notesIndex, revenue, fundamentals, flows] = await Promise.all([
     getJson<AppData['universe']>('universe'),
     getJson<AppData['quotes']>('quotes'),
     getJson<AppData['calendar']>('calendar', { generatedAt: '', earnings: {} }),
@@ -23,8 +23,9 @@ export async function loadAll(): Promise<AppData> {
     getJson<AppData['notesIndex']>('notes-index', {}),
     getJson<AppData['revenue']>('revenue', {}),
     getJson<AppData['fundamentals']>('fundamentals', { generatedAt: '', officialDate: null, items: {} }),
+    getJson<AppData['flows']>('flows', { generatedAt: '', dates: [], market: {}, items: {} }),
   ])
-  return { universe, quotes, calendar, macro, notesIndex, revenue, fundamentals }
+  return { universe, quotes, calendar, macro, notesIndex, revenue, fundamentals, flows }
 }
 
 export const noteFile = (id: string) => id.replace(/[^\w-]/g, '_')
@@ -165,6 +166,23 @@ export function toggleFont() {
   fontListeners.forEach((f) => f())
 }
 export const useBigFont = () => useSyncExternalStore((cb) => (fontListeners.add(cb), () => fontListeners.delete(cb)), readBig)
+
+// ───── 三大法人：最近 n 個交易日外資買賣超的估計金額（股數 × 最新股價，單位元）─────
+export function foreignValue(id: string, data: AppData, days: number): number | null {
+  const it = data.flows.items[id]
+  const p = data.quotes.quotes[id]?.p
+  if (!it || p == null) return null
+  return it.f.slice(-days).reduce((a, b) => a + b, 0) * p
+}
+/** 金額（元）→「+12.3 億」；不足 0.1 億用「萬」 */
+export function fmtYi(v: number | null | undefined): string {
+  if (v == null) return '—'
+  const sign = v > 0 ? '+' : v < 0 ? '−' : ''
+  const a = Math.abs(v)
+  return a >= 1e7 ? `${sign}${(a / 1e8).toFixed(a >= 1e10 ? 0 : 1)} 億` : `${sign}${Math.round(a / 1e4).toLocaleString('en-US')} 萬`
+}
+/** 股數 → 張（千股），帶正負號 */
+export const fmtLots = (shares: number) => `${shares > 0 ? '+' : shares < 0 ? '−' : ''}${Math.round(Math.abs(shares) / 1000).toLocaleString('en-US')}`
 
 // ───── 類別漲跌：成員的等權平均 ─────
 export type Period = 'pct' | 'w1' | 'm1'

@@ -1,6 +1,7 @@
 // 抓行情 → public/data/quotes.json（GitHub Actions 每個交易日跑數次；本機也可跑）
 //
 // 每檔打一次 Yahoo chart API（range=1y 日線，不需 crumb），算出：
+//   vol 最新成交量（股）、vr 量比（相對前 20 日均量）、
 //   p 現價、chg/pct 當日漲跌、w1/m1 近 5/21 個交易日漲跌幅、hi52/lo52、spark 近 30 日收盤、t 報價時間
 // 同一份回應順便寫出 K 線檔 public/data/charts/<id>.json（近一年日線 d/o/h/l/c/v 六個等長陣列，技術指標在前端算）。
 // charts/ 不進 git：每次部署現抓；抓不到的檔，前端顯示「線圖暫時無法取得」。
@@ -50,8 +51,14 @@ async function quote(id, symbol) {
   const hist = lastIsToday ? days.slice(0, -1) : days // 不含今天的歷史收盤
   const prevClose = hist.at(-1)?.c
   const back = (n) => hist.at(-n)?.c
+  // 量能：最新一根的成交量，以及它相對前 20 個交易日均量的倍數（量比）
+  const vol = bars.at(-1)?.[5] ?? null
+  const prior = bars.slice(-21, -1).map((b) => b[5]).filter((x) => x > 0)
+  const avg20 = prior.length >= 10 ? prior.reduce((a, b) => a + b, 0) / prior.length : null
   return {
     p: round(p, p < 10 ? 3 : 2),
+    vol,
+    vr: vol && avg20 ? round(vol / avg20) : null,
     chg: round(p - prevClose),
     pct: pctFrom(p, prevClose),
     w1: pctFrom(p, back(5)),

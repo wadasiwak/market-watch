@@ -126,6 +126,24 @@ try {
   ok((await fs()) > f0 + 2, '大字模式重新整理後仍在')
   await page.click('.font-btn')
 
+  // 4f. 外資與量能
+  ok(await page.locator('#volflow').innerText().then((t) => t.includes('量比') && t.includes('外資') && t.includes('投信')), '台股公司頁有量能與三大法人')
+  ok((await page.locator('#volflow tbody tr').count()) >= 2, '三大法人逐日列數 ≥ 2')
+  await page.locator('#volflow').screenshot({ path: join(SHOTS, '13-volflow.png') })
+  await page.goto(BASE + '#/c/NVDA')
+  await page.waitForSelector('#volflow')
+  ok((await page.locator('#volflow table').count()) === 0, '美股公司頁只有量能、沒有三大法人表')
+  await page.goto(BASE + '#/')
+  await page.waitForSelector('#flows')
+  ok((await page.locator('#flows .movers li').count()) === 20, '首頁外資買賣超與量能放大各五名')
+  await page.locator('#flows').screenshot({ path: join(SHOTS, '14-home-flows.png') })
+  await page.goto(BASE + '#/heat')
+  await page.waitForSelector('#flow-rank')
+  ok((await page.locator('#flow-rank .rank-list li').count()) >= 40, '類別強弱頁有外資資金流向排行')
+  await page.locator('#flow-rank').screenshot({ path: join(SHOTS, '15-flow-rank.png') })
+  await page.goto(BASE + '#/c/2330')
+  await page.waitForSelector('#fundamentals')
+
   // 4e. 追蹤更新提示：把已讀日期改舊，模擬「之後有新說明」
   await page.evaluate(() => {
     const seen = JSON.parse(localStorage.getItem('mw-seen-v1') || '{}')

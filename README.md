@@ -11,6 +11,8 @@
 | `quotes.json` 行情 | `fetch-quotes.mjs` | Yahoo chart API | GitHub Actions（cron） | 交易日 8 次 |
 | `charts/<id>.json` 近一年日 K（不進 git） | `fetch-quotes.mjs` 同一次請求 | Yahoo chart API | GitHub Actions | 同行情 |
 | `universe.json` 榜單、`revenue.json` 月營收 | `build-universe.mjs` | 證交所／櫃買開放資料＋Yahoo 市值 | 本機 launchd | 每日 2 次 |
+| `flows.json` 三大法人買賣超（近 20 個交易日，增量） | `fetch-flows.mjs` | 證交所 T86／BFI82U、櫃買 dailyTrade（網站端點，非 OpenAPI） | 本機 | 每日（18:40 那班才有當日資料） |
+| `fundamentals.json` 本益比、殖利率、近四季 EPS、配息 | `fetch-calendar.mjs` | 證交所／櫃買 OpenAPI＋Yahoo | 本機 | 每日 2 次 |
 | `calendar.json` 財報日 | `fetch-calendar.mjs` | Yahoo quoteSummary（需 crumb） | 本機 | 每日 2 次 |
 | `notes/<id>.json` 公司說明 | `gen-notes.mjs` | `claude -p` + WebSearch | 本機 | 每次上限 12 家 |
 | `macro.json` 總經週報 | `gen-macro.mjs` | `claude -p` + WebSearch | 本機 | 每週日 |
@@ -43,6 +45,7 @@ node scripts/gen-notes.mjs --ids 2330 --kind pre
 ## Gotchas
 
 - Yahoo `getcrumb` 對完整 Chrome UA 回 429，要用短 UA（`lib.mjs`）。
+- 證交所網站（www.twse.com.tw/rwd）幾秒內連打幾次就回 403 封一陣子：`fetch-flows` 每個請求間隔 6 秒、不平行；被擋的日期下次跑會自動補。
 - Yahoo 沒有櫃買指數（`^TWOII` 404）。
 - 台股財報日 Yahoo 只涵蓋約三分之一公司；沒有日期的公司就只有每月輪替更新。
 - 月營收官方 API 只給最新一個月，`revenue.json` 是逐月累積出來的，不要刪。

@@ -26,6 +26,7 @@ git remote get-url origin >/dev/null 2>&1 && HAS_REMOTE=1
 node scripts/build-universe.mjs || echo "⚠️ build-universe 失敗"
 node scripts/fetch-calendar.mjs || echo "⚠️ fetch-calendar 失敗"
 node scripts/fetch-quotes.mjs | tail -1 || echo "⚠️ fetch-quotes 失敗"
+node scripts/fetch-flows.mjs | tail -1 || echo "⚠️ fetch-flows 失敗（保留上一版）"
 node scripts/gen-notes.mjs --auto --max "${NOTES_MAX:-12}" --concurrency 2 || echo "⚠️ gen-notes 失敗"
 if [ "${FORCE_MACRO:-0}" = 1 ] || { [ "$(date +%u)" = 7 ] && [ "$(date +%H)" -lt 12 ]; }; then
   node scripts/gen-macro.mjs || echo "⚠️ gen-macro 失敗（保留上一版）"
