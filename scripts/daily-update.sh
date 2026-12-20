@@ -33,7 +33,9 @@ fi
 
 if ! node scripts/check.mjs; then echo "✗ check 未過，不 push"; exit 1; fi
 node scripts/build-index.mjs
-git add -A public/data
+# 觀點傾向台帳：新說明入帳、到期的評分（結果只進 log，尚未顯示在站上）
+node scripts/grade-stances.mjs || echo "⚠️ grade-stances 失敗"
+git add -A public/data data
 if git diff --cached --quiet; then echo "沒有變更"; else
   git commit -q -m "data: $(date +%F) 每日更新" && echo "已 commit"
   [ $HAS_REMOTE = 1 ] && git push -q && echo "已 push"
