@@ -4,6 +4,8 @@
 //   1. 交易日清單取自加權指數 K 線（charts/_TWII.json）的最後 KEEP 天
 //   2. 只抓還沒有的日期（增量）；第一次跑會回補 BACKFILL 天
 //   3. 每個日期三個請求：上市個股（證交所 T86）、上市全市場金額（BFI82U）、上櫃個股（櫃買 dailyTrade）
+//      授權狀態（2026-12-20 查 data.gov.tw）：上櫃三大法人明細有開放資料（資料集 11856），當日走 OpenAPI；
+//      上市的 T86、BFI82U 沒有列在開放資料平臺，只能打證交所網站端點（網站條款禁止自動擷取，屬已知風險）
 //   4. 只留榜單內的公司；單位統一為「股」，前端再換算成張與估計金額
 //
 // 證交所網站對連續請求很敏感（幾秒內多打幾次就回 403 封一陣子），所以每個請求間隔 4 秒、不平行。
@@ -11,7 +13,7 @@
 // 用法：node scripts/fetch-flows.mjs
 import { join } from 'node:path'
 import { existsSync } from 'node:fs'
-import { DATA, readJson, writeJson, sleep } from './lib.mjs'
+import { DATA, readJson, writeJson, sleep, rocDate } from './lib.mjs'
 
 const KEEP = 20
 const BACKFILL = 10
@@ -54,8 +56,18 @@ async function twseMarket(date) {
   return { f: net('外資'), t: net('投信'), d: net('自營商'), total: net('合計') }
 }
 
-/** 上櫃個股。欄位是固定位置：外資合計買賣超=10、投信=13、自營合計=22 */
+/** 上櫃個股（官方開放資料 OpenAPI，政府資料開放授權；只給最新一個交易日） */
+let tpexOpen // 同一次執行只抓一次
+async function tpexOpenApi(date) {
+  tpexOpen ??= await getTable('https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading')
+  if (!tpexOpen.length || rocDate(tpexOpen[0].Date) !== date) return null
+  return new Map(tpexOpen.map((r) => [r.SecuritiesCompanyCode.trim(), { f: num(r['ForeignInvestorsInclude MainlandAreaInvestors-Difference']), t: num(r['SecuritiesInvestmentTrustCompanies-Difference']), d: num(r['Dealers-Difference']) }]))
+}
+
+/** 上櫃個股：當日優先用開放資料；回補舊日期才用網站端點。網站端點欄位是固定位置：外資合計買賣超=10、投信=13、自營合計=22 */
 async function tpexStocks(date) {
+  const open = await tpexOpenApi(date).catch(() => null)
+  if (open) return open
   const j = await getTable(`https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=${date.replaceAll('-', '/')}&type=Daily&response=json`)
   const table = j.tables?.[0]
   if (!table?.data?.length) return null
