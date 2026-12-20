@@ -1,0 +1,42 @@
+{
+ "id": "STX",
+ "name": "希捷",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "資料中心硬碟供不應求，希捷稱2027年產能已被訂走",
+   "stance": "偏多",
+   "stanceReason": "AI資料中心需求讓大容量硬碟缺貨，營收與毛利率同步走高，公司財測也高於上一季；但供給受限與客戶集中是變數。",
+   "business": "希捷是全球主要硬碟廠，產品以資料中心用大容量硬碟（nearline）為主，也有消費性與企業儲存產品。主要客戶是大型雲端業者。新一代Mozaic硬碟採HAMR技術（用雷射加熱讓碟片寫入更多資料）。",
+   "latest": "2026年10月2日止的會計年度2027年第一季，營收約42.3億美元，年增約61%；毛利率GAAP 57.3%、非GAAP 57.8%；非GAAP每股盈餘7.68美元，高於公司原財測上緣7.30美元。自由現金流15億美元，並償還約12億美元債務。下一季財測：營收48億美元（上下1億）、非GAAP每股盈餘9.20美元（上下0.20）。",
+   "bull": [
+    "公司表示2027年可生產的硬碟已被客戶訂走，高容量產品更預期到2028年大致售罄，需求能見度高。",
+    "HAMR硬碟已與兩家大型雲端業者放量，預期2026年底約占大容量硬碟出貨量的一半，有助提高單顆硬碟售價與毛利率。"
+   ],
+   "bear": [
+    "公司主要靠提高單碟容量而非增產來成長，若良率或新產品驗證延遲，成長會受限。",
+    "客戶集中在少數雲端業者，若AI資本支出放緩，訂單與價格可能受影響；快閃記憶體也是競爭替代方案。"
+   ],
+   "watch": [
+    "2027年1月下旬前後公布的會計年度第二季財報，看營收是否達48億美元財測。",
+    "50TB級HAMR硬碟預計2027年底開始客戶驗證，進度是否如期。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results（Finviz轉載公司新聞稿）",
+     "url": "https://finviz.com/news/409313/seagate-technology-reports-fiscal-first-quarter-2027-financial-results"
+    },
+    {
+     "title": "24/7 Wall St.：Seagate Says It Can't Make Hard Drives Fast Enough for AI",
+     "url": "https://247wallst.com/investing/2026/10/28/seagate-says-it-cant-make-hard-drives-fast-enough-for-ai/"
+    },
+    {
+     "title": "TechPowerUp：Seagate Sold Out Its 2027 HDD Production",
+     "url": "https://www.techpowerup.com/355785/seagate-sold-out-its-2027-hdd-production-sees-room-for-higher-prices?cp=2"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

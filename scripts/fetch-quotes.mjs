@@ -1,13 +1,21 @@
 // 抓行情 → public/data/quotes.json（GitHub Actions 每個交易日跑數次；本機也可跑）
 //
-// 每檔打一次 Yahoo chart API（range=3mo 日線，不需 crumb），算出：
+// 每檔打一次 Yahoo chart API（range=1y 日線，不需 crumb），算出：
 //   p 現價、chg/pct 當日漲跌、w1/m1 近 5/21 個交易日漲跌幅、hi52/lo52、spark 近 30 日收盤、t 報價時間
+// 同一份回應順便寫出 K 線檔 public/data/charts/<id>.json（近一年日線 d/o/h/l/c/v 六個等長陣列，技術指標在前端算）。
+// charts/ 不進 git：每次部署現抓；抓不到的檔，前端顯示「線圖暫時無法取得」。
 // 失敗的檔沿用上一版（--prev <url或路徑> 指定上一版，Actions 用線上版當底）；
 // 成功率低於 60% 就整份放棄、exit 1，讓 workflow 改用上一版，不部署殘缺資料。
 //
 // 用法：node scripts/fetch-quotes.mjs [--prev https://.../data/quotes.json]
 import { join } from 'node:path'
-import { DATA, getJson, readJson, writeJson, pmap } from './lib.mjs'
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { DATA, getJson, readJson, pmap } from './lib.mjs'
+import { writeJson } from './lib.mjs'
+
+const CHARTS = join(DATA, 'charts')
+mkdirSync(CHARTS, { recursive: true })
+export const chartFile = (id) => id.replace(/[^\w-]/g, '_')
 
 const universe = readJson(join(DATA, 'universe.json'))
 const prevArg = process.argv[process.argv.indexOf('--prev') + 1]
@@ -19,16 +27,23 @@ if (process.argv.includes('--prev') && /^https?:/.test(prevArg)) {
 const round = (n, d = 2) => (n == null || !Number.isFinite(n) ? null : Math.round(n * 10 ** d) / 10 ** d)
 const pctFrom = (now, then) => (then ? round((now / then - 1) * 100) : null)
 
-async function quote(symbol) {
-  const d = await getJson(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=3mo&interval=1d`, { tries: 3, timeoutMs: 15000 })
+async function quote(id, symbol) {
+  const d = await getJson(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=1y&interval=1d`, { tries: 3, timeoutMs: 15000 })
   const r = d.chart.result[0]
   const m = r.meta
   const ts = r.timestamp ?? []
-  const raw = r.indicators.quote[0].close ?? []
+  const k = r.indicators.quote[0]
+  const raw = k.close ?? []
   // 收盤 null 的日子（Yahoo 偶發缺漏）直接略過，不補值
   const days = ts.map((t, i) => ({ t, c: raw[i] })).filter((x) => x.c != null)
   if (!days.length || m.regularMarketPrice == null) throw new Error('無價格')
   const p = m.regularMarketPrice
+  // K 線檔：OHLC 任一缺就略過該日
+  const iso = (t) => new Date((t + m.gmtoffset) * 1000).toISOString().slice(0, 10)
+  const bars = ts.map((t, i) => [iso(t), k.open?.[i], k.high?.[i], k.low?.[i], k.close?.[i], k.volume?.[i] ?? 0]).filter((b) => b.slice(1, 5).every((x) => x != null))
+  const col = (i, dp) => bars.map((b) => (dp == null ? b[i] : round(b[i], dp)))
+  const dp = p < 10 ? 3 : 2
+  writeFileSync(join(CHARTS, `${chartFile(id)}.json`), JSON.stringify({ d: col(0), o: col(1, dp), h: col(2, dp), l: col(3, dp), c: col(4, dp), v: col(5) }))
   // 最後一根日 K 若就是「今天」（與報價同一天），前一日收盤是倒數第二根
   const sameDay = (a, b) => new Date((a + m.gmtoffset) * 1000).toISOString().slice(0, 10) === new Date((b + m.gmtoffset) * 1000).toISOString().slice(0, 10)
   const lastIsToday = sameDay(days.at(-1).t, m.regularMarketTime)
@@ -49,12 +64,13 @@ async function quote(symbol) {
   }
 }
 
-const targets = [...Object.values(universe.companies).map((c) => [c.id, c.yahoo]), ...universe.indices.map((i) => [i.id, i.id])]
+const etfs = universe.sectors ? [universe.sectors.benchmark, ...universe.sectors.etfs] : []
+const targets = [...Object.values(universe.companies).map((c) => [c.id, c.yahoo]), ...[...universe.indices, ...etfs].map((i) => [i.id, i.id])]
 const quotes = {}
 let ok = 0
 await pmap(targets, async ([id, symbol]) => {
   try {
-    quotes[id] = await quote(symbol)
+    quotes[id] = await quote(id, symbol)
     ok++
   } catch (e) {
     if (prev.quotes[id]) quotes[id] = prev.quotes[id]

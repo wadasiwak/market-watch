@@ -84,14 +84,23 @@ const semis = cfg.semis.map((seg) => {
   list.sort((a, b) => b.mcap - a.mcap)
   return { id: 'semi-' + seg.id, name: seg.name, desc: seg.desc, total: list.length, members: list.slice(0, cfg.semiTopN).map((c) => c.id) }
 })
+// 美台對應主題的台股成員：同樣比對官方簡稱
+for (const th of cfg.themes) {
+  for (const [code, expected] of Object.entries(th.tw)) {
+    const c = tw.get(code)
+    if (!c) problems.push(`[${th.id}] ${code} ${expected}：官方上市櫃名單查無此代號`)
+    else if (c.name !== norm(expected)) problems.push(`[${th.id}] ${code} 預期「${expected}」但官方簡稱是「${c.name}」`)
+  }
+}
 if (problems.length) {
-  console.error('半導體候選池與官方資料不符：\n' + problems.join('\n'))
+  console.error('候選池與官方資料不符：\n' + problems.join('\n'))
   process.exit(1)
 }
 
 // ───── 5. 美股 ─────
-const usTickers = [...new Set(cfg.us.flatMap((g) => Object.keys(g.pool)))]
-const usNameZh = Object.assign({}, ...cfg.us.map((g) => g.pool))
+const usPools = [...cfg.us.map((g) => g.pool), ...cfg.themes.map((t) => t.us)]
+const usTickers = [...new Set(usPools.flatMap((p) => Object.keys(p)))]
+const usNameZh = Object.assign({}, ...usPools)
 let usCompanies = null
 try {
   const y = await yahooSession()
@@ -130,10 +139,22 @@ for (const g of us) {
     companies[id] = { id, market: 'US', name: c.name, nameEn: c.nameEn, yahoo: id, mcap: c.mcap }
   }
 }
+// 美台對應主題：成員不一定在榜單內，一併收進 companies（有行情、有公司頁、說明排在輪替後段）
+const themes = cfg.themes.map((th) => ({ id: th.id, name: th.name, desc: th.desc, us: Object.keys(th.us), tw: Object.keys(th.tw) }))
+for (const th of themes) {
+  th.tw.forEach((id) => companies[id] || addTw(id))
+  for (const id of th.us) {
+    if (companies[id]) continue
+    const c = usCompanies?.get(id) ?? prev?.companies[id]
+    if (c) companies[id] = { id, market: 'US', name: c.name, nameEn: c.nameEn, yahoo: id, mcap: c.mcap }
+  }
+  th.us = th.us.filter((id) => companies[id])
+}
+for (const c of Object.values(companies)) c.groups = []
 // 每家公司反查所屬榜單，公司頁用
-for (const g of [...twIndustries, ...semis, ...us]) for (const id of g.members) (companies[id].groups ??= []).push(g.id)
+for (const g of [...twIndustries, ...semis, ...us]) for (const id of g.members) companies[id].groups.push(g.id)
 
-writeJson(join(DATA, 'universe.json'), { generatedAt: new Date().toISOString(), twPriceDate: priceDate, companies, twIndustries, semis, us, indices: cfg.indices })
+writeJson(join(DATA, 'universe.json'), { generatedAt: new Date().toISOString(), twPriceDate: priceDate, companies, twIndustries, semis, us, themes, sectors: { benchmark: cfg.sectorBenchmark, etfs: cfg.sectorEtfs }, indices: cfg.indices })
 
 // ───── 月營收（官方，單位千元）：逐月累積，每家留 13 個月 ─────
 const revenue = readJson(join(DATA, 'revenue.json'), {})

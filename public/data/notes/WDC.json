@@ -1,0 +1,42 @@
+{
+ "id": "WDC",
+ "name": "威騰電子",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "威騰電子營收年增55%，下一季財測續升、毛利率上看六成",
+   "stance": "偏多",
+   "stanceReason": "硬碟需求受AI資料中心帶動，營收、毛利率與財測皆優於市場預期；風險在於景氣循環與客戶集中。",
+   "business": "威騰電子專注硬碟（HDD）業務，主要賣資料中心用的大容量硬碟給大型雲端業者，也供應企業與消費性儲存產品。收入多來自雲端客戶的大量採購。",
+   "latest": "2026年10月2日止的會計年度2027年第一季，營收約43.8億美元，年增55%，高於市場預期的41.6億美元；非GAAP毛利率58.1%，非GAAP每股盈餘4.64美元（市場預期約4.09美元）。下一季財測：營收51億美元（上下1億），年增66%至72%；毛利率60%至61%；每股盈餘5.80美元（上下0.20）。董事會將季股利調高17%至每股0.175美元。",
+   "bull": [
+    "營收與毛利率同步提高，公司下一季財測毛利率達60%至61%，顯示大容量硬碟供不應求、定價能力佳。",
+    "AI資料中心持續擴建，儲存需求增加；公司提高股利，顯示現金流狀況良好。"
+   ],
+   "bear": [
+    "營收高度仰賴少數大型雲端客戶，若客戶放緩資本支出，訂單可能快速降溫。",
+    "硬碟產業有景氣循環特性，且與希捷競爭；快閃記憶體技術進步也可能分食部分需求。"
+   ],
+   "watch": [
+    "2027年1月下旬前後公布的會計年度第二季財報，看營收是否達51億美元財測。",
+    "毛利率能否如期站上60%以上，以及新一代大容量硬碟的出貨進度。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "WD Reports Fiscal First Quarter 2027 Financial Results（公司新聞稿）",
+     "url": "https://westerndigital.com/company/newsroom/press-releases/2026/2026-10-22-wd-reports-fiscal-first-quarter-2027-financial-results"
+    },
+    {
+     "title": "SEC 8-K：Western Digital Q1 FY2027 新聞稿附件",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000106040/000162828026066882/a4ex991-pressreleaseq127.htm"
+    },
+    {
+     "title": "Shacknews：Western Digital Q1 2027 earnings results beat EPS and revenue expectations",
+     "url": "https://www.shacknews.com/article/151120/western-digital-wdc-q1-2027-earnings-results"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

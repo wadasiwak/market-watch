@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
 import type { AppData, Group, MacroRow, Note, NoteEntry } from './types'
 import { KIND_LABEL, addDays, companyHref, dir, fmtDate, fmtPct, fmtPrice, fmtTime, loadNote, marketCap, todayTW } from './lib'
-import { Disclaimer, GroupTable, Pct, Spark, StanceChip } from './ui'
+import { Disclaimer, DivergingBar, GroupTable, Pct, StanceChip, Star } from './ui'
+import { Chart } from './chart'
+import { avgChange } from './lib'
 
 // ───────────────────────── 總覽 ─────────────────────────
 export function Home({ data }: { data: AppData }) {
   const { universe, quotes, macro } = data
+  const [openIx, setOpenIx] = useState<string | null>(null)
   return (
     <>
       <section className="indices" aria-label="主要指數">
@@ -13,20 +16,61 @@ export function Home({ data }: { data: AppData }) {
           const q = quotes.quotes[ix.id]
           if (!q) return null
           return (
-            <div className="index card" key={ix.id}>
+            <button className={`index card ${openIx === ix.id ? 'on' : ''}`} key={ix.id} onClick={() => setOpenIx(openIx === ix.id ? null : ix.id)} aria-expanded={openIx === ix.id} title="點一下看走勢圖">
               <div className="muted small">{ix.name}</div>
               <div className="index-p num">{fmtPrice(q.p)}{ix.unit ?? ''}</div>
               <Pct v={q.pct} />
-            </div>
+            </button>
           )
         })}
       </section>
 
+      {openIx && (
+        <section className="card">
+          <header className="card-head"><h2>{universe.indices.find((i) => i.id === openIx)?.name} 走勢</h2><button className="chip link" onClick={() => setOpenIx(null)}>收合</button></header>
+          <Chart id={openIx} market="IDX" />
+        </section>
+      )}
+
+      <HeatTeaser data={data} />
       {macro && <MacroCard data={data} />}
       <EarningsCard data={data} />
       <Movers data={data} />
       <LatestNotes data={data} />
     </>
+  )
+}
+
+/** 首頁的類別強弱摘要：近一週最強與最弱各五個類別 */
+function HeatTeaser({ data }: { data: AppData }) {
+  const { universe, quotes } = data
+  const rows = [...universe.twIndustries.map((g) => ({ g, page: 'tw' })), ...universe.semis.map((g) => ({ g, page: 'semi' }))]
+    .map(({ g, page }) => ({ id: g.id, name: g.name, href: `#/${page}/${g.id}`, v: avgChange(g.members, quotes.quotes, 'w1') }))
+    .filter((r): r is typeof r & { v: number } => r.v != null)
+    .sort((a, b) => b.v - a.v)
+  if (rows.length < 10) return null
+  const max = Math.max(...rows.map((r) => Math.abs(r.v)))
+  const List = ({ title, list }: { title: string; list: typeof rows }) => (
+    <div>
+      <h4>{title}</h4>
+      <ol className="rank-list">
+        {list.map((r) => (
+          <li key={r.id}><span className="rank-label"><a href={r.href}>{r.name}</a></span><DivergingBar v={r.v} max={max} /><Pct v={r.v} /></li>
+        ))}
+      </ol>
+    </div>
+  )
+  return (
+    <section className="card">
+      <header className="card-head">
+        <h2>🔥 台股類別強弱（近一週）</h2>
+        <a className="small" href="#/heat">看全部類別與美台對應 →</a>
+      </header>
+      <div className="grid2 flush">
+        <List title="最強五個類別" list={rows.slice(0, 5)} />
+        <List title="最弱五個類別" list={rows.slice(-5).reverse()} />
+      </div>
+    </section>
   )
 }
 
@@ -225,7 +269,7 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
       <section className="card company">
         <div className="co-head">
           <div>
-            <h1>{c.name} <span className="muted code">{id}</span></h1>
+            <h1><Star id={id} name={c.name} /> {c.name} <span className="muted code">{id}</span></h1>
             <div className="muted small">
               {c.market === 'TW' ? `台股${c.board === 'O' ? '上櫃' : '上市'}・${c.industry}` : `美股・${c.nameEn ?? ''}`}
             </div>
@@ -234,6 +278,7 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
                 const page = g.id.startsWith('tw-') ? 'tw' : g.id.startsWith('semi-') ? 'semi' : 'us'
                 return <a className="chip link" key={g.id} href={`#/${page}/${g.id}`}>{g.name} 第 {g.members.indexOf(id) + 1} 名</a>
               })}
+              {data.universe.themes.filter((t) => t.us.includes(id) || t.tw.includes(id)).map((t) => <a className="chip link" key={t.id} href="#/heat/themes">主題：{t.name}</a>)}
             </div>
           </div>
           {q && (
@@ -250,10 +295,6 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
             <div><span className="muted small">近一月</span><Pct v={q.m1} /></div>
             <div><span className="muted small">市值</span><span className="num">{marketCap(c, q)}</span></div>
             <div><span className="muted small">下次財報</span><span>{ev ? `${fmtDate(ev.date)}${ev.estimated ? '（預估）' : ''}` : '尚未公告'}</span></div>
-            <div className="stat-wide">
-              <span className="muted small">近 30 個交易日</span>
-              <Spark data={q.spark} w={220} h={44} />
-            </div>
             {pos52 != null && (
               <div className="stat-wide">
                 <span className="muted small">52 週區間　{fmtPrice(q.lo52)} – {fmtPrice(q.hi52)}</span>
@@ -266,6 +307,11 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
           更多即時資訊：<a href={yahooUrl} target="_blank" rel="noopener noreferrer">Yahoo 股市</a>
           {c.market === 'TW' && <>・<a href={`https://mops.twse.com.tw/mops/#/web/home`} target="_blank" rel="noopener noreferrer">公開資訊觀測站</a></>}
         </p>
+      </section>
+
+      <section className="card" id="chart">
+        <header className="card-head"><h2>📈 K 線與技術指標</h2><span className="muted small">近一年日線・滑鼠移到圖上（手機用手指按住）看每日數字</span></header>
+        <Chart id={id} market={c.market} />
       </section>
 
       {note === 'loading' ? (
@@ -390,6 +436,7 @@ export function About({ data }: { data: AppData }) {
         <li>「觀點傾向（偏多／中性／偏空）」是對公司基本面與產業趨勢的整體看法，<strong>不是買賣訊號</strong>，也不預測股價。</li>
         <li>行情為 <strong>延遲報價</strong>，每個交易日更新數次，不是即時價格；財報日期可能為預估。</li>
         <li>榜單依市值排序，只代表公司規模，不代表投資價值。</li>
+        <li>技術指標與類別強弱只是<strong>描述過去的價格走勢</strong>，不能預測未來，也不是買賣訊號。</li>
         <li>投資一定有風險，過去績效不代表未來表現。任何依本站內容所做的決定，後果由使用者自行承擔，本站作者不負任何責任。</li>
         <li>本站作者可能持有或交易本站提及的有價證券。</li>
       </ul>
@@ -402,6 +449,8 @@ export function About({ data }: { data: AppData }) {
             <tr><td>行情（股價、漲跌、走勢）</td><td>Yahoo 財經</td><td>交易日每天約 8 次（台股盤中 4 次、美股盤中 4 次）</td></tr>
             <tr><td>台股產業分類、股本、月營收</td><td>臺灣證券交易所、櫃買中心開放資料</td><td>每日</td></tr>
             <tr><td>半導體各環節分類</td><td>本站整理（公司代號與官方名單逐一比對）</td><td>不定期</td></tr>
+            <tr><td>K 線與技術指標</td><td>Yahoo 財經日線；均線、布林通道、KD、RSI、MACD 由本站依公開公式計算</td><td>同行情</td></tr>
+            <tr><td>類別強弱、美台對應主題</td><td>榜單成員漲跌幅的等權平均；美股類股採對應 ETF；主題成員為本站整理</td><td>同行情</td></tr>
             <tr><td>財報日期</td><td>Yahoo 財經</td><td>每日</td></tr>
             <tr><td>公司說明</td><td>AI 依公司公告、財報與新聞整理，附來源連結</td><td>財報前後各一次；平時約每月輪到一次</td></tr>
             <tr><td>總經週報</td><td>AI 依官方統計與財經行事曆整理，附來源連結</td><td>每週</td></tr>
@@ -413,7 +462,7 @@ export function About({ data }: { data: AppData }) {
       </p>
 
       <h2>隱私</h2>
-      <p>本站不需註冊、不使用 cookie 追蹤，只有匿名的瀏覽次數統計（GoatCounter）。</p>
+      <p>本站不需註冊、不使用 cookie 追蹤，只有匿名的瀏覽次數統計（GoatCounter）。「我的追蹤」清單只存在你自己裝置的瀏覽器裡，不會上傳到任何地方。</p>
     </section>
   )
 }

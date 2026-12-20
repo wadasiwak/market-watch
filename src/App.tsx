@@ -2,13 +2,16 @@ import { useEffect, useMemo, useState } from 'react'
 import type { AppData } from './types'
 import { companyHref, fmtTime, loadAll, useRoute } from './lib'
 import { About, CompanyPage, Home, ListPage } from './pages'
+import { HeatPage, WatchPage } from './pages2'
 import { Disclaimer } from './ui'
 
 const NAV = [
   ['', '總覽'],
+  ['heat', '類別強弱'],
   ['tw', '台股產業'],
   ['semi', '半導體'],
   ['us', '美股'],
+  ['watch', '我的追蹤'],
   ['about', '關於與免責'],
 ] as const
 const ACK_KEY = 'mw-disclaimer-v1'
@@ -29,7 +32,7 @@ export default function App() {
   // 換頁回頂端；#/tw/<groupId> 捲到該榜單
   useEffect(() => {
     if (!data) return
-    const el = sub && page !== 'c' ? document.getElementById(sub) : null
+    const el = sub && page !== 'c' && page !== 'watch' ? document.getElementById(sub) : null
     if (el) el.scrollIntoView({ block: 'start' })
     else window.scrollTo(0, 0)
   }, [page, sub, data])
@@ -63,6 +66,10 @@ export default function App() {
               <ListPage data={data} title="台灣半導體各環節前十大" intro="把半導體產業鏈拆成 11 個環節，每個環節依市值列出前十大（不足十家則全列）。" groups={data.universe.semis} />
             ) : page === 'us' ? (
               <ListPage data={data} title="美股主要類別龍頭" intro="美股各主要類別依市值排序的代表公司；半導體列前十大。" groups={data.universe.us} />
+            ) : page === 'heat' ? (
+              <HeatPage data={data} />
+            ) : page === 'watch' ? (
+              <WatchPage data={data} shared={sub} />
             ) : page === 'c' && sub ? (
               <CompanyPage data={data} id={sub} />
             ) : page === 'about' ? (

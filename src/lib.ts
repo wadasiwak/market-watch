@@ -74,4 +74,41 @@ export function fmtDate(s: string): string {
 export const todayTW = () => new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10)
 export const addDays = (s: string, n: number) => new Date(Date.parse(s) + n * 864e5).toISOString().slice(0, 10)
 
+// ───── 我的追蹤：只存在這台裝置的瀏覽器（localStorage），不上傳 ─────
+const WATCH_KEY = 'mw-watch-v1'
+const watchListeners = new Set<() => void>()
+let watchCache: string[] | null = null
+function readWatch(): string[] {
+  if (watchCache) return watchCache
+  try {
+    const v = JSON.parse(localStorage.getItem(WATCH_KEY) ?? '[]')
+    watchCache = Array.isArray(v) ? v.filter((x) => typeof x === 'string').slice(0, 200) : []
+  } catch {
+    watchCache = []
+  }
+  return watchCache
+}
+export function setWatch(ids: string[]) {
+  watchCache = [...new Set(ids)]
+  try {
+    localStorage.setItem(WATCH_KEY, JSON.stringify(watchCache))
+  } catch { /* 無痕模式存不了：本次瀏覽仍有效 */ }
+  watchListeners.forEach((f) => f())
+}
+export const toggleWatch = (id: string) => setWatch(readWatch().includes(id) ? readWatch().filter((x) => x !== id) : [...readWatch(), id])
+export function useWatch(): string[] {
+  return useSyncExternalStore((cb) => {
+    watchListeners.add(cb)
+    return () => watchListeners.delete(cb)
+  }, readWatch)
+}
+
+// ───── 類別漲跌：成員的等權平均 ─────
+export type Period = 'pct' | 'w1' | 'm1'
+export const PERIOD_LABEL: Record<Period, string> = { pct: '今日', w1: '近一週', m1: '近一月' }
+export function avgChange(ids: string[], quotes: Record<string, Quote>, period: Period): number | null {
+  const xs = ids.map((id) => quotes[id]?.[period]).filter((x): x is number => x != null)
+  return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null
+}
+
 export const KIND_LABEL = { regular: '定期更新', pre: '財報前預覽', post: '財報後解讀' } as const

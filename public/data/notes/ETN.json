@@ -1,0 +1,42 @@
+{
+ "id": "ETN",
+ "name": "伊頓",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "伊頓第三季營收創高、調高全年有機成長財測，資料中心是主要動力",
+   "stance": "偏多",
+   "stanceReason": "訂單與在手訂單創高、公司上調有機成長財測；但併購貢獻大，且景氣與資料中心投資若降溫會有影響。",
+   "business": "伊頓是電力管理公司，賣配電設備、不斷電系統等電氣產品，另有航太與車用（Mobility）事業。主要客戶為資料中心、公用事業、工業與建築業者。",
+   "latest": "2026年第三季營收創高，為89億美元，年增28%，其中有機（不含併購與匯率）成長19%、併購貢獻8%。調整後每股盈餘3.68美元，年增20%；部門利潤率25.3%，創新高。全球電氣部門營收27.3億美元，年增58%。全年財測：有機成長13%至15%、調整後每股盈餘13.70至13.80美元；第四季調整後每股盈餘財測4.05至4.15美元。",
+   "bull": [
+    "訂單與在手訂單創高，公司再度上調全年有機成長財測，顯示資料中心與電網投資需求強。",
+    "部門利潤率創新高，第四季財測利潤率25.4%至25.8%，獲利能力持續提升。"
+   ],
+   "bear": [
+    "本季營收成長有8個百分點來自併購（如Boyd Thermal），整合成效需持續觀察。",
+    "營收高度受資料中心投資循環影響，若雲端業者縮減資本支出，成長可能放緩；航太與車用部門成長相對溫和。"
+   ],
+   "watch": [
+    "2027年2月初前後公布第四季財報與2027年財測，公司尚未公告確切日期。",
+    "資料中心訂單、在手訂單與部門利潤率，是否維持目前水準。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "SEC 8-K：Eaton 2026年第三季財報新聞稿",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm"
+    },
+    {
+     "title": "Eaton Reports Record Third Quarter 2026 Results（Finviz轉載公司新聞稿）",
+     "url": "https://finviz.com/news/414001/eaton-reports-record-third-quarter-2026-results-with-strong-organic-growth-accelerating-record-orders-and-backlog-raises-organic-growth-guidance"
+    },
+    {
+     "title": "Zacks：Eaton Q3 Earnings Top Estimates on Strong Organic Sales",
+     "url": "https://www.zacks.com/stock/news/3022022/eaton-q3-earnings-top-estimates-on-strong-organic-sales-view-up"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -67,7 +67,43 @@ try {
   ok((await page.locator('.note-body .sources a').count()) >= 2, '資料來源 ≥ 2 筆')
   ok((await page.locator('main .disclaimer').count()) === 1, '公司頁內有免責聲明')
   ok(await page.locator('main').innerText().then((t) => t.includes('每月營收')), '台股公司頁有月營收')
+
+  ok((await page.locator('#chart svg.plot rect').count()) > 100, '公司頁有 K 線圖')
+  await page.click('.chart-ctl .seg:last-child button:has-text("MACD")')
+  ok(await page.locator('#chart svg.plot').innerHTML().then((h) => h.includes('DIF')), '副圖可切到 MACD')
+  await page.check('.chart-ctl label:has-text("布林通道") input')
+  ok((await page.locator('#chart svg.plot path.bb').count()) === 1, '可開布林通道')
   await page.screenshot({ path: join(SHOTS, '3-company.png'), fullPage: true })
+
+  // 4b. 類別強弱與美台對應
+  await page.goto(BASE + '#/heat')
+  await page.waitForSelector('.theme')
+  ok((await page.locator('.theme').count()) === universe.themes.length, `美台對應主題 = ${universe.themes.length} 個`)
+  ok((await page.locator('.rank-list li').count()) >= universe.twIndustries.length + universe.semis.length + universe.sectors.etfs.length, '類別排行列數齊全')
+  const before = await page.locator('.theme-num').first().innerText()
+  await page.click('.seg.big button:has-text("近一月")')
+  ok((await page.locator('.theme-num').first().innerText()) !== before, '切換期間後數字改變')
+  await page.screenshot({ path: join(SHOTS, '7-heat.png'), fullPage: true })
+
+  // 4c. 榜單內展開 K 線、加入追蹤、追蹤頁、重新整理後仍在、分享連結只收榜單內代號
+  await page.goto(BASE + '#/semi')
+  await page.waitForSelector('section.group')
+  await page.locator('.spark-btn').first().click()
+  await page.waitForSelector('tr.chart-row svg.plot')
+  ok(true, '點走勢圖展開 K 線')
+  await page.screenshot({ path: join(SHOTS, '8-row-chart.png') })
+  await page.locator('section.group .star').nth(0).click()
+  await page.locator('section.group .star').nth(1).click()
+  await page.goto(BASE + '#/watch')
+  await page.waitForSelector('#watch tbody tr')
+  ok((await page.locator('#watch tbody tr').count()) === 2, '追蹤頁顯示 2 家')
+  await page.reload()
+  await page.waitForSelector('#watch tbody tr')
+  ok((await page.locator('#watch tbody tr').count()) === 2, '重新整理後追蹤清單仍在')
+  await page.screenshot({ path: join(SHOTS, '9-watch.png'), fullPage: true })
+  await page.goto(BASE + '#/watch/NVDA,2454,NOPE,%3Cscript%3E')
+  await page.waitForSelector('.notice')
+  ok((await page.locator('#watch tbody tr').count()) === 2, '分享連結只收榜單內代號')
 
   // 5. 搜尋
   await page.fill('.search input', '輝達')
@@ -77,7 +113,7 @@ try {
 
   // 6. 隱私與法規：整站文字不得出現個人持有資訊與操作指令
   const banned = /均價|持有股數|我的持股|我持有|用戶持有|yenhuah|加碼|減碼|停損/
-  const pages = ['#/', '#/tw', '#/semi', '#/us', '#/about', '#/c/NVDA', '#/c/2330']
+  const pages = ['#/', '#/heat', '#/tw', '#/semi', '#/us', '#/watch', '#/about', '#/c/NVDA', '#/c/2330']
   for (const h of pages) {
     await page.goto(BASE + h)
     await page.waitForSelector('main .card')
@@ -99,8 +135,13 @@ try {
   await mp.waitForSelector('section.group')
   ok(await mp.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), '手機榜單頁無橫向溢出')
   await mp.screenshot({ path: join(SHOTS, '5-mobile-semi.png') })
+  await mp.goto(BASE + '#/heat')
+  await mp.waitForSelector('.theme')
+  ok(await mp.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), '手機類別強弱頁無橫向溢出')
+  await mp.screenshot({ path: join(SHOTS, '10-mobile-heat.png'), fullPage: true })
   await mp.goto(BASE + '#/c/2330')
   await mp.waitForSelector('.note-body')
+  ok(await mp.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), '手機公司頁（含 K 線）無橫向溢出')
   await mp.screenshot({ path: join(SHOTS, '6-mobile-company.png'), fullPage: true })
 } catch (e) {
   fails.push('例外：' + e.message)

@@ -1,0 +1,45 @@
+{
+ "id": "GOOGL",
+ "name": "Alphabet（Google）",
+ "entries": [
+  {
+   "kind": "regular",
+   "headline": "雲端營收翻倍成長，但搜尋與廣告略低於預期，資本支出持續擴大",
+   "stance": "偏多",
+   "stanceReason": "雲端業務成長快、獲利率明顯提高，是主要支撐；但投資金額龐大、自由現金流轉負，所以只是偏多而非強烈看好。",
+   "business": "Alphabet 是 Google 的母公司，主要靠搜尋與 YouTube 廣告賺錢，近年雲端服務（Google Cloud，出租運算與 AI 服務給企業）成為第二支柱。客戶遍及全球廣告主與企業。",
+   "latest": "2026 年第三季（截至 9 月底）營收約 1,276 億美元，年增 25%，略低於市場預期的約 1,280 億美元。雲端營收約 307 億美元，年增約一倍，營業利益率 36.2%，去年同期為 23.7%。搜尋及其他營收約 633 億美元，年增 12%。稀釋後每股盈餘 2.12 美元，年減約 26%，據媒體報導與一筆約 87 億美元的投資損失有關。資本支出約 514 億美元，自由現金流為負 91 億美元。",
+   "bull": [
+    "雲端營收年增約一倍，營業利益率由 23.7% 升至 36.2%，顯示 AI 需求已轉成實際營收與獲利。",
+    "搜尋營收仍年增 12%，核心廣告事業體量大、現金創造力強。",
+    "自研 AI 晶片 TPU（Google 自己設計的 AI 運算晶片）已有大型客戶採用，有機會擴大雲端的客群。"
+   ],
+   "bear": [
+    "第三季搜尋與 YouTube 廣告營收據報導低於市場預期，AI 對搜尋的衝擊仍待觀察。",
+    "2026 年資本支出預估 1,950 億至 2,050 億美元，管理層表示 2027 年將大幅增加，自由現金流轉負，投資回收速度是疑慮。",
+    "美國司法部的搜尋與廣告科技反壟斷案仍在進行，Google 表示將上訴，後續可能影響商業模式。"
+   ],
+   "watch": [
+    "第四季財報與 2027 年資本支出的具體金額與雲端成長指引。",
+    "搜尋與 YouTube 廣告營收能否回到預期之上。",
+    "反壟斷案的上訴與補救措施進展。"
+   ],
+   "earningsDate": null,
+   "sources": [
+    {
+     "title": "9to5Google：Alphabet Q3 2026 earnings",
+     "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/"
+    },
+    {
+     "title": "investinglive：Alphabet Q3: Google Cloud revenue jumps 103% but search and ad sales miss forecasts",
+     "url": "https://investinglive.com/stocks/alphabet-q3-google-cloud-revenue-jumps-103-but-search-and-ad-sales-miss-forecasts/"
+    },
+    {
+     "title": "AI Weekly：Alphabet Posts $127.6B Q3 With Google Cloud Up 103% to $30.7B",
+     "url": "https://aiweekly.co/alerts/alphabet-posts-1276b-q3-with-google-cloud-up-103-to-307b-as-2027-capex-set-to"
+    }
+   ],
+   "date": "2026-12-20"
+  }
+ ]
+}

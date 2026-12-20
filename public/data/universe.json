@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:39:37.565Z",
+ "generatedAt": "2026-12-20T12:54:14.375Z",
  "twPriceDate": "2026-12-18",
  "companies": {
   "1101": {
@@ -928,6 +928,17 @@
     "tw-29"
    ]
   },
+  "2356": {
+   "id": "2356",
+   "market": "TW",
+   "name": "英業達",
+   "yahoo": "2356.TW",
+   "board": "L",
+   "industry": "電腦及週邊設備業",
+   "shares": 3587475066,
+   "mcap": 148162720226,
+   "groups": []
+  },
   "2357": {
    "id": "2357",
    "market": "TW",
@@ -1074,6 +1085,17 @@
     "tw-27"
    ]
   },
+  "2421": {
+   "id": "2421",
+   "market": "TW",
+   "name": "建準",
+   "yahoo": "2421.TW",
+   "board": "L",
+   "industry": "電子零組件業",
+   "shares": 286943669,
+   "mcap": 34863655784,
+   "groups": []
+  },
   "2441": {
    "id": "2441",
    "market": "TW",
@@ -1191,6 +1213,17 @@
    "groups": [
     "semi-equipment"
    ]
+  },
+  "2471": {
+   "id": "2471",
+   "market": "TW",
+   "name": "資通",
+   "yahoo": "2471.TW",
+   "board": "L",
+   "industry": "資訊服務業",
+   "shares": 47253890,
+   "mcap": 4498570328,
+   "groups": []
   },
   "2480": {
    "id": "2480",
@@ -1425,6 +1458,17 @@
    "groups": [
     "tw-17"
    ]
+  },
+  "2886": {
+   "id": "2886",
+   "market": "TW",
+   "name": "兆豐金",
+   "yahoo": "2886.TW",
+   "board": "L",
+   "industry": "金融保險業",
+   "shares": 14833378282,
+   "mcap": 663793678120,
+   "groups": []
   },
   "2887": {
    "id": "2887",
@@ -1740,6 +1784,17 @@
     "semi-compound-power"
    ]
   },
+  "3131": {
+   "id": "3131",
+   "market": "TW",
+   "name": "弘塑",
+   "yahoo": "3131.TWO",
+   "board": "O",
+   "industry": "半導體業",
+   "shares": 30413601,
+   "mcap": 35127709155,
+   "groups": []
+  },
   "3147": {
    "id": "3147",
    "market": "TW",
@@ -1791,6 +1846,17 @@
    "groups": [
     "semi-fabless"
    ]
+  },
+  "3231": {
+   "id": "3231",
+   "market": "TW",
+   "name": "緯創",
+   "yahoo": "3231.TW",
+   "board": "L",
+   "industry": "電腦及週邊設備業",
+   "shares": 3429842250,
+   "mcap": 509331574125,
+   "groups": []
   },
   "3260": {
    "id": "3260",
@@ -1844,6 +1910,28 @@
     "tw-32"
    ]
   },
+  "3324": {
+   "id": "3324",
+   "market": "TW",
+   "name": "雙鴻",
+   "yahoo": "3324.TWO",
+   "board": "O",
+   "industry": "其他電子業",
+   "shares": 93661403,
+   "mcap": 82984003058,
+   "groups": []
+  },
+  "3363": {
+   "id": "3363",
+   "market": "TW",
+   "name": "上詮",
+   "yahoo": "3363.TWO",
+   "board": "O",
+   "industry": "通信網路業",
+   "shares": 113640567,
+   "mcap": 26819173812,
+   "groups": []
+  },
   "3374": {
    "id": "3374",
    "market": "TW",
@@ -1870,6 +1958,17 @@
     "tw-26"
    ]
   },
+  "3413": {
+   "id": "3413",
+   "market": "TW",
+   "name": "京鼎",
+   "yahoo": "3413.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 110924410,
+   "mcap": 26677320605,
+   "groups": []
+  },
   "3443": {
    "id": "3443",
    "market": "TW",
@@ -1882,6 +1981,17 @@
    "groups": [
     "semi-ip-asic"
    ]
+  },
+  "3450": {
+   "id": "3450",
+   "market": "TW",
+   "name": "聯鈞",
+   "yahoo": "3450.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 145681382,
+   "mcap": 38022840702,
+   "groups": []
   },
   "3481": {
    "id": "3481",
@@ -1935,6 +2045,17 @@
     "semi-equipment"
    ]
   },
+  "3583": {
+   "id": "3583",
+   "market": "TW",
+   "name": "辛耘",
+   "yahoo": "3583.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 83858644,
+   "mcap": 31866284720,
+   "groups": []
+  },
   "3587": {
    "id": "3587",
    "market": "TW",
@@ -1947,6 +2068,17 @@
    "groups": [
     "semi-test-interface"
    ]
+  },
+  "3596": {
+   "id": "3596",
+   "market": "TW",
+   "name": "智易",
+   "yahoo": "3596.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 220354321,
+   "mcap": 34595628397,
+   "groups": []
   },
   "3653": {
    "id": "3653",
@@ -2145,6 +2277,17 @@
     "semi-memory"
    ]
   },
+  "4979": {
+   "id": "4979",
+   "market": "TW",
+   "name": "華星光",
+   "yahoo": "4979.TWO",
+   "board": "O",
+   "industry": "通信網路業",
+   "shares": 142941655,
+   "mcap": 38594246850,
+   "groups": []
+  },
   "4991": {
    "id": "4991",
    "market": "TW",
@@ -2157,6 +2300,17 @@
    "groups": [
     "semi-compound-power"
    ]
+  },
+  "5203": {
+   "id": "5203",
+   "market": "TW",
+   "name": "訊連",
+   "yahoo": "5203.TW",
+   "board": "L",
+   "industry": "資訊服務業",
+   "shares": 77342550,
+   "mcap": 5143279575,
+   "groups": []
   },
   "5263": {
    "id": "5263",
@@ -2235,6 +2389,17 @@
    "groups": [
     "semi-memory"
    ]
+  },
+  "5388": {
+   "id": "5388",
+   "market": "TW",
+   "name": "中磊",
+   "yahoo": "5388.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 304342542,
+   "mcap": 23464809988,
+   "groups": []
   },
   "5425": {
    "id": "5425",
@@ -2407,6 +2572,17 @@
     "semi-materials"
    ]
   },
+  "6183": {
+   "id": "6183",
+   "market": "TW",
+   "name": "關貿",
+   "yahoo": "6183.TW",
+   "board": "L",
+   "industry": "資訊服務業",
+   "shares": 150000000,
+   "mcap": 15750000000,
+   "groups": []
+  },
   "6187": {
    "id": "6187",
    "market": "TW",
@@ -2537,6 +2713,17 @@
     "semi-substrate"
    ]
   },
+  "6285": {
+   "id": "6285",
+   "market": "TW",
+   "name": "啟碁",
+   "yahoo": "6285.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 493309039,
+   "mcap": 124313877828,
+   "groups": []
+  },
   "6415": {
    "id": "6415",
    "market": "TW",
@@ -2562,6 +2749,17 @@
    "groups": [
     "semi-compound-power"
    ]
+  },
+  "6442": {
+   "id": "6442",
+   "market": "TW",
+   "name": "光聖",
+   "yahoo": "6442.TW",
+   "board": "L",
+   "industry": "通信網路業",
+   "shares": 81862552,
+   "mcap": 77114523984,
+   "groups": []
   },
   "6446": {
    "id": "6446",
@@ -3921,6 +4119,186 @@
    "groups": [
     "us-energy"
    ]
+  },
+  "MRVL": {
+   "id": "MRVL",
+   "market": "US",
+   "name": "邁威爾",
+   "nameEn": "Marvell Technology, Inc.",
+   "yahoo": "MRVL",
+   "mcap": 157555392512,
+   "groups": []
+  },
+  "SMCI": {
+   "id": "SMCI",
+   "market": "US",
+   "name": "美超微",
+   "nameEn": "Super Micro Computer, Inc.",
+   "yahoo": "SMCI",
+   "mcap": 17179465728,
+   "groups": []
+  },
+  "HPE": {
+   "id": "HPE",
+   "market": "US",
+   "name": "HPE",
+   "nameEn": "Hewlett Packard Enterprise Comp",
+   "yahoo": "HPE",
+   "mcap": 63472033792,
+   "groups": []
+  },
+  "WDC": {
+   "id": "WDC",
+   "market": "US",
+   "name": "威騰電子",
+   "nameEn": "Western Digital Corporation",
+   "yahoo": "WDC",
+   "mcap": 136665423872,
+   "groups": []
+  },
+  "STX": {
+   "id": "STX",
+   "market": "US",
+   "name": "希捷",
+   "nameEn": "Seagate Technology Holdings PLC",
+   "yahoo": "STX",
+   "mcap": 140851806208,
+   "groups": []
+  },
+  "SNDK": {
+   "id": "SNDK",
+   "market": "US",
+   "name": "SanDisk",
+   "nameEn": "Sandisk Corporation",
+   "yahoo": "SNDK",
+   "mcap": 105089228800,
+   "groups": []
+  },
+  "COHR": {
+   "id": "COHR",
+   "market": "US",
+   "name": "Coherent",
+   "nameEn": "Coherent Corp.",
+   "yahoo": "COHR",
+   "mcap": 57775857664,
+   "groups": []
+  },
+  "LITE": {
+   "id": "LITE",
+   "market": "US",
+   "name": "Lumentum",
+   "nameEn": "Lumentum Holdings Inc.",
+   "yahoo": "LITE",
+   "mcap": 62680506368,
+   "groups": []
+  },
+  "CIEN": {
+   "id": "CIEN",
+   "market": "US",
+   "name": "Ciena",
+   "nameEn": "Ciena Corporation",
+   "yahoo": "CIEN",
+   "mcap": 41577021440,
+   "groups": []
+  },
+  "FN": {
+   "id": "FN",
+   "market": "US",
+   "name": "Fabrinet",
+   "nameEn": "Fabrinet",
+   "yahoo": "FN",
+   "mcap": 13836965888,
+   "groups": []
+  },
+  "AAOI": {
+   "id": "AAOI",
+   "market": "US",
+   "name": "Applied Optoelectronics",
+   "nameEn": "Applied Optoelectronics, Inc.",
+   "yahoo": "AAOI",
+   "mcap": 3213311488,
+   "groups": []
+  },
+  "CRDO": {
+   "id": "CRDO",
+   "market": "US",
+   "name": "Credo",
+   "nameEn": "Credo Technology Group Holding ",
+   "yahoo": "CRDO",
+   "mcap": 19364909056,
+   "groups": []
+  },
+  "MOD": {
+   "id": "MOD",
+   "market": "US",
+   "name": "Modine",
+   "nameEn": "Modexus Solutions, Inc.",
+   "yahoo": "MOD",
+   "mcap": 13406939136,
+   "groups": []
+  },
+  "NVT": {
+   "id": "NVT",
+   "market": "US",
+   "name": "nVent",
+   "nameEn": "nVent Electric plc",
+   "yahoo": "NVT",
+   "mcap": 19500038144,
+   "groups": []
+  },
+  "ETN": {
+   "id": "ETN",
+   "market": "US",
+   "name": "伊頓",
+   "nameEn": "Eaton Corporation, PLC",
+   "yahoo": "ETN",
+   "mcap": 130279587840,
+   "groups": []
+  },
+  "KLAC": {
+   "id": "KLAC",
+   "market": "US",
+   "name": "科磊",
+   "nameEn": "KLA Corporation",
+   "yahoo": "KLAC",
+   "mcap": 199118733312,
+   "groups": []
+  },
+  "NOW": {
+   "id": "NOW",
+   "market": "US",
+   "name": "ServiceNow",
+   "nameEn": "ServiceNow, Inc.",
+   "yahoo": "NOW",
+   "mcap": 82504015872,
+   "groups": []
+  },
+  "CRM": {
+   "id": "CRM",
+   "market": "US",
+   "name": "Salesforce",
+   "nameEn": "Salesforce, Inc.",
+   "yahoo": "CRM",
+   "mcap": 125497360384,
+   "groups": []
+  },
+  "GS": {
+   "id": "GS",
+   "market": "US",
+   "name": "高盛",
+   "nameEn": "Goldman Sachs Group, Inc. (The)",
+   "yahoo": "GS",
+   "mcap": 237358596096,
+   "groups": []
+  },
+  "MS": {
+   "id": "MS",
+   "market": "US",
+   "name": "摩根士丹利",
+   "nameEn": "Morgan Stanley",
+   "yahoo": "MS",
+   "mcap": 262919618560,
+   "groups": []
   }
  },
  "twIndustries": [
@@ -4683,6 +5061,223 @@
    ]
   }
  ],
+ "themes": [
+  {
+   "id": "th-ai-chip",
+   "name": "AI 晶片",
+   "desc": "設計或代工 AI 運算晶片",
+   "us": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "MRVL"
+   ],
+   "tw": [
+    "2330",
+    "2454",
+    "3443",
+    "3661"
+   ]
+  },
+  {
+   "id": "th-ai-server",
+   "name": "AI 伺服器",
+   "desc": "組裝與銷售 AI 伺服器",
+   "us": [
+    "DELL",
+    "SMCI",
+    "HPE"
+   ],
+   "tw": [
+    "2317",
+    "2356",
+    "2382",
+    "3231",
+    "6669"
+   ]
+  },
+  {
+   "id": "th-memory",
+   "name": "記憶體",
+   "desc": "DRAM、Flash 與儲存裝置",
+   "us": [
+    "MU",
+    "WDC",
+    "STX",
+    "SNDK"
+   ],
+   "tw": [
+    "2337",
+    "2344",
+    "2408",
+    "3260",
+    "8299"
+   ]
+  },
+  {
+   "id": "th-optical",
+   "name": "光通訊",
+   "desc": "資料中心用的光收發模組與元件",
+   "us": [
+    "COHR",
+    "LITE",
+    "CIEN",
+    "FN",
+    "AAOI",
+    "CRDO"
+   ],
+   "tw": [
+    "2345",
+    "3081",
+    "3363",
+    "3450",
+    "4979",
+    "6442"
+   ]
+  },
+  {
+   "id": "th-thermal",
+   "name": "散熱與電力",
+   "desc": "資料中心的散熱、電源與配電",
+   "us": [
+    "VRT",
+    "MOD",
+    "NVT",
+    "ETN"
+   ],
+   "tw": [
+    "2308",
+    "2421",
+    "3017",
+    "3324",
+    "3653"
+   ]
+  },
+  {
+   "id": "th-equipment",
+   "name": "半導體設備",
+   "desc": "晶圓製造與封裝設備",
+   "us": [
+    "ASML",
+    "AMAT",
+    "LRCX",
+    "KLAC"
+   ],
+   "tw": [
+    "3131",
+    "3413",
+    "3583",
+    "3680",
+    "6187"
+   ]
+  },
+  {
+   "id": "th-network",
+   "name": "網通設備",
+   "desc": "交換器、路由器與寬頻設備",
+   "us": [
+    "CSCO",
+    "ANET"
+   ],
+   "tw": [
+    "2345",
+    "3596",
+    "5388",
+    "6285"
+   ]
+  },
+  {
+   "id": "th-software",
+   "name": "軟體",
+   "desc": "企業軟體與資訊服務",
+   "us": [
+    "MSFT",
+    "ORCL",
+    "NOW",
+    "CRM",
+    "PLTR"
+   ],
+   "tw": [
+    "2471",
+    "5203",
+    "6183",
+    "6214"
+   ]
+  },
+  {
+   "id": "th-finance",
+   "name": "金融",
+   "desc": "大型銀行與金控",
+   "us": [
+    "JPM",
+    "BAC",
+    "GS",
+    "MS"
+   ],
+   "tw": [
+    "2881",
+    "2882",
+    "2886",
+    "2891"
+   ]
+  }
+ ],
+ "sectors": {
+  "benchmark": {
+   "id": "SPY",
+   "name": "S&P 500 大盤"
+  },
+  "etfs": [
+   {
+    "id": "XLK",
+    "name": "科技"
+   },
+   {
+    "id": "SMH",
+    "name": "半導體"
+   },
+   {
+    "id": "XLC",
+    "name": "通訊服務"
+   },
+   {
+    "id": "XLY",
+    "name": "非必需消費"
+   },
+   {
+    "id": "XLP",
+    "name": "必需消費"
+   },
+   {
+    "id": "XLE",
+    "name": "能源"
+   },
+   {
+    "id": "XLF",
+    "name": "金融"
+   },
+   {
+    "id": "XLV",
+    "name": "醫療"
+   },
+   {
+    "id": "XLI",
+    "name": "工業"
+   },
+   {
+    "id": "XLB",
+    "name": "原物料"
+   },
+   {
+    "id": "XLRE",
+    "name": "不動產"
+   },
+   {
+    "id": "XLU",
+    "name": "公用事業"
+   }
+  ]
+ },
  "indices": [
   {
    "id": "^TWII",

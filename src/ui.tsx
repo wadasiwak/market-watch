@@ -1,6 +1,8 @@
-// 共用小元件：漲跌數字、走勢小圖、傾向標籤、公司榜單表格
+// 共用小元件：漲跌數字、走勢小圖、傾向標籤、追蹤星號、公司榜單表格（可展開 K 線）
+import { Fragment, useState } from 'react'
 import type { AppData, Group, Stance } from './types'
-import { companyHref, dir, fmtPct, fmtPrice, marketCap } from './lib'
+import { companyHref, dir, fmtPct, fmtPrice, marketCap, toggleWatch, useWatch } from './lib'
+import { Chart } from './chart'
 
 export function Pct({ v }: { v: number | null | undefined }) {
   return <span className={`num ${dir(v)}`}>{fmtPct(v)}</span>
@@ -25,54 +27,90 @@ export function StanceChip({ stance }: { stance: Stance }) {
   return <span className={`chip stance ${STANCE_CLASS[stance]}`}>觀點{stance}</span>
 }
 
+export function Star({ id, name }: { id: string; name: string }) {
+  const on = useWatch().includes(id)
+  return (
+    <button className={`star ${on ? 'on' : ''}`} onClick={() => toggleWatch(id)} aria-pressed={on} aria-label={on ? `取消追蹤${name}` : `追蹤${name}`} title={on ? '取消追蹤' : '加入我的追蹤'}>
+      {on ? '★' : '☆'}
+    </button>
+  )
+}
+
+/** 橫向長條：正值往右（紅）、負值往左（綠），max 為全表最大絕對值 */
+export function DivergingBar({ v, max }: { v: number | null; max: number }) {
+  if (v == null) return <div className="dbar" />
+  const w = Math.min(50, (Math.abs(v) / (max || 1)) * 50)
+  return (
+    <div className="dbar" aria-hidden="true">
+      <i className={v >= 0 ? 'pos' : 'neg'} style={v >= 0 ? { left: '50%', width: `${w}%` } : { right: '50%', width: `${w}%` }} />
+    </div>
+  )
+}
+
 export function GroupTable({ group, data }: { group: Group; data: AppData }) {
   const { universe, quotes, notesIndex } = data
+  const [open, setOpen] = useState<string | null>(null)
+  const toggle = (id: string) => setOpen(open === id ? null : id)
   return (
     <section className="card group" id={group.id}>
       <header className="group-head">
         <h3>{group.name}</h3>
         <span className="muted small">
           {group.desc ? `${group.desc}・` : ''}
-          {group.total > group.members.length ? `${group.total} 家中市值前 ${group.members.length}` : `共 ${group.members.length} 家`}
+          {group.total > group.members.length ? `${group.total} 家中市值前 ${group.members.length}` : `共 ${group.members.length} 家`}・點走勢圖可展開 K 線
         </span>
       </header>
       <div className="table-wrap">
         <table>
           <thead>
             <tr>
-              <th className="rank">#</th>
+              <th className="rank" />
               <th>公司</th>
               <th className="r">股價</th>
               <th className="r">今日</th>
               <th className="r hide-s">近一週</th>
               <th className="r hide-s">近一月</th>
               <th className="r hide-m">市值</th>
-              <th className="hide-m">近 30 日</th>
+              <th>近 30 日</th>
               <th className="hide-s">觀點傾向</th>
             </tr>
           </thead>
           <tbody>
-            {group.members.map((id, i) => {
+            {group.members.map((id) => {
               const c = universe.companies[id]
+              if (!c) return null
               const q = quotes.quotes[id]
               const n = notesIndex[id]
               return (
-                <tr key={id}>
-                  <td className="rank muted">{i + 1}</td>
-                  <td>
-                    <a className="co" href={companyHref(id)}>
-                      <strong>{c.name}</strong>
-                      <span className="muted small code">{id}</span>
-                    </a>
-                  </td>
-                  <td className="r num">{fmtPrice(q?.p)}</td>
-                  <td className="r"><Pct v={q?.pct} /></td>
-                  <td className="r hide-s"><Pct v={q?.w1} /></td>
-                  <td className="r hide-s"><Pct v={q?.m1} /></td>
-                  <td className="r hide-m num">{marketCap(c, q)}</td>
-                  <td className="hide-m">{q ? <Spark data={q.spark} /> : '—'}</td>
-                  <td className="hide-s">{n ? <StanceChip stance={n.stance} /> : <span className="muted small">撰寫中</span>}</td>
-                </tr>
+                <Fragment key={id}>
+                  <tr>
+                    <td className="rank"><Star id={id} name={c.name} /></td>
+                    <td>
+                      <a className="co" href={companyHref(id)}>
+                        <strong>{c.name}</strong>
+                        <span className="muted small code">{id}</span>
+                      </a>
+                    </td>
+                    <td className="r num">{fmtPrice(q?.p)}</td>
+                    <td className="r"><Pct v={q?.pct} /></td>
+                    <td className="r hide-s"><Pct v={q?.w1} /></td>
+                    <td className="r hide-s"><Pct v={q?.m1} /></td>
+                    <td className="r hide-m num">{marketCap(c, q)}</td>
+                    <td>
+                      {q ? (
+                        <button className={`spark-btn ${open === id ? 'on' : ''}`} onClick={() => toggle(id)} aria-expanded={open === id} aria-label={`${open === id ? '收合' : '展開'}${c.name}的 K 線圖`} title="展開 K 線與技術指標">
+                          <Spark data={q.spark} w={84} />
+                        </button>
+                      ) : '—'}
+                    </td>
+                    <td className="hide-s">{n ? <StanceChip stance={n.stance} /> : <span className="muted small">撰寫中</span>}</td>
+                  </tr>
+                  {open === id && (
+                    <tr className="chart-row">
+                      <td colSpan={9}><Chart id={id} market={c.market} /></td>
+                    </tr>
+                  )}
+                </Fragment>
               )
             })}
           </tbody>

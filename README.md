@@ -9,6 +9,7 @@
 | 檔案（public/data/） | 產生腳本 | 來源 | 在哪跑 | 頻率 |
 |---|---|---|---|---|
 | `quotes.json` 行情 | `fetch-quotes.mjs` | Yahoo chart API | GitHub Actions（cron） | 交易日 8 次 |
+| `charts/<id>.json` 近一年日 K（不進 git） | `fetch-quotes.mjs` 同一次請求 | Yahoo chart API | GitHub Actions | 同行情 |
 | `universe.json` 榜單、`revenue.json` 月營收 | `build-universe.mjs` | 證交所／櫃買開放資料＋Yahoo 市值 | 本機 launchd | 每日 2 次 |
 | `calendar.json` 財報日 | `fetch-calendar.mjs` | Yahoo quoteSummary（需 crumb） | 本機 | 每日 2 次 |
 | `notes/<id>.json` 公司說明 | `gen-notes.mjs` | `claude -p` + WebSearch | 本機 | 每次上限 12 家 |
@@ -16,6 +17,11 @@
 | `notes-index.json` | `build-index.mjs` | 掃 notes/ | build 前自動 | — |
 
 本機排程入口：`scripts/daily-update.sh`（launchd plist 範本在 `scripts/com.wadasiwak.market-watch.plist`，log 在 `~/Library/Logs/market-watch/`）。
+
+## 頁面
+
+`#/` 總覽、`#/heat` 類別強弱＋美台對應主題、`#/tw` `#/semi` `#/us` 榜單（點走勢圖展開 K 線）、`#/watch` 我的追蹤（localStorage `mw-watch-v1`，分享連結 `#/watch/2330,NVDA`）、`#/c/<id>` 公司頁、`#/about`。
+技術指標（均線／布林／KD／RSI／MACD）在前端 `src/chart.tsx` 計算。美台主題與類股 ETF 名單在 `config/universe-config.json`。
 
 ## 指令
 

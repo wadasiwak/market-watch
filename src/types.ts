@@ -21,6 +21,15 @@ export interface Group {
   members: string[]
 }
 
+/** 美台對應主題：同一個題材在美股與台股的代表公司 */
+export interface Theme {
+  id: string
+  name: string
+  desc: string
+  us: string[]
+  tw: string[]
+}
+
 export interface Universe {
   generatedAt: string
   twPriceDate: string
@@ -28,6 +37,8 @@ export interface Universe {
   twIndustries: Group[]
   semis: Group[]
   us: Group[]
+  themes: Theme[]
+  sectors: { benchmark: { id: string; name: string }; etfs: { id: string; name: string }[] }
   indices: { id: string; name: string; unit?: string }[]
 }
 
