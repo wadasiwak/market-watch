@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { AppData, Group, MacroRow, Note, NoteEntry } from './types'
 import { KIND_LABEL, addDays, companyHref, dir, fmtDate, fmtPct, fmtPrice, fmtTime, loadNote, marketCap, todayTW } from './lib'
-import { Disclaimer, DivergingBar, GroupTable, Pct, StanceChip, Star } from './ui'
+import { DivergingBar, GroupTable, Pct, StanceChip, Star } from './ui'
 import { Chart } from './chart'
 import { avgChange } from './lib'
 
@@ -323,7 +323,6 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
       )}
 
       {rev && rev.length > 0 && <RevenueCard rows={rev} />}
-      <Disclaimer />
     </>
   )
 }

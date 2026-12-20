@@ -81,7 +81,8 @@ export default function App() {
         )}
       </main>
       <footer>
-        <Disclaimer short />
+        {/* 公司頁有 AI 說明與觀點傾向，頁尾改用完整版；其他頁用短版。每頁只出現一次 */}
+        <Disclaimer short={page !== 'c'} />
         <p className="small muted">© 2026 wadasiwak. All rights reserved.・資料來源：Yahoo 財經、臺灣證券交易所、櫃買中心</p>
       </footer>
       <FirstVisitModal />

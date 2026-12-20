@@ -66,7 +66,7 @@ try {
   ok(await page.locator('h1').first().innerText().then((t) => t.includes('台積電')), '公司頁標題')
   ok((await page.locator('.pane.bull li').count()) >= 2 && (await page.locator('.pane.bear li').count()) >= 2, '多空論點各 ≥ 2 條')
   ok((await page.locator('.note-body .sources a').count()) >= 2, '資料來源 ≥ 2 筆')
-  ok((await page.locator('main .disclaimer').count()) === 1, '公司頁內有免責聲明')
+  ok((await page.locator('.disclaimer').count()) === 1 && (await page.locator('.disclaimer').innerText()).includes('不是操作建議'), '公司頁有完整版免責聲明且只出現一次')
   ok(await page.locator('main').innerText().then((t) => t.includes('每月營收')), '台股公司頁有月營收')
 
   ok((await page.locator('#chart svg.plot rect').count()) > 100, '公司頁有 K 線圖')
