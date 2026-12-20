@@ -12,8 +12,8 @@
 // 只在本機跑（每日 18:40 那班；當日資料約 16:30 後才有）。當天還沒出來的日期會略過，下次再補。
 // 用法：node scripts/fetch-flows.mjs
 import { join } from 'node:path'
-import { existsSync } from 'node:fs'
-import { DATA, readJson, writeJson, sleep, rocDate } from './lib.mjs'
+import { existsSync, readFileSync, appendFileSync, mkdirSync } from 'node:fs'
+import { ROOT, DATA, readJson, writeJson, sleep, rocDate } from './lib.mjs'
 
 const KEEP = 20
 const BACKFILL = 10
@@ -119,4 +119,16 @@ for (const c of Object.values(universe.companies)) {
   if (any) items[c.id] = row
 }
 writeJson(join(DATA, 'flows.json'), { generatedAt: new Date().toISOString(), dates, market, items })
+
+// ───── 長期存檔（回測用，不上站）：data/flows-history.jsonl，一個交易日一行、只增不改 ─────
+const HIST = join(ROOT, 'data', 'flows-history.jsonl')
+const histDates = new Set(existsSync(HIST) ? readFileSync(HIST, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l).date) : [])
+const fresh = dates.filter((d) => !histDates.has(d))
+if (fresh.length) {
+  mkdirSync(join(ROOT, 'data'), { recursive: true })
+  appendFileSync(HIST, fresh.map((d) => {
+    const i = dates.indexOf(d)
+    return JSON.stringify({ date: d, market: market[d], items: Object.fromEntries(Object.entries(items).map(([id, r]) => [id, [r.f[i], r.t[i], r.d[i]]])) })
+  }).join('\n') + '\n')
+}
 console.log(`flows: ${dates.length} 個交易日（${dates[0] ?? '—'} ~ ${dates.at(-1) ?? '—'}），${Object.keys(items).length} 家；本次新增 ${Object.keys(day).length} 天`)
