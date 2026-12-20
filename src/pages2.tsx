@@ -1,7 +1,7 @@
 // 類別強弱頁（含美台對應）與我的追蹤頁
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { AppData, Theme } from './types'
-import { KIND_LABEL, PERIOD_LABEL, type Period, avgChange, companyHref, fmtDate, setWatch, useWatch } from './lib'
+import { KIND_LABEL, PERIOD_LABEL, type Period, addDays, avgChange, companyHref, fmtDate, markSeen, setWatch, unseenIds, useSeen, useWatch } from './lib'
 import { DivergingBar, GroupTable, Pct, StanceChip } from './ui'
 
 // ───────────────────────── 類別強弱 ─────────────────────────
@@ -109,9 +109,44 @@ function RankCard({ title, note, rows, bench, twoCol }: { title: string; note: s
 }
 
 // ───────────────────────── 我的追蹤 ─────────────────────────
+/** 追蹤頁頂端的提示：有新說明的公司、一週內要公布財報的公司 */
+function WatchAlerts({ data, ids, fresh, today }: { data: AppData; ids: string[]; fresh: string[]; today: string }) {
+  const soon = ids
+    .map((id) => ({ id, date: data.calendar.earnings[id]?.date }))
+    .filter((x): x is { id: string; date: string } => !!x.date && x.date >= today && x.date <= addDays(today, 7))
+    .sort((a, b) => (a.date < b.date ? -1 : 1))
+  if (!fresh.length && !soon.length) return null
+  const name = (id: string) => data.universe.companies[id].name
+  return (
+    <section className="card notice" id="watch-alerts">
+      <h2>🔔 追蹤的公司有新動態</h2>
+      <ul className="alerts">
+        {fresh.map((id) => (
+          <li key={`n${id}`}>
+            <span className="chip new">新說明</span>
+            <a href={companyHref(id)}><strong>{name(id)}</strong>：{data.notesIndex[id].headline}</a>
+          </li>
+        ))}
+        {soon.map(({ id, date }) => (
+          <li key={`e${id}`}>
+            <span className="chip soon">財報將近</span>
+            <a href={companyHref(id)}><strong>{name(id)}</strong> 預計 {fmtDate(date)} 公布財報</a>
+          </li>
+        ))}
+      </ul>
+      {fresh.length > 0 && <button className="chip link" onClick={() => markSeen(Object.fromEntries(fresh.map((id) => [id, data.notesIndex[id].date])))}>全部標為已讀</button>}
+    </section>
+  )
+}
+
 export function WatchPage({ data, shared }: { data: AppData; shared?: string }) {
   const mine = useWatch()
   const [copied, setCopied] = useState(false)
+  const seen = useSeen()
+  // 第一次進來（或剛匯入清單）替還沒有基準的公司記下「目前這則看過了」，之後有更新的才算新
+  useEffect(() => {
+    markSeen(Object.fromEntries(mine.map((id) => [id, data.notesIndex[id]?.date])), true)
+  }, [mine, data.notesIndex])
   const known = (ids: string[]) => ids.filter((id) => data.universe.companies[id])
   // 分享連結 #/watch/2330,NVDA：嚴格只收榜單內的代號
   const sharedIds = shared ? known([...new Set(shared.split(',').map((s) => s.trim()))]).slice(0, 100) : []
@@ -149,6 +184,7 @@ export function WatchPage({ data, shared }: { data: AppData; shared?: string }) 
           </div>
         </section>
       )}
+      {!isShared && <WatchAlerts data={data} ids={ids} fresh={unseenIds(ids, seen, data.notesIndex)} today={today} />}
       {ids.length === 0 ? (
         <section className="card">
           <h2>還沒有追蹤任何公司</h2>

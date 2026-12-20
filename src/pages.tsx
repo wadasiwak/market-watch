@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import type { AppData, Group, MacroRow, Note, NoteEntry } from './types'
 import { KIND_LABEL, addDays, companyHref, dir, fmtDate, fmtPct, fmtPrice, fmtTime, loadNote, marketCap, todayTW } from './lib'
 import { DivergingBar, GroupTable, Pct, StanceChip, Star } from './ui'
 import { Chart } from './chart'
-import { avgChange } from './lib'
+import { avgChange, isWatched, markSeen } from './lib'
+import { GlossaryList, Term, gloss } from './glossary'
 
 // ───────────────────────── 總覽 ─────────────────────────
 export function Home({ data }: { data: AppData }) {
@@ -32,12 +33,54 @@ export function Home({ data }: { data: AppData }) {
         </section>
       )}
 
+      <TodayBrief data={data} />
       <HeatTeaser data={data} />
       {macro && <MacroCard data={data} />}
       <EarningsCard data={data} />
       <Movers data={data} />
       <LatestNotes data={data} />
     </>
+  )
+}
+
+/** 首頁最上面的白話摘要：全部由行情與行事曆資料照固定句型組出來（不經 AI，不會編造） */
+function TodayBrief({ data }: { data: AppData }) {
+  const { universe, quotes, macro, calendar } = data
+  const q = quotes.quotes
+  const move = (v: number | null | undefined) => (v == null ? '—' : v === 0 ? '持平' : <span className={v > 0 ? 'up' : 'down'}>{v > 0 ? '上漲' : '下跌'} {Math.abs(v).toFixed(2)}%</span>)
+  const day = (t?: number) => (t ? fmtTime(t).slice(0, 5) : '')
+  const tw = q['^TWII'], sp = q['^GSPC'], sox = q['^SOX']
+  const cats = [...universe.twIndustries.map((g) => ({ g, page: 'tw' })), ...universe.semis.map((g) => ({ g, page: 'semi' }))]
+    .map(({ g, page }) => ({ name: g.name, href: `#/${page}/${g.id}`, v: avgChange(g.members, q, 'pct') }))
+    .filter((r): r is typeof r & { v: number } => r.v != null)
+    .sort((a, b) => b.v - a.v)
+  const today = todayTW()
+  const nextEvent = macro?.nextWeek.filter((r) => r.date >= today).sort((a, b) => (a.date < b.date ? -1 : 1))[0]
+  const evs = Object.entries(calendar.earnings).filter(([id, e]) => e && e.date >= today && universe.companies[id]) as [string, { date: string }][]
+  const nextDate = evs.map(([, e]) => e.date).sort()[0]
+  const nextCos = evs.filter(([, e]) => e.date === nextDate).map(([id]) => universe.companies[id]).sort((a, b) => (b.mcap ?? 0) - (a.mcap ?? 0)).slice(0, 3)
+  if (!tw || !sp) return null
+  return (
+    <section className="card brief" id="brief">
+      <h2>🗞️ 一分鐘看懂現在的狀況</h2>
+      <ul>
+        <li>
+          <strong>大盤：</strong>台股加權指數 {day(tw.t)} 收在 {fmtPrice(tw.p)} 點，{move(tw.pct)}；美股 S&P 500（{day(sp.t)}）{move(sp.pct)}{sox && <>，費城半導體指數{move(sox.pct)}</>}。
+        </li>
+        {cats.length > 3 && (
+          <li>
+            <strong>類別：</strong>台股當天最強的是 <a href={cats[0].href}>{cats[0].name}</a>（平均{move(cats[0].v)}），最弱的是 <a href={cats[cats.length - 1].href}>{cats[cats.length - 1].name}</a>（平均{move(cats[cats.length - 1].v)}）。
+          </li>
+        )}
+        {(nextEvent || nextDate) && (
+          <li>
+            <strong>接下來：</strong>
+            {nextEvent && <>{fmtDate(nextEvent.date)} {nextEvent.region === '其他' ? '' : nextEvent.region}{nextEvent.event}。</>}
+            {nextDate && <>最近的財報是 {fmtDate(nextDate)} 的 {nextCos.map((c, i) => <Fragment key={c.id}>{i > 0 && '、'}<a href={companyHref(c.id)}>{c.name}</a></Fragment>)}。</>}
+          </li>
+        )}
+      </ul>
+    </section>
   )
 }
 
@@ -84,9 +127,9 @@ function MacroCard({ data }: { data: AppData }) {
         <span className="muted small">更新於 {fmtDate(m.date)}</span>
       </header>
       <p>
-        <span className={`chip stance ${regimeClass}`}>市場氣氛：{m.regime.label}</span> {m.regime.text}
+        <span className={`chip stance ${regimeClass}`}>市場氣氛：{m.regime.label}</span> {gloss(m.regime.text)}
       </p>
-      <p><strong>利率與 Fed：</strong>{m.fed}</p>
+      <p><strong>利率與 Fed：</strong>{gloss(m.fed)}</p>
 
       <h3>上週數據：實際 vs 預期</h3>
       <div className="table-wrap">
@@ -102,7 +145,7 @@ function MacroCard({ data }: { data: AppData }) {
                 <td className="r num"><strong>{r.actual ?? '—'}</strong></td>
                 <td className="r num">{r.expected ?? '—'}</td>
                 <td className="r num hide-s">{r.prior ?? '—'}</td>
-                <td className="small">{r.read}</td>
+                <td className="small">{gloss(r.read ?? '')}</td>
               </tr>
             ))}
           </tbody>
@@ -116,7 +159,7 @@ function MacroCard({ data }: { data: AppData }) {
             <span className="agenda-date">{fmtDate(r.date)}</span>
             <div>
               <div><RegionTag r={r} /><strong>{r.event}</strong>{r.expected ? <span className="muted small">　預期 {r.expected}</span> : null}</div>
-              <div className="small muted">{r.why}</div>
+              <div className="small muted">{gloss(r.why ?? '')}</div>
             </div>
           </li>
         ))}
@@ -255,6 +298,12 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
     return () => { alive = false }
   }, [id, c])
 
+  // 看過這家的公司頁＝這則說明已讀（追蹤清單的「有新說明」提示用）
+  const noteDate = data.notesIndex[id]?.date
+  useEffect(() => {
+    if (noteDate && isWatched(id)) markSeen({ [id]: noteDate })
+  }, [id, noteDate])
+
   if (!c) return <section className="card"><h1>找不到這家公司</h1><p>代號「{id}」不在本站榜單內。<a href="#/">回總覽</a></p></section>
   const q = data.quotes.quotes[id]
   const ev = data.calendar.earnings[id]
@@ -322,6 +371,7 @@ export function CompanyPage({ data, id }: { data: AppData; id: string }) {
         <section className="card"><h2>📝 公司說明</h2><p className="muted">這家公司的說明還在撰寫排程中，請過幾天再來看看。</p></section>
       )}
 
+      <FundamentalsCard data={data} id={id} />
       {rev && rev.length > 0 && <RevenueCard rows={rev} />}
     </>
   )
@@ -357,23 +407,23 @@ function NoteBody({ e }: { e: NoteEntry }) {
   return (
     <div className="note-body">
       <p className="headline">{e.headline}</p>
-      <p><StanceChip stance={e.stance} /> {e.stanceReason}</p>
+      <p><StanceChip stance={e.stance} /> {gloss(e.stanceReason)}</p>
       <h3>這家公司在做什麼</h3>
-      <p>{e.business}</p>
+      <p>{gloss(e.business)}</p>
       <h3>最近的財報與近況</h3>
-      <p>{e.latest}</p>
+      <p>{gloss(e.latest)}</p>
       <div className="grid2">
         <div className="pane bull">
           <h3>多方論點</h3>
-          <ul>{e.bull.map((s, i) => <li key={i}>{s}</li>)}</ul>
+          <ul>{e.bull.map((s, i) => <li key={i}>{gloss(s)}</li>)}</ul>
         </div>
         <div className="pane bear">
           <h3>空方風險</h3>
-          <ul>{e.bear.map((s, i) => <li key={i}>{s}</li>)}</ul>
+          <ul>{e.bear.map((s, i) => <li key={i}>{gloss(s)}</li>)}</ul>
         </div>
       </div>
       <h3>接下來觀察</h3>
-      <ul>{e.watch.map((s, i) => <li key={i}>{s}</li>)}</ul>
+      <ul>{e.watch.map((s, i) => <li key={i}>{gloss(s)}</li>)}</ul>
       <Sources list={e.sources} />
     </div>
   )
@@ -387,6 +437,58 @@ function Sources({ list }: { list: { title: string; url: string }[] }) {
         {list.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a></li>)}
       </ul>
     </details>
+  )
+}
+
+function FundamentalsCard({ data, id }: { data: AppData; id: string }) {
+  const f = data.fundamentals.items[id]
+  const c = data.universe.companies[id]
+  if (!f) return null
+  const cur = c.market === 'TW' ? '元' : '美元'
+  const n = (v: number | null, suffix = '') => (v == null ? '—' : `${v.toLocaleString('en-US', { maximumFractionDigits: 2 })}${suffix}`)
+  const Stat = ({ term, label, value, hint }: { term: string; label?: string; value: string; hint?: string }) => (
+    <div><span className="muted small"><Term name={term}>{label ?? term}</Term></span><span className="num stat-v">{value}</span>{hint && <span className="muted small">{hint}</span>}</div>
+  )
+  const maxEps = Math.max(...f.quarters.map((x) => Math.abs(x.eps)), 0.01)
+  return (
+    <section className="card" id="fundamentals">
+      <header className="card-head">
+        <h2>📊 基本數字</h2>
+        <span className="muted small">{f.official ? `本益比、殖利率、股價淨值比：證交所／櫃買中心${data.fundamentals.officialDate ? `（${fmtDate(data.fundamentals.officialDate)}）` : ''}；其餘：Yahoo 財經` : '來源：Yahoo 財經'}・點名詞看解釋</span>
+      </header>
+      <div className="stats flat">
+        <Stat term="本益比" value={f.pe == null ? (f.epsTtm != null && f.epsTtm < 0 ? '虧損中' : '—') : n(f.pe, ' 倍')} />
+        <Stat term="殖利率" value={n(f.yield, '%')} />
+        {!c.etf && <Stat term="股價淨值比" value={n(f.pb, ' 倍')} />}
+        {!c.etf && <Stat term="EPS" label="近四季 EPS 合計" value={n(f.epsTtm, ` ${cur}`)} />}
+        {f.divRate != null && <Stat term="除息" label="一年配息（每股）" value={n(f.divRate, ` ${cur}`)} hint={f.exDiv ? `除息日 ${f.exDiv}` : undefined} />}
+      </div>
+      {f.quarters.length > 0 && (
+        <>
+          <h3>近四季每股盈餘（<Term name="EPS" />）</h3>
+          <div className="table-wrap">
+            <table>
+              <thead><tr><th>季別</th><th className="r">實際</th><th className="hide-s" /><th className="r">市場預估</th><th className="r">與預估相比</th></tr></thead>
+              <tbody>
+                {[...f.quarters].reverse().map((x) => {
+                  const diff = x.est ? ((x.eps - x.est) / Math.abs(x.est)) * 100 : null
+                  return (
+                    <tr key={x.q}>
+                      <td>{x.q.slice(2)} 年第 {x.q[0]} 季{x.end && c.market === 'US' ? <span className="muted small">（至 {x.end}）</span> : null}</td>
+                      <td className="r num"><strong>{x.eps.toFixed(2)}</strong></td>
+                      <td className="hide-s"><div className="bar"><i style={{ width: `${(Math.abs(x.eps) / maxEps) * 100}%`, opacity: x.eps < 0 ? 0.35 : 0.75 }} /></div></td>
+                      <td className="r num">{x.est == null ? '—' : x.est.toFixed(2)}</td>
+                      <td className="r">{diff == null ? '—' : <span className={`num ${diff > 0 ? 'up' : diff < 0 ? 'down' : 'flat'}`}>{diff > 0 ? '優於' : diff < 0 ? '低於' : '符合'} {Math.abs(diff).toFixed(1)}%</span>}</td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+      <p className="small muted">本益比與殖利率會隨股價每天變動；數字高低沒有絕對好壞，要和同產業其他公司與公司自己的歷史水準比較。</p>
+    </section>
   )
 }
 
@@ -450,7 +552,8 @@ export function About({ data }: { data: AppData }) {
             <tr><td>半導體各環節分類</td><td>本站整理（公司代號與官方名單逐一比對）</td><td>不定期</td></tr>
             <tr><td>K 線與技術指標</td><td>Yahoo 財經日線；均線、布林通道、KD、RSI、MACD 由本站依公開公式計算</td><td>同行情</td></tr>
             <tr><td>類別強弱、美台對應主題</td><td>榜單成員漲跌幅的等權平均；美股類股採對應 ETF；主題成員為本站整理</td><td>同行情</td></tr>
-            <tr><td>財報日期</td><td>Yahoo 財經</td><td>每日</td></tr>
+            <tr><td>財報日期、近四季 EPS、配息</td><td>Yahoo 財經</td><td>每日</td></tr>
+            <tr><td>台股本益比、殖利率、股價淨值比</td><td>臺灣證券交易所、櫃買中心開放資料</td><td>每日</td></tr>
             <tr><td>公司說明</td><td>AI 依公司公告、財報與新聞整理，附來源連結</td><td>財報前後各一次；平時約每月輪到一次</td></tr>
             <tr><td>總經週報</td><td>AI 依官方統計與財經行事曆整理，附來源連結</td><td>每週</td></tr>
           </tbody>
@@ -459,6 +562,10 @@ export function About({ data }: { data: AppData }) {
       <p className="small muted">
         目前資料時間：行情 {fmtTime(data.quotes.generatedAt)}、榜單 {fmtTime(data.universe.generatedAt)}（台灣時間）。本站顏色採台股慣例：<span className="up">紅色＝上漲</span>、<span className="down">綠色＝下跌</span>。
       </p>
+
+      <h2 id="glossary">名詞小辭典</h2>
+      <p className="muted small">文章裡有虛線底線的名詞都可以點，會在畫面下方跳出解釋。</p>
+      <GlossaryList />
 
       <h2>隱私</h2>
       <p>本站不需註冊、不使用 cookie 追蹤，只有匿名的瀏覽次數統計（GoatCounter）。「我的追蹤」清單只存在你自己裝置的瀏覽器裡，不會上傳到任何地方。</p>

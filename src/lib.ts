@@ -15,15 +15,16 @@ async function getJson<T>(name: string, fallback?: T): Promise<T> {
 }
 
 export async function loadAll(): Promise<AppData> {
-  const [universe, quotes, calendar, macro, notesIndex, revenue] = await Promise.all([
+  const [universe, quotes, calendar, macro, notesIndex, revenue, fundamentals] = await Promise.all([
     getJson<AppData['universe']>('universe'),
     getJson<AppData['quotes']>('quotes'),
     getJson<AppData['calendar']>('calendar', { generatedAt: '', earnings: {} }),
     getJson<AppData['macro']>('macro', null),
     getJson<AppData['notesIndex']>('notes-index', {}),
     getJson<AppData['revenue']>('revenue', {}),
+    getJson<AppData['fundamentals']>('fundamentals', { generatedAt: '', officialDate: null, items: {} }),
   ])
-  return { universe, quotes, calendar, macro, notesIndex, revenue }
+  return { universe, quotes, calendar, macro, notesIndex, revenue, fundamentals }
 }
 
 export const noteFile = (id: string) => id.replace(/[^\w-]/g, '_')
@@ -96,12 +97,74 @@ export function setWatch(ids: string[]) {
   watchListeners.forEach((f) => f())
 }
 export const toggleWatch = (id: string) => setWatch(readWatch().includes(id) ? readWatch().filter((x) => x !== id) : [...readWatch(), id])
+export const isWatched = (id: string) => readWatch().includes(id)
 export function useWatch(): string[] {
   return useSyncExternalStore((cb) => {
     watchListeners.add(cb)
     return () => watchListeners.delete(cb)
   }, readWatch)
 }
+
+// ───── 追蹤公司的「已讀到哪一則說明」：用來標示有新說明（同樣只存本機）─────
+// seen[id] = 這位使用者上次看到的說明日期；沒有紀錄＝還沒建立基準（不算新）
+const SEEN_KEY = 'mw-seen-v1'
+const seenListeners = new Set<() => void>()
+let seenCache: Record<string, string> | null = null
+function readSeen(): Record<string, string> {
+  if (seenCache) return seenCache
+  try {
+    const v = JSON.parse(localStorage.getItem(SEEN_KEY) ?? '{}')
+    seenCache = v && typeof v === 'object' && !Array.isArray(v) ? v : {}
+  } catch {
+    seenCache = {}
+  }
+  return seenCache!
+}
+/** 記下「這幾家目前的說明我看過了」；onlyIfMissing=true 時只替還沒有基準的補上 */
+export function markSeen(entries: Record<string, string | undefined>, onlyIfMissing = false) {
+  const cur = readSeen()
+  const next = { ...cur }
+  let changed = false
+  for (const [id, date] of Object.entries(entries)) {
+    if (!date || (onlyIfMissing && cur[id]) || cur[id] === date) continue
+    next[id] = date
+    changed = true
+  }
+  if (!changed) return
+  seenCache = next
+  try {
+    localStorage.setItem(SEEN_KEY, JSON.stringify(next))
+  } catch { /* 存不了就只在本次瀏覽有效 */ }
+  seenListeners.forEach((f) => f())
+}
+export function useSeen(): Record<string, string> {
+  return useSyncExternalStore((cb) => {
+    seenListeners.add(cb)
+    return () => seenListeners.delete(cb)
+  }, readSeen)
+}
+/** 追蹤清單裡「有新說明」的公司 id */
+export function unseenIds(watch: string[], seen: Record<string, string>, notesIndex: AppData['notesIndex']): string[] {
+  return watch.filter((id) => notesIndex[id] && seen[id] && notesIndex[id].date > seen[id])
+}
+
+// ───── 大字模式（存本機）─────
+const FONT_KEY = 'mw-font-v1'
+const fontListeners = new Set<() => void>()
+const readBig = () => document.documentElement.classList.contains('font-big')
+export function initFont() {
+  try {
+    if (localStorage.getItem(FONT_KEY) === 'big') document.documentElement.classList.add('font-big')
+  } catch { /* ignore */ }
+}
+export function toggleFont() {
+  const big = document.documentElement.classList.toggle('font-big')
+  try {
+    localStorage.setItem(FONT_KEY, big ? 'big' : 'normal')
+  } catch { /* ignore */ }
+  fontListeners.forEach((f) => f())
+}
+export const useBigFont = () => useSyncExternalStore((cb) => (fontListeners.add(cb), () => fontListeners.delete(cb)), readBig)
 
 // ───── 類別漲跌：成員的等權平均 ─────
 export type Period = 'pct' | 'w1' | 'm1'

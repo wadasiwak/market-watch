@@ -121,6 +121,18 @@ export interface RevenueRow {
   cumYoy: number | null
 }
 
+/** 基本數字：台股估值來自證交所／櫃買（official=true），其餘來自 Yahoo */
+export interface Fundamental {
+  pe: number | null // 本益比
+  pb: number | null // 股價淨值比
+  yield: number | null // 殖利率（百分比數字，3.39 = 3.39%）
+  epsTtm: number | null // 近四季 EPS 合計
+  divRate: number | null // 年配息（每股）
+  exDiv: string | null // 除息日
+  quarters: { q: string; eps: number; est: number | null; end: string | null }[] // 近四季，舊到新
+  official: boolean
+}
+
 export interface AppData {
   universe: Universe
   quotes: Quotes
@@ -128,4 +140,5 @@ export interface AppData {
   macro: Macro | null
   notesIndex: NotesIndex
   revenue: Record<string, RevenueRow[]>
+  fundamentals: { generatedAt: string; officialDate: string | null; items: Record<string, Fundamental> }
 }

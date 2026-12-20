@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { AppData } from './types'
-import { companyHref, fmtTime, loadAll, useRoute } from './lib'
+import { companyHref, fmtTime, loadAll, toggleFont, unseenIds, useBigFont, useRoute, useSeen, useWatch } from './lib'
+import { TermSheet } from './glossary'
 import { About, CompanyPage, Home, ListPage } from './pages'
 import { HeatPage, WatchPage } from './pages2'
 import { Disclaimer } from './ui'
@@ -21,6 +22,10 @@ export default function App() {
   const [error, setError] = useState<string | null>(null)
   const route = useRoute()
   const [page, sub] = route
+  const big = useBigFont()
+  const watch = useWatch()
+  const seen = useSeen()
+  const fresh = data ? unseenIds(watch, seen, data.notesIndex).length : 0
 
   useEffect(() => {
     loadAll().then(setData, (e) => setError(String(e.message ?? e)))
@@ -44,9 +49,13 @@ export default function App() {
           <a className="brand" href="#/">📊 股市觀測站</a>
           <nav aria-label="主選單">
             {NAV.map(([id, label]) => (
-              <a key={id} href={`#/${id}`} className={(page ?? '') === id ? 'on' : ''}>{label}</a>
+              <a key={id} href={`#/${id}`} className={(page ?? '') === id ? 'on' : ''}>
+                {label}
+                {id === 'watch' && fresh > 0 && <span className="badge" aria-label={`${fresh} 家有新說明`}>{fresh}</span>}
+              </a>
             ))}
           </nav>
+          <button className="font-btn" onClick={toggleFont} aria-pressed={big} title="切換字體大小">{big ? '標準字' : '大字'}</button>
           {data && <Search data={data} />}
         </div>
       </header>
@@ -83,8 +92,10 @@ export default function App() {
       <footer>
         {/* 公司頁有 AI 說明與觀點傾向，頁尾改用完整版；其他頁用短版。每頁只出現一次 */}
         <Disclaimer short={page !== 'c'} />
-        <p className="small muted">© 2026 wadasiwak. All rights reserved.・資料來源：Yahoo 財經、臺灣證券交易所、櫃買中心</p>
+        <p className="small"><a href="#/about/glossary">📖 名詞小辭典</a></p>
+        <p className="small muted">© 2026 wadasiwak. All rights reserved.・行情：Yahoo 財經・產業分類、股本、月營收、本益比：臺灣證券交易所、證券櫃檯買賣中心開放資料（依<a href="https://data.gov.tw/license" target="_blank" rel="noopener noreferrer">政府資料開放授權條款</a>利用）</p>
       </footer>
+      <TermSheet />
       <FirstVisitModal />
     </>
   )

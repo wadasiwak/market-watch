@@ -30,7 +30,7 @@ export function StanceChip({ stance }: { stance: Stance }) {
 export function Star({ id, name }: { id: string; name: string }) {
   const on = useWatch().includes(id)
   return (
-    <button className={`star ${on ? 'on' : ''}`} onClick={() => toggleWatch(id)} aria-pressed={on} aria-label={on ? `取消追蹤${name}` : `追蹤${name}`} title={on ? '取消追蹤' : '加入我的追蹤'}>
+    <button className={`star ${on ? 'on' : ''}`} onClick={() => toggleWatch(id)} data-id={id} aria-pressed={on} aria-label={on ? `取消追蹤${name}` : `追蹤${name}`} title={on ? '取消追蹤' : '加入我的追蹤'}>
       {on ? '★' : '☆'}
     </button>
   )

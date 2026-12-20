@@ -255,3 +255,38 @@ svg.plot { display: block; touch-action: pan-y; max-width: 100%; }
   .rank-list.two { columns: 1; }
   .spark-btn svg { width: 60px; }
 }
+
+/* ───── 大字模式 ───── */
+html.font-big { font-size: 20.5px; }
+@media (max-width: 620px) { html.font-big { font-size: 19px; } }
+.font-btn { font: inherit; font-size: 0.85rem; padding: 0.3rem 0.7rem; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.font-btn[aria-pressed='true'] { background: var(--ink); color: var(--card); border-color: var(--ink); }
+
+/* ───── 首頁摘要 ───── */
+.brief { border-left: 4px solid var(--accent); }
+.brief h2 { margin-bottom: 0.4rem; }
+.brief ul { list-style: none; padding: 0; margin: 0; }
+.brief li { padding: 0.22rem 0; font-size: 1.02rem; }
+
+/* ───── 名詞小辭典 ───── */
+button.term { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: help; border-bottom: 1.5px dotted var(--accent); line-height: inherit; }
+button.term:hover { color: var(--accent); }
+.term-sheet { position: fixed; left: 50%; transform: translateX(-50%); bottom: 0.8rem; z-index: 50; width: min(34rem, calc(100vw - 1.6rem)); margin: 0; box-shadow: 0 10px 32px rgb(0 0 0 / 0.28); border-color: var(--accent); }
+.term-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.glossary { margin: 0; }
+.glossary > div { padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+.glossary dt { font-weight: 650; }
+.glossary dd { margin: 0.1rem 0 0; }
+
+/* ───── 基本數字 ───── */
+.stats.flat { border-top: 0; padding-top: 0; margin-top: 0.3rem; }
+.stat-v { font-size: 1.15rem; font-weight: 650; }
+
+/* ───── 追蹤更新提示 ───── */
+.top nav a { position: relative; }
+.badge { display: inline-block; min-width: 1.15rem; margin-left: 0.3rem; padding: 0 0.3rem; border-radius: 999px; background: var(--up); color: #fff; font-size: 0.7rem; font-weight: 700; line-height: 1.15rem; text-align: center; vertical-align: 0.1em; }
+.alerts { list-style: none; padding: 0; margin: 0.4rem 0 0.6rem; }
+.alerts li { display: flex; gap: 0.6rem; align-items: baseline; padding: 0.25rem 0; }
+.alerts a { color: var(--ink); }
+.chip.new { background: var(--up); color: #fff; font-weight: 600; flex-shrink: 0; }
+.chip.soon { background: var(--accent); color: #fff; font-weight: 600; flex-shrink: 0; }

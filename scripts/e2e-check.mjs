@@ -44,6 +44,7 @@ try {
 
   // 2. 總覽
   ok((await page.locator('.indices .index').count()) >= 8, '指數列 ≥ 8 格')
+  ok(await page.locator('#brief').innerText().then((t) => t.includes('大盤') && t.includes('類別')), '首頁有一分鐘摘要')
   ok((await page.locator('#macro table.macro tbody tr').count()) >= 3, '總經週報上週數據 ≥ 3 列')
   ok((await page.locator('#earnings .agenda li').count()) >= 1, '近期財報有內容')
   ok(await page.locator('footer').innerText().then((t) => t.includes('不構成任何投資建議')), '頁尾有免責聲明')
@@ -105,6 +106,42 @@ try {
   await page.goto(BASE + '#/watch/NVDA,2454,NOPE,%3Cscript%3E')
   await page.waitForSelector('.notice')
   ok((await page.locator('#watch tbody tr').count()) === 2, '分享連結只收榜單內代號')
+
+  // 4d. 基本數字、名詞小辭典、大字模式
+  await page.goto(BASE + '#/c/2330')
+  await page.waitForSelector('#fundamentals')
+  ok(await page.locator('#fundamentals').innerText().then((t) => t.includes('本益比') && t.includes('殖利率') && t.includes('年第')), '公司頁有基本數字與近四季 EPS')
+  await page.waitForSelector('.note-body button.term')
+  await page.locator('.note-body button.term').first().click()
+  ok((await page.locator('.term-sheet p').innerText()).length > 15, '點名詞跳出白話解釋')
+  await page.click('.term-sheet button')
+  ok((await page.locator('.term-sheet').count()) === 0, '名詞解釋可關閉')
+  const fs = () => page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize))
+  const f0 = await fs()
+  await page.click('.font-btn')
+  ok((await fs()) > f0 + 2, '大字模式字體變大')
+  await page.screenshot({ path: join(SHOTS, '11-company-big.png'), fullPage: true })
+  await page.reload()
+  await page.waitForSelector('#fundamentals')
+  ok((await fs()) > f0 + 2, '大字模式重新整理後仍在')
+  await page.click('.font-btn')
+
+  // 4e. 追蹤更新提示：把已讀日期改舊，模擬「之後有新說明」
+  await page.evaluate(() => {
+    const seen = JSON.parse(localStorage.getItem('mw-seen-v1') || '{}')
+    for (const k of Object.keys(seen)) seen[k] = '2000-01-01'
+    localStorage.setItem('mw-seen-v1', JSON.stringify(seen))
+  })
+  await page.goto(BASE + '#/watch')
+  await page.reload()
+  await page.waitForSelector('#watch-alerts')
+  ok((await page.locator('#watch-alerts .chip.new').count()) === 2 && (await page.locator('.top nav .badge').innerText()) === '2', '追蹤頁與選單標出 2 家有新說明')
+  await page.screenshot({ path: join(SHOTS, '12-watch-alerts.png') })
+  await page.locator('#watch-alerts .alerts a').first().click()
+  await page.waitForSelector('.note-body')
+  await page.goto(BASE + '#/watch')
+  await page.waitForSelector('#watch tbody tr')
+  ok((await page.locator('#watch-alerts .chip.new').count()) === 1, '看過公司頁後該則標為已讀')
 
   // 5. 搜尋
   await page.fill('.search input', '輝達')
