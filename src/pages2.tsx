@@ -39,7 +39,7 @@ export function HeatPage({ data }: { data: AppData }) {
         </div>
       </section>
 
-      <div className="grid2 top">
+      <div className="grid2 pair">
         <RankCard title="美股類股強弱" note={`各類股 ETF 的${PERIOD_LABEL[period]}漲跌・大盤（SPY）${bench == null ? '—' : `${bench > 0 ? '+' : ''}${bench.toFixed(2)}%`}`} rows={etfRows} bench={bench} />
         <RankCard title="半導體各環節強弱" note={`各環節前十大的${PERIOD_LABEL[period]}平均漲跌`} rows={groupRows(universe.semis, 'semi')} />
       </div>

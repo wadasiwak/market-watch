@@ -217,7 +217,7 @@ svg.plot { display: block; touch-action: pan-y; max-width: 100%; }
 .plot .cross { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
 
 /* ───── 類別強弱 ───── */
-.grid2.top { margin-top: 0; align-items: start; gap: 0 1rem; }
+.grid2.pair { margin-top: 0; align-items: start; gap: 0 1rem; }
 .grid2.flush { margin-top: 0; gap: 0.6rem 2rem; }
 .rank-list { list-style: none; padding: 0; margin: 0; }
 .rank-list li { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(60px, 0.9fr) 4.6rem; gap: 0.5rem; align-items: center; padding: 0.28rem 0; }

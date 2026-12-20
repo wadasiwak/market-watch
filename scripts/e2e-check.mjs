@@ -17,7 +17,7 @@ const ok = (cond, msg) => {
   if (!cond) fails.push(msg)
 }
 
-const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: ROOT, stdio: 'ignore' })
+const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort', '--bypass-lock'], { cwd: ROOT, stdio: 'ignore' })
 let browser
 try {
   for (let i = 0; i < 40; i++) {
