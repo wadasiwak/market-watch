@@ -34,6 +34,7 @@ export function Home({ data }: { data: AppData }) {
       )}
 
       <TodayBrief data={data} />
+      <JumpBar />
       <HeatTeaser data={data} />
       {macro && <MacroCard data={data} />}
       <FlowsCard data={data} />
@@ -105,7 +106,7 @@ function HeatTeaser({ data }: { data: AppData }) {
     </div>
   )
   return (
-    <section className="card">
+    <section className="card" id="heat-teaser">
       <header className="card-head">
         <h2>🔥 台股類別強弱（近一週）</h2>
         <a className="small" href="#/heat">看全部類別與美台對應 →</a>
@@ -115,6 +116,18 @@ function HeatTeaser({ data }: { data: AppData }) {
         <List title="最弱五個類別" list={rows.slice(-5).reverse()} />
       </div>
     </section>
+  )
+}
+
+/** 手機版首頁很長：摘要下方放一排可左右滑的快速跳轉（桌機隱藏）。站內是 hash 路由，不能用錨點連結，改用捲動 */
+const JUMPS: [string, string][] = [['heat-teaser', '類別強弱'], ['macro', '總經週報'], ['flows', '外資與量能'], ['earnings', '財報'], ['movers', '今日漲跌'], ['latest', '最新說明']]
+function JumpBar() {
+  return (
+    <nav className="jumpbar" aria-label="本頁快速跳轉">
+      {JUMPS.map(([id, label]) => (
+        <button key={id} className="chip link" onClick={() => document.getElementById(id)?.scrollIntoView({ block: 'start', behavior: 'smooth' })}>{label}</button>
+      ))}
+    </nav>
   )
 }
 
@@ -136,17 +149,17 @@ function MacroCard({ data }: { data: AppData }) {
       <div className="table-wrap">
         <table className="macro">
           <thead>
-            <tr><th>日期</th><th>事件</th><th className="r">實際</th><th className="r">預期</th><th className="r hide-s">前值</th><th>解讀</th></tr>
+            <tr><th>日期</th><th>事件</th><th className="r">實際</th><th className="r">預期</th><th className="r">前值</th><th>解讀</th></tr>
           </thead>
           <tbody>
             {m.lastWeek.map((r, i) => (
               <tr key={i}>
-                <td className="nowrap">{fmtDate(r.date)}</td>
-                <td><RegionTag r={r} />{r.event}</td>
-                <td className="r num"><strong>{r.actual ?? '—'}</strong></td>
-                <td className="r num">{r.expected ?? '—'}</td>
-                <td className="r num hide-s">{r.prior ?? '—'}</td>
-                <td className="small">{gloss(r.read ?? '')}</td>
+                <td className="nowrap m-date">{fmtDate(r.date)}</td>
+                <td className="m-event"><RegionTag r={r} />{r.event}</td>
+                <td className="r num m-fig" data-label="實際"><strong>{r.actual ?? '—'}</strong></td>
+                <td className="r num m-fig" data-label="預期">{r.expected ?? '—'}</td>
+                <td className="r num m-fig" data-label="前值">{r.prior ?? '—'}</td>
+                <td className="small m-read">{gloss(r.read ?? '')}</td>
               </tr>
             ))}
           </tbody>
@@ -285,7 +298,7 @@ function Movers({ data }: { data: AppData }) {
   const tw = rank('TW')
   const us = rank('US')
   return (
-    <section className="card">
+    <section className="card" id="movers">
       <header className="card-head">
         <h2>📈 榜單內今日漲跌</h2>
         <span className="muted small">只統計本站榜單收錄的公司</span>
@@ -308,7 +321,7 @@ function LatestNotes({ data }: { data: AppData }) {
     .slice(0, 10)
   if (!rows.length) return null
   return (
-    <section className="card">
+    <section className="card" id="latest">
       <header className="card-head">
         <h2>📝 最新公司說明</h2>
         <span className="muted small">共 {Object.keys(data.notesIndex).length} 家・財報前後會更新</span>
@@ -528,7 +541,7 @@ function VolumeFlowCard({ data, id }: { data: AppData; id: string }) {
       {it && (
         <div className="table-wrap">
           <table>
-            <thead><tr><th>日期</th><th className="r"><Term name="外資" /></th><th className="hide-s" /><th className="r"><Term name="投信" /></th><th className="r"><Term name="自營商" /></th><th className="r">合計</th></tr></thead>
+            <thead><tr><th>日期</th><th className="r"><Term name="外資" /></th><th className="hide-s" /><th className="r"><Term name="投信" /></th><th className="r hide-s"><Term name="自營商" /></th><th className="r">合計</th></tr></thead>
             <tbody>
               {show.map((r) => (
                 <tr key={r.d}>
@@ -536,7 +549,7 @@ function VolumeFlowCard({ data, id }: { data: AppData; id: string }) {
                   <td className="r"><Lots v={r.f} /></td>
                   <td className="hide-s"><DivergingBar v={r.f} max={max} /></td>
                   <td className="r"><Lots v={r.t} /></td>
-                  <td className="r"><Lots v={r.dl} /></td>
+                  <td className="r hide-s"><Lots v={r.dl} /></td>
                   <td className="r"><strong><Lots v={r.f + r.t + r.dl} /></strong></td>
                 </tr>
               ))}

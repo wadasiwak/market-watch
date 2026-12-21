@@ -26,6 +26,10 @@ export default function App() {
   const watch = useWatch()
   const seen = useSeen()
   const fresh = data ? unseenIds(watch, seen, data.notesIndex).length : 0
+  // 手機版：選單收在右上角的按鈕裡，換頁後自動收合（桌機版 CSS 會讓選單永遠攤開）
+  const [menuOpen, setMenuOpen] = useState(false)
+  useEffect(() => setMenuOpen(false), [page, sub])
+  const pageLabel = page === 'c' ? '公司' : (NAV.find(([id]) => id === (page ?? ''))?.[1] ?? '')
 
   useEffect(() => {
     loadAll().then(setData, (e) => setError(String(e.message ?? e)))
@@ -47,6 +51,13 @@ export default function App() {
       <header className="top">
         <div className="top-in">
           <a className="brand" href="#/">📊 股市觀測站</a>
+          <span className="here muted small">{pageLabel}</span>
+          <button className="menu-btn" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-controls="menu" aria-label={menuOpen ? '收合選單' : '打開選單'}>
+            {menuOpen ? '✕ 收合' : '☰ 選單'}
+            {!menuOpen && fresh > 0 && <span className="badge">{fresh}</span>}
+          </button>
+          <div className={`menu ${menuOpen ? 'open' : ''}`} id="menu">
+          {data && <Search data={data} />}
           <nav aria-label="主選單">
             {NAV.map(([id, label]) => (
               <a key={id} href={`#/${id}`} className={(page ?? '') === id ? 'on' : ''}>
@@ -56,8 +67,9 @@ export default function App() {
             ))}
           </nav>
           <button className="font-btn" onClick={toggleFont} aria-pressed={big} title="切換字體大小">{big ? '標準字' : '大字'}</button>
-          {data && <Search data={data} />}
+          </div>
         </div>
+        {menuOpen && <button className="menu-backdrop" aria-label="收合選單" onClick={() => setMenuOpen(false)} />}
       </header>
       <main>
         {error ? (
