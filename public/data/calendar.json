@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T10:40:32.896Z",
+ "generatedAt": "2026-12-22T23:25:40.239Z",
  "earnings": {
   "1101": {
    "date": "2027-03-10",
@@ -492,6 +492,7 @@
   "7610": null,
   "7722": null,
   "7734": null,
+  "7750": null,
   "7765": null,
   "7786": null,
   "7799": null,
@@ -522,7 +523,6 @@
   "8908": null,
   "8926": null,
   "8932": null,
-  "8996": null,
   "9904": null,
   "9908": null,
   "9910": null,
@@ -532,10 +532,7 @@
   "9924": null,
   "9933": null,
   "9937": null,
-  "9941": {
-   "date": "2027-03-04",
-   "estimated": false
-  },
+  "9939": null,
   "9945": null,
   "AAPL": {
    "date": "2027-01-28",
@@ -617,16 +614,16 @@
    "date": "2027-01-27",
    "estimated": false
   },
+  "CRWD": {
+   "date": "2027-03-02",
+   "estimated": false
+  },
   "CSCO": {
    "date": "2027-02-10",
    "estimated": false
   },
   "ANET": {
    "date": "2027-02-09",
-   "estimated": false
-  },
-  "CRWD": {
-   "date": "2027-03-02",
    "estimated": false
   },
   "DELL": {
@@ -645,12 +642,12 @@
    "date": "2027-03-01",
    "estimated": false
   },
-  "JPM": {
-   "date": "2027-01-14",
-   "estimated": false
-  },
   "V": {
    "date": "2027-01-26",
+   "estimated": false
+  },
+  "JPM": {
+   "date": "2027-01-14",
    "estimated": false
   },
   "MA": {
@@ -817,12 +814,12 @@
    "date": "2027-02-05",
    "estimated": false
   },
-  "KLAC": {
-   "date": "2027-01-28",
-   "estimated": false
-  },
   "ETN": {
    "date": "2027-02-02",
+   "estimated": false
+  },
+  "KLAC": {
+   "date": "2027-01-28",
    "estimated": false
   },
   "NOW": {
@@ -846,12 +843,12 @@
    "date": "2027-02-24",
    "estimated": false
   },
-  "ARM": {
-   "date": "2027-02-03",
-   "estimated": false
-  },
   "CDNS": {
    "date": "2027-02-18",
+   "estimated": false
+  },
+  "ARM": {
+   "date": "2027-02-03",
    "estimated": false
   },
   "ISRG": {
@@ -867,7 +864,7 @@
    "estimated": false
   },
   "DAL": {
-   "date": "2027-01-13",
+   "date": "2027-01-12",
    "estimated": false
   },
   "UAL": {
@@ -878,15 +875,15 @@
    "date": "2027-02-24",
    "estimated": false
   },
-  "0050": null,
-  "006208": null,
   "0056": null,
+  "006208": null,
+  "0050": null,
   "00878": null,
   "00919": null,
   "SPY": null,
   "VOO": null,
   "QQQ": null,
-  "VTI": null,
-  "SOXX": null
+  "SOXX": null,
+  "VTI": null
  }
 }
