@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T23:25:21.709Z",
- "twPriceDate": "2026-12-22",
+ "generatedAt": "2026-12-23T23:16:59.423Z",
+ "twPriceDate": "2026-12-23",
  "companies": {
   "1101": {
    "id": "1101",
@@ -10,7 +10,7 @@
    "board": "L",
    "industry": "水泥工業",
    "shares": 7523181742,
-   "mcap": 177923248198,
+   "mcap": 176418611850,
    "groups": [
     "tw-01"
    ]
@@ -23,7 +23,7 @@
    "board": "L",
    "industry": "水泥工業",
    "shares": 3546562881,
-   "mcap": 113844668480,
+   "mcap": 112958027760,
    "groups": [
     "tw-01"
    ]
@@ -36,7 +36,7 @@
    "board": "L",
    "industry": "水泥工業",
    "shares": 832874553,
-   "mcap": 9994494636,
+   "mcap": 10202713274,
    "groups": [
     "tw-01"
    ]
@@ -49,7 +49,7 @@
    "board": "L",
    "industry": "水泥工業",
    "shares": 686681816,
-   "mcap": 17544720399,
+   "mcap": 17304381763,
    "groups": [
     "tw-01"
    ]
@@ -75,7 +75,7 @@
    "board": "L",
    "industry": "食品工業",
    "shares": 894767222,
-   "mcap": 47064755877,
+   "mcap": 46885802433,
    "groups": [
     "tw-02"
    ]
@@ -101,7 +101,7 @@
    "board": "L",
    "industry": "食品工業",
    "shares": 5682015421,
-   "mcap": 438651590501,
+   "mcap": 437515187417,
    "groups": [
     "tw-02"
    ]
@@ -114,7 +114,7 @@
    "board": "L",
    "industry": "食品工業",
    "shares": 1831879881,
-   "mcap": 77030548996,
+   "mcap": 76847361008,
    "groups": [
     "tw-02"
    ]
@@ -127,7 +127,7 @@
    "board": "L",
    "industry": "食品工業",
    "shares": 159974915,
-   "mcap": 28475534870,
+   "mcap": 27915622668,
    "groups": [
     "tw-02"
    ]
@@ -153,7 +153,7 @@
    "board": "L",
    "industry": "塑膠工業",
    "shares": 6365740781,
-   "mcap": 373032409767,
+   "mcap": 370486113454,
    "groups": [
     "tw-03"
    ]
@@ -166,7 +166,7 @@
    "board": "L",
    "industry": "塑膠工業",
    "shares": 7930821589,
-   "mcap": 1514786923499,
+   "mcap": 1455305761582,
    "groups": [
     "tw-03"
    ]
@@ -179,7 +179,7 @@
    "board": "L",
    "industry": "塑膠工業",
    "shares": 1506620328,
-   "mcap": 15894844460,
+   "mcap": 15292196329,
    "groups": [
     "tw-03"
    ]
@@ -192,7 +192,7 @@
    "board": "L",
    "industry": "塑膠工業",
    "shares": 3784850130,
-   "mcap": 25850526388,
+   "mcap": 25547738378,
    "groups": [
     "tw-03"
    ]
@@ -205,7 +205,7 @@
    "board": "L",
    "industry": "汽車工業",
    "shares": 591477068,
-   "mcap": 45898620477,
+   "mcap": 45011404875,
    "groups": [
     "tw-12"
    ]
@@ -218,7 +218,7 @@
    "board": "L",
    "industry": "塑膠工業",
    "shares": 5861186291,
-   "mcap": 341707160765,
+   "mcap": 348154465685,
    "groups": [
     "tw-03"
    ]
@@ -231,7 +231,7 @@
    "board": "L",
    "industry": "紡織纖維",
    "shares": 5352875227,
-   "mcap": 141315905993,
+   "mcap": 142118837277,
    "groups": [
     "tw-04"
    ]
@@ -244,7 +244,7 @@
    "board": "L",
    "industry": "紡織纖維",
    "shares": 1618409286,
-   "mcap": 35605004292,
+   "mcap": 34795799649,
    "groups": [
     "tw-04"
    ]
@@ -257,7 +257,7 @@
    "board": "L",
    "industry": "紡織纖維",
    "shares": 1684664637,
-   "mcap": 26028068642,
+   "mcap": 25606902482,
    "groups": [
     "tw-04"
    ]
@@ -270,7 +270,7 @@
    "board": "L",
    "industry": "紡織纖維",
    "shares": 274367111,
-   "mcap": 108786559512,
+   "mcap": 106042888402,
    "groups": [
     "tw-04"
    ]
@@ -283,7 +283,7 @@
    "board": "L",
    "industry": "紡織纖維",
    "shares": 246693713,
-   "mcap": 73514726474,
+   "mcap": 71664523627,
    "groups": [
     "tw-04"
    ]
@@ -296,7 +296,7 @@
    "board": "L",
    "industry": "電機機械",
    "shares": 2376440684,
-   "mcap": 143299373245,
+   "mcap": 140922932561,
    "groups": [
     "tw-05"
    ]
@@ -309,7 +309,7 @@
    "board": "L",
    "industry": "電機機械",
    "shares": 347468929,
-   "mcap": 209523764187,
+   "mcap": 205006668110,
    "groups": [
     "tw-05"
    ]
@@ -322,7 +322,7 @@
    "board": "L",
    "industry": "電機機械",
    "shares": 151984920,
-   "mcap": 91950876600,
+   "mcap": 86935374240,
    "groups": [
     "semi-materials"
    ]
@@ -335,7 +335,7 @@
    "board": "L",
    "industry": "電機機械",
    "shares": 199999998,
-   "mcap": 206999997930,
+   "mcap": 200999997990,
    "groups": [
     "tw-05"
    ]
@@ -348,7 +348,7 @@
    "board": "L",
    "industry": "電器電纜",
    "shares": 4431332948,
-   "mcap": 130281188671,
+   "mcap": 127622388902,
    "groups": [
     "tw-06"
    ]
@@ -361,7 +361,7 @@
    "board": "L",
    "industry": "電器電纜",
    "shares": 632773506,
-   "mcap": 16167363078,
+   "mcap": 16040808377,
    "groups": [
     "tw-06"
    ]
@@ -374,7 +374,7 @@
    "board": "L",
    "industry": "電器電纜",
    "shares": 785261944,
-   "mcap": 21673229654,
+   "mcap": 21516177266,
    "groups": [
     "tw-06"
    ]
@@ -387,7 +387,7 @@
    "board": "L",
    "industry": "電器電纜",
    "shares": 316080063,
-   "mcap": 8866045767,
+   "mcap": 8755417745,
    "groups": [
     "tw-06"
    ]
@@ -400,7 +400,7 @@
    "board": "L",
    "industry": "電器電纜",
    "shares": 66000000,
-   "mcap": 11979000000,
+   "mcap": 11913000000,
    "groups": [
     "tw-06"
    ]
@@ -413,7 +413,7 @@
    "board": "L",
    "industry": "化學工業",
    "shares": 1184245483,
-   "mcap": 57139844555,
+   "mcap": 54712141315,
    "groups": [
     "tw-21"
    ]
@@ -426,7 +426,7 @@
    "board": "L",
    "industry": "化學工業",
    "shares": 980000000,
-   "mcap": 35819000000,
+   "mcap": 35182000000,
    "groups": [
     "tw-21"
    ]
@@ -439,7 +439,7 @@
    "board": "L",
    "industry": "運動休閒",
    "shares": 303394617,
-   "mcap": 34283591721,
+   "mcap": 34890380955,
    "groups": [
     "tw-37"
    ]
@@ -452,7 +452,7 @@
    "board": "L",
    "industry": "化學工業",
    "shares": 300000000,
-   "mcap": 41250000000,
+   "mcap": 40350000000,
    "groups": [
     "tw-21",
     "semi-materials"
@@ -466,7 +466,7 @@
    "board": "L",
    "industry": "生技醫療業",
    "shares": 269988659,
-   "mcap": 48732952950,
+   "mcap": 49407924597,
    "groups": [
     "tw-22"
    ]
@@ -479,7 +479,7 @@
    "board": "L",
    "industry": "玻璃陶瓷",
    "shares": 2908060800,
-   "mcap": 154127222400,
+   "mcap": 145403040000,
    "groups": [
     "tw-08"
    ]
@@ -492,7 +492,7 @@
    "board": "L",
    "industry": "玻璃陶瓷",
    "shares": 390403870,
-   "mcap": 2389271684,
+   "mcap": 2358039375,
    "groups": [
     "tw-08"
    ]
@@ -505,7 +505,7 @@
    "board": "L",
    "industry": "玻璃陶瓷",
    "shares": 167041937,
-   "mcap": 4877624560,
+   "mcap": 4543540686,
    "groups": [
     "tw-08"
    ]
@@ -518,7 +518,7 @@
    "board": "L",
    "industry": "玻璃陶瓷",
    "shares": 302303719,
-   "mcap": 5562388430,
+   "mcap": 5381006198,
    "groups": [
     "tw-08"
    ]
@@ -531,7 +531,7 @@
    "board": "L",
    "industry": "玻璃陶瓷",
    "shares": 72600000,
-   "mcap": 2845920000,
+   "mcap": 2838660000,
    "groups": [
     "tw-08"
    ]
@@ -544,7 +544,7 @@
    "board": "L",
    "industry": "造紙工業",
    "shares": 260039121,
-   "mcap": 10609596137,
+   "mcap": 10453572664,
    "groups": [
     "tw-09"
    ]
@@ -557,7 +557,7 @@
    "board": "L",
    "industry": "造紙工業",
    "shares": 1108274522,
-   "mcap": 21112629644,
+   "mcap": 20890974740,
    "groups": [
     "tw-09"
    ]
@@ -570,7 +570,7 @@
    "board": "L",
    "industry": "造紙工業",
    "shares": 1102835316,
-   "mcap": 10521048915,
+   "mcap": 10267396792,
    "groups": [
     "tw-09"
    ]
@@ -583,7 +583,7 @@
    "board": "L",
    "industry": "造紙工業",
    "shares": 1660371495,
-   "mcap": 40679101628,
+   "mcap": 39848915880,
    "groups": [
     "tw-09"
    ]
@@ -596,7 +596,7 @@
    "board": "L",
    "industry": "造紙工業",
    "shares": 1327685727,
-   "mcap": 10833915532,
+   "mcap": 10648039531,
    "groups": [
     "tw-09"
    ]
@@ -609,7 +609,7 @@
    "board": "L",
    "industry": "鋼鐵工業",
    "shares": 15734860997,
-   "mcap": 273786581348,
+   "mcap": 272999838298,
    "groups": [
     "tw-10"
    ]
@@ -622,7 +622,7 @@
    "board": "L",
    "industry": "鋼鐵工業",
    "shares": 730213818,
-   "mcap": 64769965657,
+   "mcap": 65354136711,
    "groups": [
     "tw-10"
    ]
@@ -635,7 +635,7 @@
    "board": "L",
    "industry": "鋼鐵工業",
    "shares": 581599424,
-   "mcap": 34488845843,
+   "mcap": 34547005786,
    "groups": [
     "tw-10"
    ]
@@ -648,7 +648,7 @@
    "board": "L",
    "industry": "鋼鐵工業",
    "shares": 2584260615,
-   "mcap": 122106314059,
+   "mcap": 121201822844,
    "groups": [
     "tw-10"
    ]
@@ -661,7 +661,7 @@
    "board": "L",
    "industry": "電機機械",
    "shares": 353792240,
-   "mcap": 145408610640,
+   "mcap": 134087258960,
    "groups": [
     "tw-05"
    ]
@@ -674,7 +674,7 @@
    "board": "L",
    "industry": "橡膠工業",
    "shares": 733934904,
-   "mcap": 18458462836,
+   "mcap": 18274979110,
    "groups": [
     "tw-11"
    ]
@@ -687,7 +687,7 @@
    "board": "L",
    "industry": "橡膠工業",
    "shares": 825709978,
-   "mcap": 16720627055,
+   "mcap": 16514199560,
    "groups": [
     "tw-11"
    ]
@@ -700,7 +700,7 @@
    "board": "L",
    "industry": "橡膠工業",
    "shares": 3241415536,
-   "mcap": 90435493454,
+   "mcap": 89787210347,
    "groups": [
     "tw-11"
    ]
@@ -713,7 +713,7 @@
    "board": "L",
    "industry": "橡膠工業",
    "shares": 954890000,
-   "mcap": 12747781500,
+   "mcap": 12652292500,
    "groups": [
     "tw-11"
    ]
@@ -726,7 +726,7 @@
    "board": "L",
    "industry": "橡膠工業",
    "shares": 492416659,
-   "mcap": 12261174809,
+   "mcap": 12039587313,
    "groups": [
     "tw-11"
    ]
@@ -739,7 +739,7 @@
    "board": "L",
    "industry": "汽車工業",
    "shares": 553620342,
-   "mcap": 26186242177,
+   "mcap": 25909432006,
    "groups": [
     "tw-12"
    ]
@@ -752,7 +752,7 @@
    "board": "L",
    "industry": "汽車工業",
    "shares": 773675604,
-   "mcap": 46807374042,
+   "mcap": 46730006482,
    "groups": [
     "tw-12"
    ]
@@ -765,7 +765,7 @@
    "board": "L",
    "industry": "汽車工業",
    "shares": 557102768,
-   "mcap": 316991474992,
+   "mcap": 314205961152,
    "groups": [
     "tw-12"
    ]
@@ -778,7 +778,7 @@
    "board": "L",
    "industry": "汽車工業",
    "shares": 1751430700,
-   "mcap": 45975055875,
+   "mcap": 45362055130,
    "groups": [
     "tw-12"
    ]
@@ -791,7 +791,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 12596612480,
-   "mcap": 1082049012032,
+   "mcap": 1034181884608,
    "groups": [
     "tw-24",
     "semi-foundry"
@@ -805,7 +805,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 2597543329,
-   "mcap": 2753395928740,
+   "mcap": 2571567895710,
    "groups": [
     "tw-28"
    ]
@@ -818,7 +818,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 1233820589,
-   "mcap": 223321526609,
+   "mcap": 210983320719,
    "groups": [
     "semi-substrate"
    ]
@@ -831,7 +831,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 14075746497,
-   "mcap": 3174080835074,
+   "mcap": 3089626356092,
    "groups": [
     "tw-31"
    ]
@@ -844,7 +844,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 2063128462,
-   "mcap": 700432112849,
+   "mcap": 658137979378,
    "groups": [
     "tw-28"
    ]
@@ -857,7 +857,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 25932364970,
-   "mcap": 55624922860650,
+   "mcap": 53550333663050,
    "groups": [
     "tw-24",
     "semi-foundry"
@@ -871,7 +871,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 1986260975,
-   "mcap": 122552302158,
+   "mcap": 118182528013,
    "groups": [
     "semi-memory"
    ]
@@ -884,7 +884,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 157313244,
-   "mcap": 4798053942,
+   "mcap": 4593546725,
    "groups": [
     "semi-foundry"
    ]
@@ -897,7 +897,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 4720490802,
-   "mcap": 490931043408,
+   "mcap": 472049080200,
    "groups": [
     "semi-memory"
    ]
@@ -910,7 +910,7 @@
    "board": "L",
    "industry": "通信網路業",
    "shares": 561117897,
-   "mcap": 931455709020,
+   "mcap": 838871256015,
    "groups": [
     "tw-27"
    ]
@@ -923,7 +923,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 1667946968,
-   "mcap": 123261280935,
+   "mcap": 122093718058,
    "groups": [
     "tw-29"
    ]
@@ -936,7 +936,7 @@
    "board": "L",
    "industry": "電腦及週邊設備業",
    "shares": 3587475066,
-   "mcap": 146189608940,
+   "mcap": 142781507627,
    "groups": []
   },
   "2357": {
@@ -947,7 +947,7 @@
    "board": "L",
    "industry": "電腦及週邊設備業",
    "shares": 742760280,
-   "mcap": 586780621200,
+   "mcap": 580095778680,
    "groups": [
     "tw-25"
    ]
@@ -960,7 +960,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 425245742,
-   "mcap": 404833946384,
+   "mcap": 369963795540,
    "groups": [
     "tw-31"
    ]
@@ -973,7 +973,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 530594972,
-   "mcap": 342764351912,
+   "mcap": 311459248564,
    "groups": [
     "semi-substrate"
    ]
@@ -986,7 +986,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 515512641,
-   "mcap": 438185744850,
+   "mcap": 441278820696,
    "groups": [
     "semi-fabless"
    ]
@@ -999,7 +999,7 @@
    "board": "L",
    "industry": "電腦及週邊設備業",
    "shares": 4107627432,
-   "mcap": 1176835259268,
+   "mcap": 1189158141564,
    "groups": [
     "tw-25"
    ]
@@ -1012,7 +1012,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 358321114,
-   "mcap": 1214708576460,
+   "mcap": 1107212242260,
    "groups": [
     "tw-28",
     "semi-substrate"
@@ -1026,7 +1026,7 @@
    "board": "L",
    "industry": "電腦及週邊設備業",
    "shares": 872082015,
-   "mcap": 713363088270,
+   "mcap": 709002678195,
    "groups": [
     "tw-25"
    ]
@@ -1039,7 +1039,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 190586698,
-   "mcap": 177626802536,
+   "mcap": 171337441502,
    "groups": [
     "tw-31",
     "semi-equipment"
@@ -1053,7 +1053,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 3450205894,
-   "mcap": 995384400419,
+   "mcap": 953981929691,
    "groups": [
     "tw-24",
     "semi-memory"
@@ -1067,7 +1067,7 @@
    "board": "L",
    "industry": "光電業",
    "shares": 7547098972,
-   "mcap": 169809726870,
+   "mcap": 162262627898,
    "groups": [
     "tw-26"
    ]
@@ -1080,7 +1080,7 @@
    "board": "L",
    "industry": "通信網路業",
    "shares": 7757446545,
-   "mcap": 1338159529013,
+   "mcap": 1314887189378,
    "groups": [
     "tw-27"
    ]
@@ -1093,7 +1093,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 286943669,
-   "mcap": 35294071287,
+   "mcap": 34289768446,
    "groups": []
   },
   "2441": {
@@ -1104,7 +1104,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 568845921,
-   "mcap": 52333824732,
+   "mcap": 50342864009,
    "groups": [
     "semi-osat"
    ]
@@ -1117,7 +1117,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 1283882318,
-   "mcap": 218259994060,
+   "mcap": 208630876675,
    "groups": [
     "semi-osat"
    ]
@@ -1130,7 +1130,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 431294675,
-   "mcap": 123997219063,
+   "mcap": 125722397763,
    "groups": [
     "semi-memory"
    ]
@@ -1143,7 +1143,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 1604923907,
-   "mcap": 5986366173110,
+   "mcap": 5633282913570,
    "groups": [
     "tw-24",
     "semi-fabless"
@@ -1156,8 +1156,8 @@
    "yahoo": "2455.TW",
    "board": "L",
    "industry": "通信網路業",
-   "shares": 186983443,
-   "mcap": 55347099128,
+   "shares": 191260738,
+   "mcap": 50970986677,
    "groups": [
     "semi-compound-power"
    ]
@@ -1183,7 +1183,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 105595615,
-   "mcap": 6293498654,
+   "mcap": 6304058216,
    "groups": [
     "semi-distribution"
    ]
@@ -1196,7 +1196,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 229261886,
-   "mcap": 43789020226,
+   "mcap": 40350091936,
    "groups": [
     "semi-equipment"
    ]
@@ -1209,7 +1209,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 161819826,
-   "mcap": 43367713368,
+   "mcap": 39564947457,
    "groups": [
     "semi-equipment"
    ]
@@ -1222,7 +1222,7 @@
    "board": "L",
    "industry": "資訊服務業",
    "shares": 47253890,
-   "mcap": 4772642890,
+   "mcap": 4819896780,
    "groups": []
   },
   "2480": {
@@ -1233,7 +1233,7 @@
    "board": "L",
    "industry": "資訊服務業",
    "shares": 106360291,
-   "mcap": 21910219946,
+   "mcap": 21325238346,
    "groups": [
     "tw-30"
    ]
@@ -1246,7 +1246,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 382114927,
-   "mcap": 34619612386,
+   "mcap": 31906596405,
    "groups": [
     "semi-compound-power"
    ]
@@ -1259,7 +1259,7 @@
    "board": "L",
    "industry": "建材營造",
    "shares": 944873965,
-   "mcap": 45826387303,
+   "mcap": 46109849492,
    "groups": [
     "tw-14"
    ]
@@ -1272,7 +1272,7 @@
    "board": "L",
    "industry": "建材營造",
    "shares": 2153083539,
-   "mcap": 82032482836,
+   "mcap": 80955941066,
    "groups": [
     "tw-14"
    ]
@@ -1285,7 +1285,7 @@
    "board": "L",
    "industry": "建材營造",
    "shares": 310716000,
-   "mcap": 60434262000,
+   "mcap": 60123546000,
    "groups": [
     "tw-14"
    ]
@@ -1298,7 +1298,7 @@
    "board": "L",
    "industry": "航運業",
    "shares": 2165042996,
-   "mcap": 561828657462,
+   "mcap": 555333528474,
    "groups": [
     "tw-15"
    ]
@@ -1311,7 +1311,7 @@
    "board": "L",
    "industry": "航運業",
    "shares": 3492104270,
-   "mcap": 212319939616,
+   "mcap": 210224677054,
    "groups": [
     "tw-15"
    ]
@@ -1324,7 +1324,7 @@
    "board": "L",
    "industry": "航運業",
    "shares": 6144988558,
-   "mcap": 132424503425,
+   "mcap": 129352009146,
    "groups": []
   },
   "2615": {
@@ -1335,7 +1335,7 @@
    "board": "L",
    "industry": "航運業",
    "shares": 2806146293,
-   "mcap": 294645360765,
+   "mcap": 287629995033,
    "groups": [
     "tw-15"
    ]
@@ -1348,7 +1348,7 @@
    "board": "L",
    "industry": "航運業",
    "shares": 5400444335,
-   "mcap": 252470772661,
+   "mcap": 246800306110,
    "groups": [
     "tw-15"
    ]
@@ -1361,7 +1361,7 @@
    "board": "L",
    "industry": "航運業",
    "shares": 5628293058,
-   "mcap": 140988741103,
+   "mcap": 140707326450,
    "groups": [
     "tw-15"
    ]
@@ -1374,7 +1374,7 @@
    "board": "L",
    "industry": "觀光餐旅",
    "shares": 366923343,
-   "mcap": 14731972221,
+   "mcap": 14713626054,
    "groups": [
     "tw-16"
    ]
@@ -1387,7 +1387,7 @@
    "board": "L",
    "industry": "觀光餐旅",
    "shares": 127403238,
-   "mcap": 20830429413,
+   "mcap": 20766727794,
    "groups": [
     "tw-16"
    ]
@@ -1400,7 +1400,7 @@
    "board": "L",
    "industry": "觀光餐旅",
    "shares": 82940109,
-   "mcap": 18537114362,
+   "mcap": 18371234144,
    "groups": [
     "tw-16"
    ]
@@ -1413,7 +1413,7 @@
    "board": "L",
    "industry": "觀光餐旅",
    "shares": 93277739,
-   "mcap": 12312661548,
+   "mcap": 12499217026,
    "groups": [
     "tw-16"
    ]
@@ -1426,7 +1426,7 @@
    "board": "L",
    "industry": "觀光餐旅",
    "shares": 69977036,
-   "mcap": 12280969818,
+   "mcap": 11861107602,
    "groups": [
     "tw-16"
    ]
@@ -1439,7 +1439,7 @@
    "board": "L",
    "industry": "金融保險業",
    "shares": 14007364952,
-   "mcap": 1792942713856,
+   "mcap": 1757924301476,
    "groups": [
     "tw-17"
    ]
@@ -1452,7 +1452,7 @@
    "board": "L",
    "industry": "金融保險業",
    "shares": 14669210128,
-   "mcap": 1406777251275,
+   "mcap": 1381839594058,
    "groups": [
     "tw-17"
    ]
@@ -1465,7 +1465,7 @@
    "board": "L",
    "industry": "金融保險業",
    "shares": 17723510471,
-   "mcap": 674379573422,
+   "mcap": 655769887427,
    "groups": []
   },
   "2885": {
@@ -1475,8 +1475,8 @@
    "yahoo": "2885.TW",
    "board": "L",
    "industry": "金融保險業",
-   "shares": 13864395944,
-   "mcap": 816612921102,
+   "shares": 14110832053,
+   "mcap": 812783926253,
    "groups": [
     "tw-17"
    ]
@@ -1489,7 +1489,7 @@
    "board": "L",
    "industry": "金融保險業",
    "shares": 14833378282,
-   "mcap": 625968563500,
+   "mcap": 633385252641,
    "groups": []
   },
   "2887": {
@@ -1500,7 +1500,7 @@
    "board": "L",
    "industry": "金融保險業",
    "shares": 25115061997,
-   "mcap": 786101440506,
+   "mcap": 789868699806,
    "groups": [
     "tw-17"
    ]
@@ -1513,7 +1513,7 @@
    "board": "L",
    "industry": "金融保險業",
    "shares": 19675932806,
-   "mcap": 1084143897611,
+   "mcap": 1086111490891,
    "groups": [
     "tw-17"
    ]
@@ -1526,7 +1526,7 @@
    "board": "L",
    "industry": "貿易百貨",
    "shares": 1416940589,
-   "mcap": 27134412279,
+   "mcap": 26851024162,
    "groups": [
     "tw-18"
    ]
@@ -1539,7 +1539,7 @@
    "board": "L",
    "industry": "貿易百貨",
    "shares": 1110371703,
-   "mcap": 14379313554,
+   "mcap": 14101720628,
    "groups": [
     "tw-18"
    ]
@@ -1565,7 +1565,7 @@
    "board": "L",
    "industry": "貿易百貨",
    "shares": 1039622255,
-   "mcap": 208964073255,
+   "mcap": 207924451000,
    "groups": [
     "tw-18"
    ]
@@ -1578,7 +1578,7 @@
    "board": "L",
    "industry": "貿易百貨",
    "shares": 1104318772,
-   "mcap": 54774211091,
+   "mcap": 53835540135,
    "groups": [
     "tw-18"
    ]
@@ -1591,7 +1591,7 @@
    "board": "L",
    "industry": "建材營造",
    "shares": 1740296982,
-   "mcap": 50990701573,
+   "mcap": 50381597629,
    "groups": [
     "tw-14"
    ]
@@ -1604,7 +1604,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 298127841,
-   "mcap": 57687737234,
+   "mcap": 55749906267,
    "groups": [
     "semi-memory"
    ]
@@ -1617,7 +1617,7 @@
    "board": "L",
    "industry": "光電業",
    "shares": 130798197,
-   "mcap": 543466508535,
+   "mcap": 502919067465,
    "groups": [
     "tw-26"
    ]
@@ -1630,7 +1630,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 259436817,
-   "mcap": 29056923504,
+   "mcap": 28408331462,
    "groups": [
     "semi-distribution"
    ]
@@ -1643,7 +1643,7 @@
    "board": "L",
    "industry": "電腦及週邊設備業",
    "shares": 394478607,
-   "mcap": 925052333415,
+   "mcap": 834322253805,
    "groups": [
     "tw-25"
    ]
@@ -1656,7 +1656,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 260965193,
-   "mcap": 13544093517,
+   "mcap": 13439707440,
    "groups": [
     "semi-distribution"
    ]
@@ -1669,7 +1669,7 @@
    "board": "L",
    "industry": "資訊服務業",
    "shares": 167005212,
-   "mcap": 28808399070,
+   "mcap": 27472357374,
    "groups": [
     "tw-30"
    ]
@@ -1682,7 +1682,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 524457669,
-   "mcap": 18434687065,
+   "mcap": 18120012464,
    "groups": [
     "semi-distribution"
    ]
@@ -1695,7 +1695,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 611511469,
-   "mcap": 272122603705,
+   "mcap": 268147779157,
    "groups": [
     "semi-fabless"
    ]
@@ -1708,7 +1708,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 260550313,
-   "mcap": 51979787444,
+   "mcap": 48462358218,
    "groups": [
     "semi-ip-asic"
    ]
@@ -1721,7 +1721,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 1346546851,
-   "mcap": 257863721967,
+   "mcap": 266616276498,
    "groups": [
     "tw-29",
     "semi-distribution"
@@ -1735,7 +1735,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 1643873216,
-   "mcap": 963309704576,
+   "mcap": 874540550912,
    "groups": [
     "tw-28",
     "semi-substrate"
@@ -1749,7 +1749,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 525605898,
-   "mcap": 263854160796,
+   "mcap": 250451210397,
    "groups": [
     "semi-substrate"
    ]
@@ -1761,8 +1761,8 @@
    "yahoo": "3045.TW",
    "board": "L",
    "industry": "通信網路業",
-   "shares": 3723431015,
-   "mcap": 471014023398,
+   "shares": 3724755538,
+   "mcap": 467456820019,
    "groups": [
     "tw-27"
    ]
@@ -1775,7 +1775,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 269829794,
-   "mcap": 12533593931,
+   "mcap": 11292376879,
    "groups": [
     "semi-distribution"
    ]
@@ -1788,10 +1788,8 @@
    "board": "O",
    "industry": "通信網路業",
    "shares": 101869004,
-   "mcap": 151784815960,
-   "groups": [
-    "tw-27"
-   ]
+   "mcap": 137013810380,
+   "groups": []
   },
   "3105": {
    "id": "3105",
@@ -1801,7 +1799,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 423940384,
-   "mcap": 243765720800,
+   "mcap": 219601118912,
    "groups": [
     "semi-compound-power"
    ]
@@ -1814,7 +1812,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 30413601,
-   "mcap": 35888049180,
+   "mcap": 32998757085,
    "groups": []
   },
   "3189": {
@@ -1825,7 +1823,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 526900160,
-   "mcap": 207335212960,
+   "mcap": 186786106720,
    "groups": [
     "semi-substrate"
    ]
@@ -1838,7 +1836,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 247160748,
-   "mcap": 11109875623,
+   "mcap": 10912147024,
    "groups": [
     "semi-distribution"
    ]
@@ -1851,7 +1849,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 151898342,
-   "mcap": 31822702649,
+   "mcap": 31291058452,
    "groups": [
     "semi-fabless"
    ]
@@ -1864,7 +1862,7 @@
    "board": "L",
    "industry": "電腦及週邊設備業",
    "shares": 3429842250,
-   "mcap": 507616653000,
+   "mcap": 492182362875,
    "groups": []
   },
   "3260": {
@@ -1875,7 +1873,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 356463418,
-   "mcap": 121910488956,
+   "mcap": 120484635284,
    "groups": [
     "semi-memory"
    ]
@@ -1888,7 +1886,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 490170076,
-   "mcap": 72545171248,
+   "mcap": 68623810640,
    "groups": [
     "semi-osat"
    ]
@@ -1901,7 +1899,7 @@
    "board": "O",
    "industry": "其他電子業",
    "shares": 86746371,
-   "mcap": 9108368955,
+   "mcap": 8978249399,
    "groups": [
     "semi-test-interface"
    ]
@@ -1914,7 +1912,7 @@
    "board": "O",
    "industry": "文化創意業",
    "shares": 281801560,
-   "mcap": 233331691680,
+   "mcap": 228822866720,
    "groups": [
     "tw-32"
    ]
@@ -1927,7 +1925,7 @@
    "board": "O",
    "industry": "其他電子業",
    "shares": 93661403,
-   "mcap": 78862901326,
+   "mcap": 71089004877,
    "groups": []
   },
   "3363": {
@@ -1938,7 +1936,7 @@
    "board": "O",
    "industry": "通信網路業",
    "shares": 113640567,
-   "mcap": 27160095513,
+   "mcap": 24489542189,
    "groups": []
   },
   "3374": {
@@ -1949,7 +1947,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 271364316,
-   "mcap": 71504497266,
+   "mcap": 65127435840,
    "groups": [
     "semi-osat"
    ]
@@ -1962,7 +1960,7 @@
    "board": "L",
    "industry": "光電業",
    "shares": 118277503,
-   "mcap": 83977027130,
+   "mcap": 77471764465,
    "groups": [
     "tw-26"
    ]
@@ -1975,7 +1973,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 110924410,
-   "mcap": 27287404860,
+   "mcap": 26843707220,
    "groups": []
   },
   "3443": {
@@ -1986,7 +1984,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 134011911,
-   "mcap": 897879803700,
+   "mcap": 808091823330,
    "groups": [
     "semi-ip-asic"
    ]
@@ -1999,7 +1997,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 145681382,
-   "mcap": 40208061432,
+   "mcap": 36201823427,
    "groups": []
   },
   "3481": {
@@ -2010,7 +2008,7 @@
    "board": "L",
    "industry": "光電業",
    "shares": 8024373337,
-   "mcap": 257582384118,
+   "mcap": 246348261446,
    "groups": [
     "tw-26"
    ]
@@ -2023,7 +2021,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 74686492,
-   "mcap": 300613130300,
+   "mcap": 282688372220,
    "groups": [
     "semi-ip-asic"
    ]
@@ -2036,7 +2034,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 387848300,
-   "mcap": 75242570200,
+   "mcap": 70200542300,
    "groups": [
     "semi-materials"
    ]
@@ -2049,7 +2047,7 @@
    "board": "L",
    "industry": "光電業",
    "shares": 63960858,
-   "mcap": 38184632226,
+   "mcap": 35562237048,
    "groups": [
     "semi-equipment"
    ]
@@ -2062,7 +2060,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 83858644,
-   "mcap": 31153486246,
+   "mcap": 28344221672,
    "groups": []
   },
   "3587": {
@@ -2073,7 +2071,7 @@
    "board": "O",
    "industry": "其他電子業",
    "shares": 71684696,
-   "mcap": 12007186580,
+   "mcap": 11577078404,
    "groups": [
     "semi-test-interface"
    ]
@@ -2086,7 +2084,7 @@
    "board": "L",
    "industry": "通信網路業",
    "shares": 220354321,
-   "mcap": 41757143830,
+   "mcap": 45833698768,
    "groups": []
   },
   "3653": {
@@ -2097,7 +2095,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 147203558,
-   "mcap": 727921594310,
+   "mcap": 659471939840,
    "groups": [
     "tw-28"
    ]
@@ -2110,7 +2108,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 86409664,
-   "mcap": 403101082560,
+   "mcap": 362920588800,
    "groups": [
     "semi-ip-asic"
    ]
@@ -2123,7 +2121,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 199578405,
-   "mcap": 252466682325,
+   "mcap": 228517273725,
    "groups": [
     "tw-31"
    ]
@@ -2136,7 +2134,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 97038990,
-   "mcap": 36729257715,
+   "mcap": 35128114380,
    "groups": [
     "semi-equipment"
    ]
@@ -2149,7 +2147,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 1751374307,
-   "mcap": 150092778110,
+   "mcap": 153245251863,
    "groups": [
     "tw-29",
     "semi-distribution"
@@ -2163,7 +2161,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 401125241,
-   "mcap": 18511929872,
+   "mcap": 17509116770,
    "groups": [
     "semi-compound-power"
    ]
@@ -2176,7 +2174,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 4488089243,
-   "mcap": 2378687298790,
+   "mcap": 2228336309150,
    "groups": [
     "tw-24",
     "semi-osat"
@@ -2190,7 +2188,7 @@
    "board": "O",
    "industry": "農業科技",
    "shares": 58057469,
-   "mcap": 763455717,
+   "mcap": 795387325,
    "groups": [
     "tw-33"
    ]
@@ -2203,7 +2201,7 @@
    "board": "O",
    "industry": "生技醫療業",
    "shares": 480548486,
-   "mcap": 23594930663,
+   "mcap": 23042299904,
    "groups": []
   },
   "4749": {
@@ -2214,7 +2212,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 94732865,
-   "mcap": 59208040625,
+   "mcap": 59018574895,
    "groups": [
     "semi-materials"
    ]
@@ -2227,7 +2225,7 @@
    "board": "L",
    "industry": "化學工業",
    "shares": 989146670,
-   "mcap": 32691297443,
+   "mcap": 33086956112,
    "groups": [
     "tw-21"
    ]
@@ -2240,7 +2238,7 @@
    "board": "L",
    "industry": "化學工業",
    "shares": 120570780,
-   "mcap": 35025811590,
+   "mcap": 34784670030,
    "groups": [
     "tw-21"
    ]
@@ -2253,7 +2251,7 @@
    "board": "O",
    "industry": "化學工業",
    "shares": 147681552,
-   "mcap": 26361157032,
+   "mcap": 25253545392,
    "groups": [
     "semi-materials"
    ]
@@ -2266,7 +2264,7 @@
    "board": "L",
    "industry": "通信網路業",
    "shares": 3607705357,
-   "mcap": 369789799093,
+   "mcap": 367985946414,
    "groups": [
     "tw-27"
    ]
@@ -2279,22 +2277,9 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 1135510067,
-   "mcap": 316239553660,
+   "mcap": 295800372454,
    "groups": [
     "semi-substrate"
-   ]
-  },
-  "4966": {
-   "id": "4966",
-   "market": "TW",
-   "name": "譜瑞-KY",
-   "yahoo": "4966.TWO",
-   "board": "O",
-   "industry": "半導體業",
-   "shares": 78957788,
-   "mcap": 31938425246,
-   "groups": [
-    "semi-fabless"
    ]
   },
   "4967": {
@@ -2305,7 +2290,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 98566394,
-   "mcap": 20649659543,
+   "mcap": 20600376346,
    "groups": [
     "semi-memory"
    ]
@@ -2318,7 +2303,7 @@
    "board": "O",
    "industry": "通信網路業",
    "shares": 142941655,
-   "mcap": 44168971395,
+   "mcap": 39809250918,
    "groups": []
   },
   "4991": {
@@ -2329,7 +2314,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 121455705,
-   "mcap": 28116995708,
+   "mcap": 25323514493,
    "groups": [
     "semi-compound-power"
    ]
@@ -2342,7 +2327,7 @@
    "board": "L",
    "industry": "資訊服務業",
    "shares": 77342550,
-   "mcap": 5058202770,
+   "mcap": 5560929345,
    "groups": []
   },
   "5263": {
@@ -2353,7 +2338,7 @@
    "board": "O",
    "industry": "文化創意業",
    "shares": 78936891,
-   "mcap": 6646486222,
+   "mcap": 6820147382,
    "groups": [
     "tw-32"
    ]
@@ -2366,7 +2351,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 74155499,
-   "mcap": 101963811125,
+   "mcap": 101593033630,
    "groups": [
     "semi-fabless"
    ]
@@ -2379,7 +2364,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 41582953,
-   "mcap": 490678845400,
+   "mcap": 441610960860,
    "groups": [
     "semi-fabless"
    ]
@@ -2392,7 +2377,7 @@
    "board": "O",
    "industry": "電腦及週邊設備業",
    "shares": 98340331,
-   "mcap": 81229113406,
+   "mcap": 81917495723,
    "groups": [
     "semi-memory"
    ]
@@ -2405,7 +2390,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 1878502192,
-   "mcap": 221663258656,
+   "mcap": 212270747696,
    "groups": [
     "semi-foundry"
    ]
@@ -2418,7 +2403,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 329020781,
-   "mcap": 28953828728,
+   "mcap": 27506137292,
    "groups": [
     "semi-memory"
    ]
@@ -2431,7 +2416,7 @@
    "board": "L",
    "industry": "通信網路業",
    "shares": 304342542,
-   "mcap": 28364724914,
+   "mcap": 31042939284,
    "groups": []
   },
   "5425": {
@@ -2442,7 +2427,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 263485486,
-   "mcap": 18417635471,
+   "mcap": 17495436270,
    "groups": [
     "semi-compound-power"
    ]
@@ -2455,7 +2440,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 194007983,
-   "mcap": 81095336894,
+   "mcap": 77021169251,
    "groups": [
     "tw-29",
     "semi-materials"
@@ -2469,7 +2454,7 @@
    "board": "O",
    "industry": "文化創意業",
    "shares": 156074332,
-   "mcap": 14920706139,
+   "mcap": 14951921006,
    "groups": [
     "tw-32"
    ]
@@ -2482,7 +2467,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 641221651,
-   "mcap": 94580193523,
+   "mcap": 92015306919,
    "groups": [
     "semi-materials"
    ]
@@ -2495,7 +2480,7 @@
    "board": "L",
    "industry": "建材營造",
    "shares": 781596241,
-   "mcap": 50647436417,
+   "mcap": 51350873034,
    "groups": [
     "tw-14"
    ]
@@ -2508,7 +2493,7 @@
    "board": "L",
    "industry": "其他",
    "shares": 1745649584,
-   "mcap": 165836710480,
+   "mcap": 163043671146,
    "groups": [
     "tw-20"
    ]
@@ -2521,7 +2506,7 @@
    "board": "O",
    "industry": "居家生活",
    "shares": 223220000,
-   "mcap": 41965360000,
+   "mcap": 42076970000,
    "groups": [
     "tw-38"
    ]
@@ -2534,7 +2519,7 @@
    "board": "O",
    "industry": "居家生活",
    "shares": 1064438260,
-   "mcap": 62376082036,
+   "mcap": 64079183252,
    "groups": [
     "tw-38"
    ]
@@ -2547,7 +2532,7 @@
    "board": "O",
    "industry": "文化創意業",
    "shares": 116601850,
-   "mcap": 4425040208,
+   "mcap": 4436700393,
    "groups": [
     "tw-32"
    ]
@@ -2560,7 +2545,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 235575724,
-   "mcap": 140874282952,
+   "mcap": 136162768472,
    "groups": [
     "tw-31",
     "semi-equipment"
@@ -2574,7 +2559,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 744577539,
-   "mcap": 102751700382,
+   "mcap": 95678213762,
    "groups": [
     "semi-osat"
    ]
@@ -2587,7 +2572,7 @@
    "board": "O",
    "industry": "文化創意業",
    "shares": 175493573,
-   "mcap": 7028517599,
+   "mcap": 6975869527,
    "groups": [
     "tw-32"
    ]
@@ -2600,7 +2585,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 640970339,
-   "mcap": 38906899577,
+   "mcap": 35894338984,
    "groups": [
     "semi-materials"
    ]
@@ -2613,7 +2598,7 @@
    "board": "L",
    "industry": "資訊服務業",
    "shares": 150000000,
-   "mcap": 19050000000,
+   "mcap": 19200000000,
    "groups": [
     "tw-30"
    ]
@@ -2626,7 +2611,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 98262739,
-   "mcap": 66916925259,
+   "mcap": 60235059007,
    "groups": [
     "semi-equipment"
    ]
@@ -2639,7 +2624,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 263955379,
-   "mcap": 10426237471,
+   "mcap": 10320655319,
    "groups": [
     "semi-distribution"
    ]
@@ -2652,7 +2637,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 220329529,
-   "mcap": 66980176816,
+   "mcap": 62904080530,
    "groups": [
     "semi-equipment"
    ]
@@ -2665,7 +2650,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 363617218,
-   "mcap": 158355298439,
+   "mcap": 142537949456,
    "groups": [
     "semi-substrate"
    ]
@@ -2678,7 +2663,7 @@
    "board": "L",
    "industry": "資訊服務業",
    "shares": 272243066,
-   "mcap": 58260016124,
+   "mcap": 63977120510,
    "groups": [
     "tw-30"
    ]
@@ -2691,7 +2676,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 97981309,
-   "mcap": 322848413155,
+   "mcap": 291004487730,
    "groups": [
     "semi-test-interface"
    ]
@@ -2704,7 +2689,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 759146634,
-   "mcap": 148792740264,
+   "mcap": 141580847241,
    "groups": [
     "semi-osat"
    ]
@@ -2717,7 +2702,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 483912325,
-   "mcap": 66537944688,
+   "mcap": 62908602250,
    "groups": [
     "semi-osat"
    ]
@@ -2730,7 +2715,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 209058024,
-   "mcap": 45679178244,
+   "mcap": 42752365908,
    "groups": [
     "semi-osat"
    ]
@@ -2743,7 +2728,7 @@
    "board": "O",
    "industry": "電子零組件業",
    "shares": 299460093,
-   "mcap": 169194952545,
+   "mcap": 152425187337,
    "groups": [
     "semi-substrate"
    ]
@@ -2756,8 +2741,10 @@
    "board": "L",
    "industry": "通信網路業",
    "shares": 493309039,
-   "mcap": 137879876401,
-   "groups": []
+   "mcap": 139113148998,
+   "groups": [
+    "tw-27"
+   ]
   },
   "6415": {
    "id": "6415",
@@ -2767,7 +2754,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 390362929,
-   "mcap": 131747488538,
+   "mcap": 125892044603,
    "groups": [
     "semi-fabless"
    ]
@@ -2780,7 +2767,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 37460300,
-   "mcap": 6667933400,
+   "mcap": 6405711300,
    "groups": [
     "semi-compound-power"
    ]
@@ -2793,7 +2780,7 @@
    "board": "L",
    "industry": "通信網路業",
    "shares": 81862552,
-   "mcap": 80798338824,
+   "mcap": 72775808728,
    "groups": []
   },
   "6446": {
@@ -2804,7 +2791,7 @@
    "board": "L",
    "industry": "生技醫療業",
    "shares": 422442636,
-   "mcap": 559736492700,
+   "mcap": 610429609020,
    "groups": [
     "tw-22"
    ]
@@ -2817,7 +2804,7 @@
    "board": "L",
    "industry": "生技醫療業",
    "shares": 128013306,
-   "mcap": 45508730283,
+   "mcap": 47620949832,
    "groups": []
   },
   "6488": {
@@ -2828,7 +2815,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 528113725,
-   "mcap": 290462548750,
+   "mcap": 272506682100,
    "groups": [
     "semi-materials"
    ]
@@ -2841,7 +2828,7 @@
    "board": "L",
    "industry": "油電燃氣業",
    "shares": 9525959652,
-   "mcap": 702063226352,
+   "mcap": 714446973900,
    "groups": [
     "tw-23"
    ]
@@ -2854,7 +2841,7 @@
    "board": "O",
    "industry": "農業科技",
    "shares": 86538864,
-   "mcap": 2198087146,
+   "mcap": 2193760202,
    "groups": [
     "tw-33"
    ]
@@ -2867,7 +2854,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 32929138,
-   "mcap": 62730007890,
+   "mcap": 56473471670,
    "groups": [
     "semi-test-interface"
    ]
@@ -2880,7 +2867,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 36478653,
-   "mcap": 107794419615,
+   "mcap": 97215610245,
    "groups": [
     "semi-test-interface"
    ]
@@ -2893,7 +2880,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 167505554,
-   "mcap": 154942637450,
+   "mcap": 151425020816,
    "groups": [
     "semi-fabless"
    ]
@@ -2906,7 +2893,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 177991387,
-   "mcap": 82765994955,
+   "mcap": 75112365314,
    "groups": [
     "semi-ip-asic"
    ]
@@ -2919,7 +2906,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 57450911,
-   "mcap": 14276551384,
+   "mcap": 13615865907,
    "groups": [
     "semi-ip-asic"
    ]
@@ -2945,7 +2932,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 42613160,
-   "mcap": 14744153360,
+   "mcap": 13508371720,
    "groups": [
     "semi-ip-asic"
    ]
@@ -2958,7 +2945,7 @@
    "board": "L",
    "industry": "電腦及週邊設備業",
    "shares": 584025499,
-   "mcap": 949041435875,
+   "mcap": 902319395955,
    "groups": [
     "tw-25"
    ]
@@ -2976,6 +2963,19 @@
     "tw-37"
    ]
   },
+  "6690": {
+   "id": "6690",
+   "market": "TW",
+   "name": "安碁資訊",
+   "yahoo": "6690.TWO",
+   "board": "O",
+   "industry": "數位雲端",
+   "shares": 29999720,
+   "mcap": 11879889120,
+   "groups": [
+    "tw-36"
+   ]
+  },
   "6691": {
    "id": "6691",
    "market": "TW",
@@ -2984,7 +2984,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 133546930,
-   "mcap": 78258500980,
+   "mcap": 76255297030,
    "groups": [
     "semi-equipment"
    ]
@@ -2997,7 +2997,7 @@
    "board": "L",
    "industry": "航運業",
    "shares": 459530000,
-   "mcap": 24630808000,
+   "mcap": 24125325000,
    "groups": []
   },
   "6770": {
@@ -3008,7 +3008,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 4719067104,
-   "mcap": 225571407571,
+   "mcap": 222975920664,
    "groups": [
     "semi-foundry"
    ]
@@ -3021,7 +3021,7 @@
    "board": "O",
    "industry": "綠能環保",
    "shares": 72794385,
-   "mcap": 18089404673,
+   "mcap": 17980213095,
    "groups": [
     "tw-35"
    ]
@@ -3034,7 +3034,7 @@
    "board": "L",
    "industry": "其他電子業",
    "shares": 60816571,
-   "mcap": 19674160719,
+   "mcap": 17758438732,
    "groups": [
     "semi-test-interface"
    ]
@@ -3047,7 +3047,7 @@
    "board": "L",
    "industry": "生技醫療業",
    "shares": 1560448860,
-   "mcap": 128893075836,
+   "mcap": 125772178116,
    "groups": [
     "tw-22"
    ]
@@ -3060,7 +3060,7 @@
    "board": "L",
    "industry": "綠能環保",
    "shares": 99694286,
-   "mcap": 58620240168,
+   "mcap": 56925437306,
    "groups": [
     "tw-35"
    ]
@@ -3073,7 +3073,7 @@
    "board": "L",
    "industry": "生技醫療業",
    "shares": 1315601000,
-   "mcap": 51374219050,
+   "mcap": 48150996600,
    "groups": [
     "tw-22"
    ]
@@ -3086,7 +3086,7 @@
    "board": "L",
    "industry": "綠能環保",
    "shares": 58813399,
-   "mcap": 45227503831,
+   "mcap": 45051063634,
    "groups": [
     "tw-35"
    ]
@@ -3099,7 +3099,7 @@
    "board": "L",
    "industry": "數位雲端",
    "shares": 71672100,
-   "mcap": 14764452600,
+   "mcap": 14334420000,
    "groups": [
     "tw-36"
    ]
@@ -3112,7 +3112,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 112000000,
-   "mcap": 186480000000,
+   "mcap": 168000000000,
    "groups": [
     "semi-equipment"
    ]
@@ -3125,7 +3125,7 @@
    "board": "L",
    "industry": "電機機械",
    "shares": 71843000,
-   "mcap": 128598970000,
+   "mcap": 116026445000,
    "groups": [
     "tw-05"
    ]
@@ -3138,7 +3138,7 @@
    "board": "L",
    "industry": "數位雲端",
    "shares": 40681000,
-   "mcap": 24978134000,
+   "mcap": 27459675000,
    "groups": [
     "tw-36"
    ]
@@ -3151,7 +3151,7 @@
    "board": "L",
    "industry": "綠能環保",
    "shares": 175953944,
-   "mcap": 17595394400,
+   "mcap": 19178979896,
    "groups": [
     "tw-35"
    ]
@@ -3164,7 +3164,7 @@
    "board": "L",
    "industry": "生技醫療業",
    "shares": 159738500,
-   "mcap": 78671211250,
+   "mcap": 81306896500,
    "groups": [
     "tw-22"
    ]
@@ -3177,9 +3177,22 @@
    "board": "O",
    "industry": "數位雲端",
    "shares": 39750122,
-   "mcap": 17350928253,
+   "mcap": 16377050264,
    "groups": [
     "tw-36"
+   ]
+  },
+  "8016": {
+   "id": "8016",
+   "market": "TW",
+   "name": "矽創",
+   "yahoo": "8016.TW",
+   "board": "L",
+   "industry": "半導體業",
+   "shares": 120136876,
+   "mcap": 31175519322,
+   "groups": [
+    "semi-fabless"
    ]
   },
   "8028": {
@@ -3190,7 +3203,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 184841124,
-   "mcap": 25692916236,
+   "mcap": 23567243310,
    "groups": [
     "semi-materials"
    ]
@@ -3203,7 +3216,7 @@
    "board": "L",
    "industry": "電子零組件業",
    "shares": 646165487,
-   "mcap": 319205750578,
+   "mcap": 287543641715,
    "groups": [
     "semi-substrate"
    ]
@@ -3216,7 +3229,7 @@
    "board": "O",
    "industry": "光電業",
    "shares": 1155193105,
-   "mcap": 170968579540,
+   "mcap": 165192614015,
    "groups": [
     "tw-26"
    ]
@@ -3229,7 +3242,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 196516123,
-   "mcap": 17489934947,
+   "mcap": 16369793046,
    "groups": [
     "semi-compound-power"
    ]
@@ -3242,7 +3255,7 @@
    "board": "O",
    "industry": "資訊服務業",
    "shares": 100072800,
-   "mcap": 17212521600,
+   "mcap": 16161757200,
    "groups": [
     "tw-30"
    ]
@@ -3255,7 +3268,7 @@
    "board": "L",
    "industry": "電子通路業",
    "shares": 565882985,
-   "mcap": 44365226024,
+   "mcap": 44195461129,
    "groups": [
     "tw-29",
     "semi-distribution"
@@ -3269,7 +3282,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 704523126,
-   "mcap": 44455409251,
+   "mcap": 41566864434,
    "groups": [
     "semi-osat"
    ]
@@ -3282,7 +3295,7 @@
    "board": "O",
    "industry": "電機機械",
    "shares": 101979041,
-   "mcap": 11523631633,
+   "mcap": 11319673551,
    "groups": [
     "semi-compound-power"
    ]
@@ -3295,7 +3308,7 @@
    "board": "L",
    "industry": "半導體業",
    "shares": 118878393,
-   "mcap": 12363352872,
+   "mcap": 11590643318,
    "groups": [
     "semi-compound-power"
    ]
@@ -3308,7 +3321,7 @@
    "board": "O",
    "industry": "半導體業",
    "shares": 221439247,
-   "mcap": 354302795200,
+   "mcap": 345445225320,
    "groups": [
     "semi-memory"
    ]
@@ -3321,7 +3334,7 @@
    "board": "O",
    "industry": "鋼鐵工業",
    "shares": 1031500000,
-   "mcap": 54669500000,
+   "mcap": 54772650000,
    "groups": [
     "tw-10"
    ]
@@ -3334,7 +3347,7 @@
    "board": "L",
    "industry": "綠能環保",
    "shares": 1359643306,
-   "mcap": 31067849542,
+   "mcap": 30863903046,
    "groups": [
     "tw-35"
    ]
@@ -3360,7 +3373,7 @@
    "board": "L",
    "industry": "居家生活",
    "shares": 293020200,
-   "mcap": 103436130600,
+   "mcap": 101824519500,
    "groups": [
     "tw-38"
    ]
@@ -3386,22 +3399,9 @@
    "board": "L",
    "industry": "油電燃氣業",
    "shares": 830282000,
-   "mcap": 46495792000,
+   "mcap": 46744876600,
    "groups": [
     "tw-23"
-   ]
-  },
-  "8932": {
-   "id": "8932",
-   "market": "TW",
-   "name": "智通*",
-   "yahoo": "8932.TWO",
-   "board": "O",
-   "industry": "數位雲端",
-   "shares": 426013152,
-   "mcap": 12822995875,
-   "groups": [
-    "tw-36"
    ]
   },
   "9904": {
@@ -3412,7 +3412,7 @@
    "board": "L",
    "industry": "運動休閒",
    "shares": 2946787213,
-   "mcap": 71312250555,
+   "mcap": 70575553751,
    "groups": [
     "tw-37"
    ]
@@ -3425,7 +3425,7 @@
    "board": "L",
    "industry": "油電燃氣業",
    "shares": 516358000,
-   "mcap": 14742020900,
+   "mcap": 14716203000,
    "groups": [
     "tw-23"
    ]
@@ -3438,7 +3438,7 @@
    "board": "L",
    "industry": "運動休閒",
    "shares": 987482831,
-   "mcap": 53324072874,
+   "mcap": 53126576308,
    "groups": [
     "tw-37"
    ]
@@ -3451,7 +3451,7 @@
    "board": "L",
    "industry": "居家生活",
    "shares": 222332287,
-   "mcap": 17675416817,
+   "mcap": 17697650045,
    "groups": [
     "tw-38"
    ]
@@ -3464,7 +3464,7 @@
    "board": "L",
    "industry": "其他",
    "shares": 473756948,
-   "mcap": 50218236488,
+   "mcap": 49507601066,
    "groups": [
     "tw-20"
    ]
@@ -3477,7 +3477,7 @@
    "board": "L",
    "industry": "運動休閒",
    "shares": 392065395,
-   "mcap": 36736527512,
+   "mcap": 37128592907,
    "groups": [
     "tw-37"
    ]
@@ -3490,7 +3490,7 @@
    "board": "L",
    "industry": "居家生活",
    "shares": 150761736,
-   "mcap": 5736484055,
+   "mcap": 5683717447,
    "groups": [
     "tw-38"
    ]
@@ -3503,7 +3503,7 @@
    "board": "L",
    "industry": "其他",
    "shares": 961796204,
-   "mcap": 56553616795,
+   "mcap": 56745976036,
    "groups": [
     "tw-20"
    ]
@@ -3516,7 +3516,7 @@
    "board": "L",
    "industry": "油電燃氣業",
    "shares": 309043000,
-   "mcap": 16286566100,
+   "mcap": 16255661800,
    "groups": [
     "tw-23"
    ]
@@ -3529,7 +3529,7 @@
    "board": "L",
    "industry": "其他",
    "shares": 295786475,
-   "mcap": 40226960600,
+   "mcap": 40374853838,
    "groups": [
     "tw-20"
    ]
@@ -3542,7 +3542,7 @@
    "board": "L",
    "industry": "其他",
    "shares": 2844225086,
-   "mcap": 73523218473,
+   "mcap": 73238795965,
    "groups": [
     "tw-20"
    ]
@@ -3553,7 +3553,7 @@
    "name": "蘋果",
    "nameEn": "Apple Inc.",
    "yahoo": "AAPL",
-   "mcap": 4963321774080,
+   "mcap": 4976254910464,
    "groups": [
     "us-mega"
    ]
@@ -3564,7 +3564,7 @@
    "name": "Alphabet（Google）",
    "nameEn": "Alphabet Inc.",
    "yahoo": "GOOGL",
-   "mcap": 3564276547584,
+   "mcap": 3558129532928,
    "groups": [
     "us-mega"
    ]
@@ -3575,7 +3575,7 @@
    "name": "微軟",
    "nameEn": "Microsoft Corporation",
    "yahoo": "MSFT",
-   "mcap": 3407954837504,
+   "mcap": 3417608814592,
    "groups": [
     "us-mega"
    ]
@@ -3586,7 +3586,7 @@
    "name": "輝達",
    "nameEn": "NVIDIA Corporation",
    "yahoo": "NVDA",
-   "mcap": 3238319882240,
+   "mcap": 3379439861760,
    "groups": [
     "us-mega",
     "us-semi"
@@ -3598,7 +3598,7 @@
    "name": "亞馬遜",
    "nameEn": "Amazon.com, Inc.",
    "yahoo": "AMZN",
-   "mcap": 2950148390912,
+   "mcap": 2954581770240,
    "groups": [
     "us-mega"
    ]
@@ -3609,7 +3609,7 @@
    "name": "Meta",
    "nameEn": "Meta Platforms, Inc.",
    "yahoo": "META",
-   "mcap": 1871270772736,
+   "mcap": 1866618372096,
    "groups": [
     "us-mega"
    ]
@@ -3620,7 +3620,7 @@
    "name": "特斯拉",
    "nameEn": "Tesla, Inc.",
    "yahoo": "TSLA",
-   "mcap": 1550113570816,
+   "mcap": 1557465661440,
    "groups": [
     "us-mega"
    ]
@@ -3631,7 +3631,7 @@
    "name": "博通",
    "nameEn": "Broadcom Inc.",
    "yahoo": "AVGO",
-   "mcap": 1860679761920,
+   "mcap": 1911916199936,
    "groups": [
     "us-semi"
    ]
@@ -3642,7 +3642,7 @@
    "name": "台積電 ADR",
    "nameEn": "Taiwan Semiconductor Manufactur",
    "yahoo": "TSM",
-   "mcap": 1800172863488,
+   "mcap": 1814487629824,
    "groups": [
     "us-semi"
    ]
@@ -3653,7 +3653,7 @@
    "name": "美光",
    "nameEn": "Micron Technology, Inc.",
    "yahoo": "MU",
-   "mcap": 875030904832,
+   "mcap": 871769047040,
    "groups": [
     "us-semi"
    ]
@@ -3664,7 +3664,7 @@
    "name": "超微",
    "nameEn": "Advanced Micro Devices, Inc.",
    "yahoo": "AMD",
-   "mcap": 787215417344,
+   "mcap": 807043072000,
    "groups": [
     "us-semi"
    ]
@@ -3675,7 +3675,7 @@
    "name": "艾司摩爾",
    "nameEn": "ASML Holding N.V. - New York Re",
    "yahoo": "ASML",
-   "mcap": 520313929728,
+   "mcap": 526099054592,
    "groups": [
     "us-semi"
    ]
@@ -3686,7 +3686,7 @@
    "name": "英特爾",
    "nameEn": "Intel Corporation",
    "yahoo": "INTC",
-   "mcap": 302264025088,
+   "mcap": 308269973504,
    "groups": [
     "us-semi"
    ]
@@ -3697,7 +3697,7 @@
    "name": "德州儀器",
    "nameEn": "Texas Instruments Incorporated",
    "yahoo": "TXN",
-   "mcap": 266692984832,
+   "mcap": 268374343680,
    "groups": [
     "us-semi"
    ]
@@ -3708,7 +3708,7 @@
    "name": "應用材料",
    "nameEn": "Applied Materials, Inc.",
    "yahoo": "AMAT",
-   "mcap": 236094980096,
+   "mcap": 237806977024,
    "groups": [
     "us-semi"
    ]
@@ -3719,7 +3719,7 @@
    "name": "科林研發",
    "nameEn": "Lam Research Corporation",
    "yahoo": "LRCX",
-   "mcap": 224950697984,
+   "mcap": 226449702912,
    "groups": [
     "us-semi"
    ]
@@ -3730,7 +3730,7 @@
    "name": "Palantir",
    "nameEn": "Palantir Technologies Inc.",
    "yahoo": "PLTR",
-   "mcap": 495754117120,
+   "mcap": 500765884416,
    "groups": [
     "us-software"
    ]
@@ -3741,7 +3741,7 @@
    "name": "Palo Alto Networks",
    "nameEn": "Palo Alto Networks, Inc.",
    "yahoo": "PANW",
-   "mcap": 404654489600,
+   "mcap": 407708598272,
    "groups": [
     "us-software"
    ]
@@ -3752,18 +3752,7 @@
    "name": "甲骨文",
    "nameEn": "Oracle Corporation",
    "yahoo": "ORCL",
-   "mcap": 370643107840,
-   "groups": [
-    "us-software"
-   ]
-  },
-  "IBM": {
-   "id": "IBM",
-   "market": "US",
-   "name": "IBM",
-   "nameEn": "International Business Machines",
-   "yahoo": "IBM",
-   "mcap": 265352134656,
+   "mcap": 369889640448,
    "groups": [
     "us-software"
    ]
@@ -3774,7 +3763,18 @@
    "name": "CrowdStrike",
    "nameEn": "CrowdStrike Holdings, Inc.",
    "yahoo": "CRWD",
-   "mcap": 261215010816,
+   "mcap": 264935456768,
+   "groups": [
+    "us-software"
+   ]
+  },
+  "IBM": {
+   "id": "IBM",
+   "market": "US",
+   "name": "IBM",
+   "nameEn": "International Business Machines",
+   "yahoo": "IBM",
+   "mcap": 264709423104,
    "groups": [
     "us-software"
    ]
@@ -3785,7 +3785,7 @@
    "name": "思科",
    "nameEn": "Cisco Systems, Inc.",
    "yahoo": "CSCO",
-   "mcap": 514962554880,
+   "mcap": 516815519744,
    "groups": [
     "us-infra"
    ]
@@ -3796,7 +3796,7 @@
    "name": "Arista",
    "nameEn": "Arista Networks, Inc.",
    "yahoo": "ANET",
-   "mcap": 285907943424,
+   "mcap": 292894572544,
    "groups": [
     "us-infra"
    ]
@@ -3807,7 +3807,7 @@
    "name": "戴爾",
    "nameEn": "Dell Technologies Inc.",
    "yahoo": "DELL",
-   "mcap": 217438142464,
+   "mcap": 224951697408,
    "groups": [
     "us-infra"
    ]
@@ -3818,7 +3818,7 @@
    "name": "康寧",
    "nameEn": "Corning Incorporated",
    "yahoo": "GLW",
-   "mcap": 92161302528,
+   "mcap": 93978853376,
    "groups": [
     "us-infra"
    ]
@@ -3829,7 +3829,7 @@
    "name": "Vertiv",
    "nameEn": "Vertiv Holdings, LLC",
    "yahoo": "VRT",
-   "mcap": 69969330176,
+   "mcap": 71994744832,
    "groups": [
     "us-infra"
    ]
@@ -3840,7 +3840,7 @@
    "name": "波克夏",
    "nameEn": "Berkshire Hathaway Inc. New",
    "yahoo": "BRK-B",
-   "mcap": 1241080397824,
+   "mcap": 1243736047616,
    "groups": [
     "us-fin"
    ]
@@ -3851,7 +3851,7 @@
    "name": "Visa",
    "nameEn": "Visa Inc.",
    "yahoo": "V",
-   "mcap": 817905336320,
+   "mcap": 821708521472,
    "groups": [
     "us-fin"
    ]
@@ -3862,7 +3862,7 @@
    "name": "摩根大通",
    "nameEn": "JP Morgan Chase & Co.",
    "yahoo": "JPM",
-   "mcap": 816599924736,
+   "mcap": 820556791808,
    "groups": [
     "us-fin"
    ]
@@ -3873,7 +3873,7 @@
    "name": "萬事達卡",
    "nameEn": "Mastercard Incorporated",
    "yahoo": "MA",
-   "mcap": 583583465472,
+   "mcap": 586623877120,
    "groups": [
     "us-fin"
    ]
@@ -3884,7 +3884,7 @@
    "name": "美國銀行",
    "nameEn": "Bank of America Corporation",
    "yahoo": "BAC",
-   "mcap": 321066729472,
+   "mcap": 323550806016,
    "groups": [
     "us-fin"
    ]
@@ -3895,7 +3895,7 @@
    "name": "禮來",
    "nameEn": "Eli Lilly and Company",
    "yahoo": "LLY",
-   "mcap": 1177315442688,
+   "mcap": 1184004964352,
    "groups": [
     "us-health"
    ]
@@ -3906,7 +3906,7 @@
    "name": "嬌生",
    "nameEn": "Johnson & Johnson",
    "yahoo": "JNJ",
-   "mcap": 612467867648,
+   "mcap": 616680718336,
    "groups": [
     "us-health"
    ]
@@ -3917,7 +3917,7 @@
    "name": "艾伯維",
    "nameEn": "AbbVie Inc.",
    "yahoo": "ABBV",
-   "mcap": 509374005248,
+   "mcap": 513916731392,
    "groups": [
     "us-health"
    ]
@@ -3928,7 +3928,7 @@
    "name": "默克",
    "nameEn": "Merck & Company, Inc.",
    "yahoo": "MRK",
-   "mcap": 335741812736,
+   "mcap": 339908100096,
    "groups": [
     "us-health"
    ]
@@ -3939,7 +3939,7 @@
    "name": "聯合健康",
    "nameEn": "UnitedHealth Group Incorporated",
    "yahoo": "UNH",
-   "mcap": 308330332160,
+   "mcap": 310301589504,
    "groups": [
     "us-health"
    ]
@@ -3950,7 +3950,7 @@
    "name": "沃爾瑪",
    "nameEn": "Walmart Inc.",
    "yahoo": "WMT",
-   "mcap": 973496713216,
+   "mcap": 976743301120,
    "groups": [
     "us-consumer"
    ]
@@ -3961,7 +3961,7 @@
    "name": "好市多",
    "nameEn": "Costco Wholesale Corporation",
    "yahoo": "COST",
-   "mcap": 464941219840,
+   "mcap": 464439738368,
    "groups": [
     "us-consumer"
    ]
@@ -3972,7 +3972,7 @@
    "name": "寶僑",
    "nameEn": "Procter & Gamble Company (The)",
    "yahoo": "PG",
-   "mcap": 403155189760,
+   "mcap": 405913370624,
    "groups": [
     "us-consumer"
    ]
@@ -3983,7 +3983,7 @@
    "name": "可口可樂",
    "nameEn": "Coca-Cola Company (The)",
    "yahoo": "KO",
-   "mcap": 401281449984,
+   "mcap": 402615009280,
    "groups": [
     "us-consumer"
    ]
@@ -3994,7 +3994,7 @@
    "name": "家得寶",
    "nameEn": "Home Depot, Inc. (The)",
    "yahoo": "HD",
-   "mcap": 329730293760,
+   "mcap": 330698194944,
    "groups": [
     "us-consumer"
    ]
@@ -4005,7 +4005,7 @@
    "name": "Netflix",
    "nameEn": "Netflix, Inc.",
    "yahoo": "NFLX",
-   "mcap": 259519807488,
+   "mcap": 265884614656,
    "groups": [
     "us-media"
    ]
@@ -4016,7 +4016,7 @@
    "name": "迪士尼",
    "nameEn": "Walt Disney Company (The)",
    "yahoo": "DIS",
-   "mcap": 225716109312,
+   "mcap": 230481526784,
    "groups": [
     "us-media"
    ]
@@ -4027,7 +4027,7 @@
    "name": "Verizon",
    "nameEn": "Verizon Communications Inc.",
    "yahoo": "VZ",
-   "mcap": 208929193984,
+   "mcap": 210794266624,
    "groups": [
     "us-media"
    ]
@@ -4038,7 +4038,7 @@
    "name": "T-Mobile",
    "nameEn": "T-Mobile US, Inc.",
    "yahoo": "TMUS",
-   "mcap": 179064733696,
+   "mcap": 179525517312,
    "groups": [
     "us-media"
    ]
@@ -4049,7 +4049,7 @@
    "name": "AT&T",
    "nameEn": "AT&T Inc.",
    "yahoo": "T",
-   "mcap": 161338540032,
+   "mcap": 162887925760,
    "groups": [
     "us-media"
    ]
@@ -4060,7 +4060,7 @@
    "name": "奇異航太",
    "nameEn": "GE Aerospace",
    "yahoo": "GE",
-   "mcap": 359513489408,
+   "mcap": 367945646080,
    "groups": [
     "us-industrial"
    ]
@@ -4071,7 +4071,7 @@
    "name": "雷神技術",
    "nameEn": "RTX Corporation",
    "yahoo": "RTX",
-   "mcap": 279118282752,
+   "mcap": 282559348736,
    "groups": [
     "us-industrial"
    ]
@@ -4082,7 +4082,7 @@
    "name": "開拓重工",
    "nameEn": "Caterpillar, Inc.",
    "yahoo": "CAT",
-   "mcap": 262805487616,
+   "mcap": 268333236224,
    "groups": [
     "us-industrial"
    ]
@@ -4093,7 +4093,7 @@
    "name": "強鹿",
    "nameEn": "Deere & Company",
    "yahoo": "DE",
-   "mcap": 170065313792,
+   "mcap": 172036194304,
    "groups": [
     "us-industrial"
    ]
@@ -4104,7 +4104,7 @@
    "name": "聯合太平洋",
    "nameEn": "Union Pacific Corporation",
    "yahoo": "UNP",
-   "mcap": 169230630912,
+   "mcap": 171678941184,
    "groups": [
     "us-industrial"
    ]
@@ -4115,7 +4115,7 @@
    "name": "埃克森美孚",
    "nameEn": "ExxonMobil Holdings Corporation",
    "yahoo": "XOM",
-   "mcap": 647250247680,
+   "mcap": 649330622464,
    "groups": [
     "us-energy"
    ]
@@ -4126,7 +4126,7 @@
    "name": "雪佛龍",
    "nameEn": "Chevron Corporation",
    "yahoo": "CVX",
-   "mcap": 406426615808,
+   "mcap": 406836379648,
    "groups": [
     "us-energy"
    ]
@@ -4137,7 +4137,7 @@
    "name": "NextEra Energy",
    "nameEn": "NextEra Energy, Inc.",
    "yahoo": "NEE",
-   "mcap": 174160297984,
+   "mcap": 175187984384,
    "groups": [
     "us-energy"
    ]
@@ -4148,7 +4148,7 @@
    "name": "康菲石油",
    "nameEn": "ConocoPhillips",
    "yahoo": "COP",
-   "mcap": 159899009024,
+   "mcap": 160052690944,
    "groups": [
     "us-energy"
    ]
@@ -4159,7 +4159,7 @@
    "name": "南方電力",
    "nameEn": "Southern Company (The)",
    "yahoo": "SO",
-   "mcap": 108055060480,
+   "mcap": 108776906752,
    "groups": [
     "us-energy"
    ]
@@ -4170,7 +4170,7 @@
    "name": "邁威爾",
    "nameEn": "Marvell Technology, Inc.",
    "yahoo": "MRVL",
-   "mcap": 145262116864,
+   "mcap": 148004945920,
    "groups": []
   },
   "SMCI": {
@@ -4179,7 +4179,7 @@
    "name": "美超微",
    "nameEn": "Super Micro Computer, Inc.",
    "yahoo": "SMCI",
-   "mcap": 17126727680,
+   "mcap": 18062829568,
    "groups": []
   },
   "HPE": {
@@ -4188,7 +4188,7 @@
    "name": "HPE",
    "nameEn": "Hewlett Packard Enterprise Comp",
    "yahoo": "HPE",
-   "mcap": 63747883008,
+   "mcap": 65613164544,
    "groups": []
   },
   "WDC": {
@@ -4197,7 +4197,7 @@
    "name": "威騰電子",
    "nameEn": "Western Digital Corporation",
    "yahoo": "WDC",
-   "mcap": 131574628352,
+   "mcap": 135737098240,
    "groups": []
   },
   "STX": {
@@ -4206,7 +4206,7 @@
    "name": "希捷",
    "nameEn": "Seagate Technology Holdings PLC",
    "yahoo": "STX",
-   "mcap": 135200014336,
+   "mcap": 139139284992,
    "groups": []
   },
   "SNDK": {
@@ -4215,7 +4215,7 @@
    "name": "SanDisk",
    "nameEn": "Sandisk Corporation",
    "yahoo": "SNDK",
-   "mcap": 98282102784,
+   "mcap": 99391963136,
    "groups": []
   },
   "COHR": {
@@ -4224,7 +4224,7 @@
    "name": "Coherent",
    "nameEn": "Coherent Corp.",
    "yahoo": "COHR",
-   "mcap": 48969834496,
+   "mcap": 51549995008,
    "groups": []
   },
   "LITE": {
@@ -4233,7 +4233,7 @@
    "name": "Lumentum",
    "nameEn": "Lumentum Holdings Inc.",
    "yahoo": "LITE",
-   "mcap": 57391759360,
+   "mcap": 58400174080,
    "groups": []
   },
   "CIEN": {
@@ -4242,7 +4242,7 @@
    "name": "Ciena",
    "nameEn": "Ciena Corporation",
    "yahoo": "CIEN",
-   "mcap": 38550634496,
+   "mcap": 38893674496,
    "groups": []
   },
   "FN": {
@@ -4251,7 +4251,7 @@
    "name": "Fabrinet",
    "nameEn": "Fabrinet",
    "yahoo": "FN",
-   "mcap": 12534347776,
+   "mcap": 12650073088,
    "groups": []
   },
   "AAOI": {
@@ -4260,7 +4260,7 @@
    "name": "Applied Optoelectronics",
    "nameEn": "Applied Optoelectronics, Inc.",
    "yahoo": "AAOI",
-   "mcap": 2872918016,
+   "mcap": 2935550464,
    "groups": []
   },
   "CRDO": {
@@ -4269,7 +4269,7 @@
    "name": "Credo",
    "nameEn": "Credo Technology Group Holding ",
    "yahoo": "CRDO",
-   "mcap": 17644171264,
+   "mcap": 18340030464,
    "groups": []
   },
   "MOD": {
@@ -4278,7 +4278,7 @@
    "name": "Modine",
    "nameEn": "Modexus Solutions, Inc.",
    "yahoo": "MOD",
-   "mcap": 13478230016,
+   "mcap": 13494722560,
    "groups": []
   },
   "NVT": {
@@ -4287,7 +4287,7 @@
    "name": "nVent",
    "nameEn": "nVent Electric plc",
    "yahoo": "NVT",
-   "mcap": 19147753472,
+   "mcap": 19618004992,
    "groups": []
   },
   "ETN": {
@@ -4296,7 +4296,7 @@
    "name": "伊頓",
    "nameEn": "Eaton Corporation, PLC",
    "yahoo": "ETN",
-   "mcap": 127987441664,
+   "mcap": 130493267968,
    "groups": []
   },
   "KLAC": {
@@ -4305,7 +4305,7 @@
    "name": "科磊",
    "nameEn": "KLA Corporation",
    "yahoo": "KLAC",
-   "mcap": 180323483648,
+   "mcap": 183157440512,
    "groups": []
   },
   "NOW": {
@@ -4314,7 +4314,7 @@
    "name": "ServiceNow",
    "nameEn": "ServiceNow, Inc.",
    "yahoo": "NOW",
-   "mcap": 81891655680,
+   "mcap": 81040564224,
    "groups": []
   },
   "CRM": {
@@ -4323,7 +4323,7 @@
    "name": "Salesforce",
    "nameEn": "Salesforce, Inc.",
    "yahoo": "CRM",
-   "mcap": 123133239296,
+   "mcap": 122424803328,
    "groups": []
   },
   "ANT": {
@@ -4332,7 +4332,7 @@
    "name": "Anthropic",
    "nameEn": "Anthropic, PBC",
    "yahoo": "ANT",
-   "mcap": 1842591825920,
+   "mcap": 2043893383168,
    "groups": []
   },
   "GS": {
@@ -4341,7 +4341,7 @@
    "name": "高盛",
    "nameEn": "Goldman Sachs Group, Inc. (The)",
    "yahoo": "GS",
-   "mcap": 234058891264,
+   "mcap": 235250139136,
    "groups": []
   },
   "MS": {
@@ -4350,7 +4350,7 @@
    "name": "摩根士丹利",
    "nameEn": "Morgan Stanley",
    "yahoo": "MS",
-   "mcap": 261481594880,
+   "mcap": 262153715712,
    "groups": []
   },
   "SNPS": {
@@ -4359,7 +4359,7 @@
    "name": "新思科技",
    "nameEn": "Synopsys, Inc.",
    "yahoo": "SNPS",
-   "mcap": 80320888832,
+   "mcap": 80379879424,
    "groups": []
   },
   "CDNS": {
@@ -4368,7 +4368,7 @@
    "name": "益華電腦",
    "nameEn": "Cadence Design Systems, Inc.",
    "yahoo": "CDNS",
-   "mcap": 76197789696,
+   "mcap": 76463939584,
    "groups": []
   },
   "ARM": {
@@ -4377,7 +4377,7 @@
    "name": "安謀",
    "nameEn": "Arm Holdings plc",
    "yahoo": "ARM",
-   "mcap": 200229109760,
+   "mcap": 200732000256,
    "groups": []
   },
   "ISRG": {
@@ -4386,7 +4386,7 @@
    "name": "直覺外科",
    "nameEn": "Intuitive Surgical, Inc.",
    "yahoo": "ISRG",
-   "mcap": 149653028864,
+   "mcap": 151136665600,
    "groups": []
   },
   "NVO": {
@@ -4395,7 +4395,7 @@
    "name": "諾和諾德",
    "nameEn": "Novo Nordisk A/S",
    "yahoo": "NVO",
-   "mcap": 170702258176,
+   "mcap": 172947750912,
    "groups": []
   },
   "ABT": {
@@ -4404,7 +4404,7 @@
    "name": "亞培",
    "nameEn": "Abbott Laboratories",
    "yahoo": "ABT",
-   "mcap": 183551180800,
+   "mcap": 184919408640,
    "groups": []
   },
   "DAL": {
@@ -4413,7 +4413,7 @@
    "name": "達美航空",
    "nameEn": "Delta Air Lines, Inc.",
    "yahoo": "DAL",
-   "mcap": 54139609088,
+   "mcap": 55001473024,
    "groups": []
   },
   "UAL": {
@@ -4422,7 +4422,7 @@
    "name": "聯合航空",
    "nameEn": "United Airlines Holdings, Inc.",
    "yahoo": "UAL",
-   "mcap": 34117158912,
+   "mcap": 34861166592,
    "groups": []
   },
   "BKNG": {
@@ -4431,7 +4431,7 @@
    "name": "Booking",
    "nameEn": "Booking Holdings Inc. Common St",
    "yahoo": "BKNG",
-   "mcap": 113659863040,
+   "mcap": 112462503936,
    "groups": []
   },
   "0050": {
@@ -4559,8 +4559,8 @@
   {
    "id": "tw-24",
    "name": "半導體業",
-   "total": 208,
-   "mcapSum": 75979295426894,
+   "total": 209,
+   "mcapSum": 72728364426097,
    "members": [
     "2330",
     "2454",
@@ -4570,23 +4570,10 @@
    ]
   },
   {
-   "id": "tw-28",
-   "name": "電子零組件業",
-   "total": 211,
-   "mcapSum": 10969501310298,
-   "members": [
-    "2308",
-    "2383",
-    "3037",
-    "3653",
-    "2327"
-   ]
-  },
-  {
    "id": "tw-17",
    "name": "金融保險業",
    "total": 40,
-   "mcapSum": 10965271810994,
+   "mcapSum": 10869821692895,
    "members": [
     "2881",
     "2882",
@@ -4596,10 +4583,23 @@
    ]
   },
   {
+   "id": "tw-28",
+   "name": "電子零組件業",
+   "total": 211,
+   "mcapSum": 10210993866116,
+   "members": [
+    "2308",
+    "2383",
+    "3037",
+    "3653",
+    "2327"
+   ]
+  },
+  {
    "id": "tw-25",
    "name": "電腦及週邊設備業",
-   "total": 110,
-   "mcapSum": 7328671676359,
+   "total": 111,
+   "mcapSum": 7112593798938,
    "members": [
     "2382",
     "6669",
@@ -4611,8 +4611,8 @@
   {
    "id": "tw-31",
    "name": "其他電子業",
-   "total": 96,
-   "mcapSum": 5382121601144,
+   "total": 93,
+   "mcapSum": 5171597251578,
    "members": [
     "2317",
     "2360",
@@ -4624,21 +4624,21 @@
   {
    "id": "tw-27",
    "name": "通信網路業",
-   "total": 91,
-   "mcapSum": 4287751486686,
+   "total": 88,
+   "mcapSum": 4119534393555,
    "members": [
     "2412",
     "2345",
     "3045",
     "4904",
-    "3081"
+    "6285"
    ]
   },
   {
    "id": "tw-03",
    "name": "塑膠工業",
-   "total": 24,
-   "mcapSum": 2363819669057,
+   "total": 23,
+   "mcapSum": 2303243352304,
    "members": [
     "1303",
     "1301",
@@ -4650,8 +4650,8 @@
   {
    "id": "tw-15",
    "name": "航運業",
-   "total": 34,
-   "mcapSum": 2113726996015,
+   "total": 33,
+   "mcapSum": 2080757912044,
    "members": [
     "2603",
     "2615",
@@ -4663,8 +4663,8 @@
   {
    "id": "tw-26",
    "name": "光電業",
-   "total": 115,
-   "mcapSum": 2098910784905,
+   "total": 116,
+   "mcapSum": 1990740225052,
    "members": [
     "3008",
     "3481",
@@ -4674,49 +4674,49 @@
    ]
   },
   {
-   "id": "tw-05",
-   "name": "電機機械",
-   "total": 97,
-   "mcapSum": 1734775402743,
-   "members": [
-    "1519",
-    "1590",
-    "2049",
-    "1504",
-    "7750"
-   ]
-  },
-  {
    "id": "tw-22",
    "name": "生技醫療業",
-   "total": 153,
-   "mcapSum": 1690817002554,
+   "total": 155,
+   "mcapSum": 1768598731034,
    "members": [
     "6446",
     "6919",
     "7799",
-    "6949",
-    "1795"
+    "1795",
+    "6949"
+   ]
+  },
+  {
+   "id": "tw-05",
+   "name": "電機機械",
+   "total": 100,
+   "mcapSum": 1664724262182,
+   "members": [
+    "1519",
+    "1590",
+    "1504",
+    "2049",
+    "7750"
    ]
   },
   {
    "id": "tw-14",
    "name": "建材營造",
-   "total": 86,
-   "mcapSum": 918055156260,
+   "total": 82,
+   "mcapSum": 901932421155,
    "members": [
     "2542",
     "2597",
-    "2923",
     "5522",
+    "2923",
     "2540"
    ]
   },
   {
    "id": "tw-20",
    "name": "其他",
-   "total": 91,
-   "mcapSum": 903460907797,
+   "total": 90,
+   "mcapSum": 891191191553,
    "members": [
     "5871",
     "9945",
@@ -4729,7 +4729,7 @@
    "id": "tw-29",
    "name": "電子通路業",
    "total": 37,
-   "mcapSum": 866486964878,
+   "mcapSum": 866503788985,
    "members": [
     "3036",
     "3702",
@@ -4742,7 +4742,7 @@
    "id": "tw-10",
    "name": "鋼鐵工業",
    "total": 46,
-   "mcapSum": 836190974743,
+   "mcapSum": 842996323546,
    "members": [
     "2002",
     "2027",
@@ -4755,7 +4755,7 @@
    "id": "tw-23",
    "name": "油電燃氣業",
    "total": 11,
-   "mcapSum": 823594341847,
+   "mcapSum": 836075838128,
    "members": [
     "6505",
     "8926",
@@ -4767,8 +4767,8 @@
   {
    "id": "tw-02",
    "name": "食品工業",
-   "total": 34,
-   "mcapSum": 792038052972,
+   "total": 35,
+   "mcapSum": 789807177534,
    "members": [
     "1216",
     "1229",
@@ -4780,8 +4780,8 @@
   {
    "id": "tw-12",
    "name": "汽車工業",
-   "total": 43,
-   "mcapSum": 699602333374,
+   "total": 44,
+   "mcapSum": 694032533851,
    "members": [
     "2207",
     "2206",
@@ -4793,8 +4793,8 @@
   {
    "id": "tw-04",
    "name": "紡織纖維",
-   "total": 48,
-   "mcapSum": 524134624860,
+   "total": 51,
+   "mcapSum": 523179971341,
    "members": [
     "1402",
     "1476",
@@ -4807,7 +4807,7 @@
    "id": "tw-21",
    "name": "化學工業",
    "total": 42,
-   "mcapSum": 492005140710,
+   "mcapSum": 477965319511,
    "members": [
     "1717",
     "1773",
@@ -4819,8 +4819,8 @@
   {
    "id": "tw-37",
    "name": "運動休閒",
-   "total": 25,
-   "mcapSum": 394332237057,
+   "total": 26,
+   "mcapSum": 399677134887,
    "members": [
     "9904",
     "9910",
@@ -4830,10 +4830,23 @@
    ]
   },
   {
+   "id": "tw-35",
+   "name": "綠能環保",
+   "total": 45,
+   "mcapSum": 340285945138,
+   "members": [
+    "6944",
+    "7610",
+    "8422",
+    "7786",
+    "6803"
+   ]
+  },
+  {
    "id": "tw-18",
    "name": "貿易百貨",
    "total": 18,
-   "mcapSum": 341691331178,
+   "mcapSum": 339030466251,
    "members": [
     "2912",
     "2915",
@@ -4843,23 +4856,10 @@
    ]
   },
   {
-   "id": "tw-35",
-   "name": "綠能環保",
-   "total": 43,
-   "mcapSum": 340558952467,
-   "members": [
-    "6944",
-    "7610",
-    "8422",
-    "6803",
-    "7786"
-   ]
-  },
-  {
    "id": "tw-01",
    "name": "水泥工業",
    "total": 7,
-   "mcapSum": 335814361903,
+   "mcapSum": 333373906893,
    "members": [
     "1101",
     "1102",
@@ -4871,8 +4871,8 @@
   {
    "id": "tw-30",
    "name": "資訊服務業",
-   "total": 47,
-   "mcapSum": 313318750332,
+   "total": 48,
+   "mcapSum": 319776927218,
    "members": [
     "6214",
     "3029",
@@ -4884,8 +4884,8 @@
   {
    "id": "tw-32",
    "name": "文化創意業",
-   "total": 22,
-   "mcapSum": 295710759050,
+   "total": 20,
+   "mcapSum": 290095752697,
    "members": [
     "3293",
     "5478",
@@ -4897,8 +4897,8 @@
   {
    "id": "tw-38",
    "name": "居家生活",
-   "total": 37,
-   "mcapSum": 290023044896,
+   "total": 33,
+   "mcapSum": 283156930789,
    "members": [
     "8464",
     "5904",
@@ -4911,20 +4911,20 @@
    "id": "tw-36",
    "name": "數位雲端",
    "total": 37,
-   "mcapSum": 255414960835,
+   "mcapSum": 258469449241,
    "members": [
     "8454",
     "7765",
     "7805",
     "7722",
-    "8932"
+    "6690"
    ]
   },
   {
    "id": "tw-06",
    "name": "電器電纜",
    "total": 17,
-   "mcapSum": 243026726373,
+   "mcapSum": 239323274180,
    "members": [
     "1605",
     "1609",
@@ -4934,23 +4934,10 @@
    ]
   },
   {
-   "id": "tw-11",
-   "name": "橡膠工業",
-   "total": 11,
-   "mcapSum": 186765029710,
-   "members": [
-    "2105",
-    "2101",
-    "2103",
-    "2106",
-    "2108"
-   ]
-  },
-  {
    "id": "tw-16",
    "name": "觀光餐旅",
-   "total": 44,
-   "mcapSum": 182047229648,
+   "total": 46,
+   "mcapSum": 185293497111,
    "members": [
     "2707",
     "2727",
@@ -4960,10 +4947,23 @@
    ]
   },
   {
+   "id": "tw-11",
+   "name": "橡膠工業",
+   "total": 11,
+   "mcapSum": 185054733939,
+   "members": [
+    "2105",
+    "2101",
+    "2103",
+    "2106",
+    "2108"
+   ]
+  },
+  {
    "id": "tw-08",
    "name": "玻璃陶瓷",
    "total": 5,
-   "mcapSum": 169802427074,
+   "mcapSum": 160524286259,
    "members": [
     "1802",
     "1810",
@@ -4976,7 +4976,7 @@
    "id": "tw-09",
    "name": "造紙工業",
    "total": 7,
-   "mcapSum": 104687804357,
+   "mcapSum": 103012189206,
    "members": [
     "1907",
     "1904",
@@ -4989,7 +4989,7 @@
    "id": "tw-33",
    "name": "農業科技",
    "total": 4,
-   "mcapSum": 6484535722,
+   "mcapSum": 6512140386,
    "members": [
     "1240",
     "6508",
@@ -5026,8 +5026,8 @@
     "6415",
     "5269",
     "2458",
-    "4966",
-    "3227"
+    "3227",
+    "8016"
    ]
   },
   {
@@ -5041,8 +5041,8 @@
     "3529",
     "6531",
     "3035",
-    "6643",
-    "6533"
+    "6533",
+    "6643"
    ]
   },
   {
@@ -5055,8 +5055,8 @@
     "2344",
     "8299",
     "2451",
-    "2337",
     "3260",
+    "2337",
     "5289",
     "3006",
     "5351",
@@ -5101,8 +5101,8 @@
    "desc": "製程／封裝設備、無塵室與廠務工程",
    "total": 17,
    "members": [
-    "7734",
     "2404",
+    "7734",
     "6139",
     "6691",
     "6196",
@@ -5140,8 +5140,8 @@
     "2383",
     "3037",
     "2368",
-    "8046",
     "4958",
+    "8046",
     "3044",
     "2313",
     "3189",
@@ -5226,8 +5226,8 @@
     "PLTR",
     "PANW",
     "ORCL",
-    "IBM",
-    "CRWD"
+    "CRWD",
+    "IBM"
    ]
   },
   {

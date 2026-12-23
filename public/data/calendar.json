@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:25:40.239Z",
+ "generatedAt": "2026-12-23T23:17:19.408Z",
  "earnings": {
   "1101": {
    "date": "2027-03-10",
@@ -394,10 +394,6 @@
    "date": "2027-03-09",
    "estimated": false
   },
-  "4966": {
-   "date": "2027-02-11",
-   "estimated": false
-  },
   "4967": null,
   "4979": null,
   "4991": null,
@@ -481,6 +477,7 @@
    "estimated": false
   },
   "6670": null,
+  "6690": null,
   "6691": null,
   "6757": null,
   "6770": null,
@@ -497,6 +494,7 @@
   "7786": null,
   "7799": null,
   "7805": null,
+  "8016": null,
   "8028": null,
   "8046": null,
   "8069": null,
@@ -522,7 +520,6 @@
   },
   "8908": null,
   "8926": null,
-  "8932": null,
   "9904": null,
   "9908": null,
   "9910": null,
@@ -610,12 +607,12 @@
    "date": "2027-03-11",
    "estimated": false
   },
-  "IBM": {
-   "date": "2027-01-27",
-   "estimated": false
-  },
   "CRWD": {
    "date": "2027-03-02",
+   "estimated": false
+  },
+  "IBM": {
+   "date": "2027-01-27",
    "estimated": false
   },
   "CSCO": {
@@ -634,12 +631,12 @@
    "date": "2027-01-27",
    "estimated": false
   },
-  "VRT": {
-   "date": "2027-02-10",
-   "estimated": false
-  },
   "BRK-B": {
    "date": "2027-03-01",
+   "estimated": false
+  },
+  "VRT": {
+   "date": "2027-02-10",
    "estimated": false
   },
   "V": {
@@ -650,12 +647,12 @@
    "date": "2027-01-14",
    "estimated": false
   },
-  "MA": {
-   "date": "2027-01-28",
-   "estimated": false
-  },
   "BAC": {
    "date": "2027-01-15",
+   "estimated": false
+  },
+  "MA": {
+   "date": "2027-01-28",
    "estimated": false
   },
   "LLY": {
@@ -778,12 +775,12 @@
    "date": "2027-01-26",
    "estimated": false
   },
-  "SNDK": {
-   "date": "2027-02-10",
-   "estimated": false
-  },
   "LITE": {
    "date": "2027-02-02",
+   "estimated": false
+  },
+  "SNDK": {
+   "date": "2027-02-10",
    "estimated": false
   },
   "COHR": {
@@ -794,16 +791,16 @@
    "date": "2027-03-11",
    "estimated": false
   },
-  "FN": {
-   "date": "2027-02-01",
-   "estimated": false
-  },
   "CRDO": {
    "date": "2027-03-03",
    "estimated": false
   },
   "AAOI": {
    "date": "2027-02-25",
+   "estimated": false
+  },
+  "FN": {
+   "date": "2027-02-01",
    "estimated": false
   },
   "MOD": {
@@ -814,20 +811,16 @@
    "date": "2027-02-05",
    "estimated": false
   },
-  "ETN": {
-   "date": "2027-02-02",
-   "estimated": false
-  },
   "KLAC": {
    "date": "2027-01-28",
    "estimated": false
   },
-  "NOW": {
-   "date": "2027-01-27",
+  "ETN": {
+   "date": "2027-02-02",
    "estimated": false
   },
-  "CRM": {
-   "date": "2027-02-24",
+  "NOW": {
+   "date": "2027-01-27",
    "estimated": false
   },
   "ANT": null,
@@ -835,16 +828,20 @@
    "date": "2027-01-19",
    "estimated": false
   },
+  "CRM": {
+   "date": "2027-02-24",
+   "estimated": false
+  },
   "MS": {
    "date": "2027-01-14",
    "estimated": false
   },
-  "SNPS": {
-   "date": "2027-02-24",
-   "estimated": false
-  },
   "CDNS": {
    "date": "2027-02-18",
+   "estimated": false
+  },
+  "SNPS": {
+   "date": "2027-02-24",
    "estimated": false
   },
   "ARM": {
@@ -855,29 +852,29 @@
    "date": "2027-01-21",
    "estimated": false
   },
-  "NVO": {
-   "date": "2027-02-03",
+  "DAL": {
+   "date": "2027-01-12",
    "estimated": false
   },
   "ABT": {
    "date": "2027-01-28",
    "estimated": false
   },
-  "DAL": {
-   "date": "2027-01-12",
+  "NVO": {
+   "date": "2027-02-03",
    "estimated": false
   },
   "UAL": {
    "date": "2027-01-26",
    "estimated": false
   },
+  "0050": null,
+  "006208": null,
   "BKNG": {
    "date": "2027-02-24",
    "estimated": false
   },
   "0056": null,
-  "006208": null,
-  "0050": null,
   "00878": null,
   "00919": null,
   "SPY": null,
