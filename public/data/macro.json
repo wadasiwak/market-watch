@@ -1,131 +1,139 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-27",
  "regime": {
   "label": "轉折觀察",
-  "text": "市場正處在「通膨高、就業轉弱，但股市仍撐住」的拉扯中。Fed 12 月升息 1 碼（4%至4.25%），日本與台灣央行上週也跟著升息，全球利率往上走。美國 11 月通膨 3.7%，11 月非農就業卻減少 6,000 人。零售銷售持平，但初領失業金降到 18.1 萬人，勞動市場仍不弱。美股上週收漲，台股加權指數約 3.84 萬點，仍低於 10 月高點約 4.99 萬點。"
+  "text": "美股上週在聖誕假期的薄量交易中走高，標普500週漲約1.8%，主要受美中貿易休戰延長六個月與大型權值股上漲帶動。但利率環境偏緊：10年期公債殖利率約5.03%，Fed 已在12月升息，市場預期1月再升的機率約86%。物價數據略高於預期，新屋銷售與消費者信心卻明顯轉弱，顯示股市靠題材撐盤，經濟內部有降溫跡象。假期期間成交量偏低，價格容易放大波動，這週先看 Fed 會議紀要的語氣。"
  },
- "fed": "Fed 12 月 9 日（台灣時間 10 日）一致決議升息 1 碼（0.25 個百分點），聯邦基金利率目標區間升至 4%至4.25%，是今年第二次升息。最新點陣圖（官員對未來利率的預測）顯示 2027 年中位數為 4.6%，等於明年還有兩次升息空間，較 9 月預測的 4.1%明顯上調。聲明強調通膨仍高、要讓物價回到 2%目標。下次會議在 2027 年 1 月 26 至 27 日（日期可能微調）。聖誕週沒有 Fed 會議，市場焦點在通膨與就業數據。",
+ "fed": "Fed 在12月9日升息一碼，根據12月26日報價的聯邦基金期貨，市場預期下次會議（美東時間1月27日決議，台灣時間1月28日凌晨）再升一碼的機率約86%，維持不變約14%，降息為0%，這個機率從11月底的64%一路升高。上週沒有 Fed 官員公開談話，市場把焦點放在12月8至9日會議的紀要，將於本週三（美東）公布，台灣時間12月31日凌晨3點。紀要會透露官員對後續升息步調的看法，若偏鷹派，殖利率與科技股估值承壓。",
  "lastWeek": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "region": "美國",
-   "event": "美國零售銷售（11 月）",
-   "actual": "月增 0.0%（約 7,487 億美元）",
-   "expected": null,
-   "prior": "+0.3%（上修）",
-   "read": "消費在 11 月停止成長，汽油站銷售下滑 5.3%拖累。但年增仍有 6.2%。消費降溫有助通膨降溫，但也要留意景氣放慢。"
+   "event": "11月核心PCE物價指數（PCE＝Fed最看重的通膨指標）年增率",
+   "actual": "3.4%",
+   "expected": "3.3%",
+   "prior": "3.3%",
+   "read": "高於預期。通膨降溫速度比市場想的慢，Fed 持續升息的理由更充分，對高估值科技股不利。"
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-23",
    "region": "美國",
-   "event": "美國初領失業金人數（12 月 12 日當週）",
-   "actual": "18.1 萬人",
-   "expected": "19.4 萬人",
-   "prior": "19.5 萬人",
-   "read": "低於預期，且與 57 年低點持平，顯示裁員少。就業市場韌性強，Fed 沒有急著降息的理由，對利率敏感的成長股不算好消息。"
+   "event": "2026年第3季GDP三次估計（年化季增率）",
+   "actual": "4.3%",
+   "expected": "4.3%",
+   "prior": "4.3%",
+   "read": "符合預期。經濟成長強勁、沒有被上調或下修，對利率走向影響中性。"
   },
   {
-   "date": "2026-12-17",
-   "region": "台灣",
-   "event": "台灣央行理監事會（第四季）",
-   "actual": "重貼現率升至 2.125%",
-   "expected": null,
-   "prior": "2%",
-   "read": "央行一致升息半碼（0.125 個百分點），是 2024 年 3 月以來首度升息，理由是通膨擴及更多商品服務。同步放寬房市信用管制。房貸利率與銀行存款利率將跟著調整。"
+   "date": "2026-12-23",
+   "region": "美國",
+   "event": "11月新屋銷售（年化戶數）",
+   "actual": "56.2萬戶",
+   "expected": "66萬戶",
+   "prior": "63.2萬戶（修正後）",
+   "read": "遠低於預期，月減11.1%。高利率正壓抑房市，營建、家居建材類股相對受影響。"
   },
   {
-   "date": "2026-12-18",
-   "region": "其他",
-   "event": "日本央行利率決議（12 月）",
-   "actual": "升至 1.5%",
-   "expected": "1.5%",
-   "prior": "1.25%",
-   "read": "符合預期，是 31 年來高點，今年第三次升息，投票 7 比 2。日圓升息後仍偏弱，日圓利差交易與日股波動值得留意，對台股外資動向有間接影響。"
-  }
- ],
- "nextWeek": [
-  {
-   "date": "2026-12-21",
-   "region": "台灣",
-   "event": "國銀新台幣存款牌告利率調升生效",
-   "expected": null,
-   "why": "央行升息後，台灣銀行等行庫存款牌告利率自今天起上調約 0.125 個百分點，定存族受惠，房貸族負擔略增，可能影響銀行與營建族群。"
+   "date": "2026-12-23",
+   "region": "美國",
+   "event": "11月耐久財訂單（初值，月增率）",
+   "actual": "-1.6%",
+   "expected": "+0.1%",
+   "prior": "+0.1%",
+   "read": "低於預期。扣除運輸後僅降0.2%，企業設備投資訂單轉弱，需觀察是否為單月波動。"
   },
   {
-   "date": "2026-12-21",
-   "region": "其他",
-   "event": "日本央行升息後新利率 1.5% 起算",
-   "expected": null,
-   "why": "新利率自今日生效。日本利率走高牽動日圓與全球資金流向，科技與出口類股對匯率變動較敏感。"
+   "date": "2026-12-23",
+   "region": "美國",
+   "event": "初領失業救濟金人數（12月19日當週）",
+   "actual": "18.1萬人",
+   "expected": "19萬人",
+   "prior": "18.1萬人",
+   "read": "低於預期，四週平均降至1969年以來最低。勞動市場依然偏緊，是Fed維持升息的支撐。"
   },
   {
    "date": "2026-12-22",
    "region": "美國",
-   "event": "美國 Conference Board 消費者信心指數（12 月）",
+   "event": "12月消費者信心指數（世界大型企業聯合會）",
+   "actual": "92.2",
    "expected": null,
-   "why": "反映民眾對就業與物價的感受，前值 103.3。信心走弱會加深景氣放慢疑慮，影響零售、消費電子等產業。"
-  },
-  {
-   "date": "2026-12-23",
-   "region": "美國",
-   "event": "美國第三季 GDP 第三次估計",
-   "expected": "年化 4.3%",
-   "why": "經濟成長率的最終修正值。若符合預期，代表第三季經濟仍強，利率短期較難下降，對科技股估值偏不利。"
-  },
-  {
-   "date": "2026-12-23",
-   "region": "美國",
-   "event": "美國 11 月 PCE 物價指數（Fed 最看重的通膨指標）",
-   "expected": "整體月增 0.0%、核心月增 0.2%",
-   "why": "10 月核心月增 0.3%。若核心降溫符合預期，可減輕明年繼續升息的壓力；若高於預期，利率疑慮升高，科技與成長股承壓。"
+   "prior": "102.4（修正後）",
+   "read": "單月大降10.2點，民眾對未來預期轉弱。若消費信心持續走低，零售與可選消費類股較易受壓。"
   },
   {
    "date": "2026-12-24",
+   "region": "其他",
+   "event": "日本12月東京核心CPI年增率",
+   "actual": "3.1%",
+   "expected": "3.2%",
+   "prior": "2.9%",
+   "read": "略低於預期但仍在高檔。日本央行升息的可能性持續，日圓變動可能影響亞洲股匯市。"
+  }
+ ],
+ "nextWeek": [
+  {
+   "date": "2026-12-28",
    "region": "美國",
-   "event": "美國初領失業金人數（12 月 19 日當週）",
-   "expected": "19.0 萬人",
-   "why": "前值 18.1 萬人。聖誕假期前的最後一份就業指標，若大幅上升，將被視為勞動市場轉弱的訊號。美股當天提早於美東下午 1 點收盤。"
+   "event": "12月達拉斯聯儲德州製造業調查",
+   "expected": null,
+   "why": "觀察美國區域製造業景氣，前值4.4。數字轉弱會加深市場對工業需求放緩的疑慮，影響台灣工業電腦與機械出口鏈。"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-29",
    "region": "美國",
-   "event": "美國股市聖誕節休市",
+   "event": "10月S&P/Case-Shiller 20大城市房價指數（年增率）",
+   "expected": "+2.4%",
+   "why": "前值2.6%，市場預期房價漲幅續降。高利率壓抑房市，與新屋銷售大減互相呼應，營建與房貸相關類股值得留意。"
+  },
+  {
+   "date": "2026-12-30",
+   "region": "美國",
+   "event": "12月芝加哥採購經理人指數（PMI）",
    "expected": null,
-   "why": "美股休市一天，台灣時間 12 月 25 日晚間至 26 日凌晨無美股參考，台股當日量能與外資動向可能偏清淡。"
+   "why": "前值57.4，屬景氣擴張區。可觀察年底製造業動能是否延續，與科技與工業類股的需求面相關。"
+  },
+  {
+   "date": "2026-12-31",
+   "region": "美國",
+   "event": "Fed 12月8至9日會議紀要（台灣時間凌晨3點）",
+   "expected": null,
+   "why": "可看出官員對後續升息幅度與時程的分歧。語氣偏鷹將推升殖利率，壓抑科技成長股；偏鴿則有助緩解估值壓力。"
+  },
+  {
+   "date": "2026-12-31",
+   "region": "美國",
+   "event": "初領失業救濟金人數（12月26日當週）",
+   "expected": null,
+   "why": "前值18.1萬人，處於極低水準。若維持低檔，代表就業市場仍強，市場對1月升息的預期不易降溫。"
+  },
+  {
+   "date": "2027-01-01",
+   "region": "美國",
+   "event": "美國股市元旦休市",
+   "expected": null,
+   "why": "休市一天，年初資金動向要等1月4日開盤才能觀察。台股元旦同樣休市。"
   }
  ],
  "sources": [
   {
-   "title": "Federal Reserve：2026 年 12 月 FOMC 聲明",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   "title": "Global Macro Week in Review: Dec. 21–25, 2026",
+   "url": "https://analysisofficial.substack.com/p/global-macro-week-in-review-dec-2125"
   },
   {
-   "title": "Federal Reserve：2026 年 12 月經濟預測摘要",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+   "title": "Economic Weekly December 24, 2026",
+   "url": "https://economicweekly.substack.com/p/economic-weekly-december-24-2026"
   },
   {
-   "title": "CNBC：Fed 12 月利率決議即時報導",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+   "title": "US jobless claims hold at 181,000 as four-week average falls to lowest since 1969",
+   "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026"
   },
   {
-   "title": "FXStreet：美國 11 月零售銷售",
-   "url": "https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+   "title": "January 2027 FOMC Meeting: Rate Probabilities",
+   "url": "https://www.frenzycap.com/fedwatch/2027-01-27"
   },
   {
-   "title": "Trading Economics：美國初領失業金",
-   "url": "https://tradingeconomics.com/united-states/jobless-claims"
-  },
-  {
-   "title": "StockAnalysis：日本央行 12 月升息至 1.5%",
-   "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
-  },
-  {
-   "title": "中央社：央行升息 國銀存款利率 12/21 起調整",
-   "url": "https://www.cna.com.tw/news/afe/202612180298.aspx"
-  },
-  {
-   "title": "Trading Economics：12 月 21 日當週展望",
-   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+   "title": "Key data and Fed signals to watch: PCE, GDP, and jobless claims",
+   "url": "https://in.investing.com/news/stock-market-news/key-data-and-fed-signals-to-watch-pce-gdp-and-jobless-claims-93CH-5768518"
   }
  ]
 }
