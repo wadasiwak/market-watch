@@ -143,7 +143,21 @@ export interface Flows {
   items: Record<string, { f: number[]; t: number[]; d: number[] }>
 }
 
+/** 每日盤勢點評：早上一則美股、傍晚一則台股（scripts/gen-daily.mjs） */
+export interface DailyEntry {
+  date: string // 發布日（台灣）
+  market: 'TW' | 'US'
+  session: string // 點評的交易日（該市場當地日期）
+  headline: string
+  tone: Stance
+  summary: string
+  points: { title: string; text: string; ids: string[] }[]
+  watch: string[]
+  sources: { title: string; url: string }[]
+}
+
 export interface AppData {
+  daily: { entries: DailyEntry[] }
   universe: Universe
   quotes: Quotes
   calendar: Calendar

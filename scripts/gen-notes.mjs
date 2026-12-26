@@ -13,7 +13,7 @@
 import { spawn } from 'node:child_process'
 import { join } from 'node:path'
 import { mkdirSync, readFileSync, appendFileSync, existsSync } from 'node:fs'
-import { ROOT, DATA, readJson, writeJson, pmap, todayTW } from './lib.mjs'
+import { ROOT, DATA, readJson, writeJson, pmap, todayTW, liveSources } from './lib.mjs'
 import { checkEntry } from './note-schema.mjs'
 
 const arg = (name, dflt) => {
@@ -108,21 +108,6 @@ function parseArray(text) {
 }
 
 // ───── 4. 驗證＋寫檔 ─────
-/** 來源網址實測：只有確定死掉（404/410/DNS 失敗）才剔除；403/429/逾時視為擋爬蟲，放行。 */
-async function liveSources(sources) {
-  const checked = await Promise.all(
-    sources.map(async (s) => {
-      try {
-        const r = await fetch(s.url, { headers: { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)' }, signal: AbortSignal.timeout(12000) })
-        return r.status === 404 || r.status === 410 ? null : s
-      } catch (e) {
-        return /ENOTFOUND|ERR_INVALID_URL/.test(String(e.cause?.code ?? e.message)) ? null : s
-      }
-    }),
-  )
-  return checked.filter(Boolean)
-}
-
 async function acceptEntry(raw, target) {
   const entry = { ...raw, date: today, kind: target.kind }
   delete entry.id

@@ -15,7 +15,7 @@ async function getJson<T>(name: string, fallback?: T): Promise<T> {
 }
 
 export async function loadAll(): Promise<AppData> {
-  const [universe, quotes, calendar, macro, notesIndex, revenue, fundamentals, flows] = await Promise.all([
+  const [universe, quotes, calendar, macro, notesIndex, revenue, fundamentals, flows, daily] = await Promise.all([
     getJson<AppData['universe']>('universe'),
     getJson<AppData['quotes']>('quotes'),
     getJson<AppData['calendar']>('calendar', { generatedAt: '', earnings: {} }),
@@ -24,8 +24,9 @@ export async function loadAll(): Promise<AppData> {
     getJson<AppData['revenue']>('revenue', {}),
     getJson<AppData['fundamentals']>('fundamentals', { generatedAt: '', officialDate: null, items: {} }),
     getJson<AppData['flows']>('flows', { generatedAt: '', dates: [], market: {}, items: {} }),
+    getJson<AppData['daily']>('daily', { entries: [] }),
   ])
-  return { universe, quotes, calendar, macro, notesIndex, revenue, fundamentals, flows }
+  return { universe, quotes, calendar, macro, notesIndex, revenue, fundamentals, flows, daily }
 }
 
 export const noteFile = (id: string) => id.replace(/[^\w-]/g, '_')

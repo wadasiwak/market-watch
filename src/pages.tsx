@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useState } from 'react'
-import type { AppData, Group, MacroRow, Note, NoteEntry } from './types'
+import type { AppData, DailyEntry, Group, MacroRow, Note, NoteEntry } from './types'
 import { KIND_LABEL, addDays, companyHref, dir, fmtDate, fmtPct, fmtPrice, fmtTime, loadNote, marketCap, todayTW } from './lib'
 import { DivergingBar, GroupTable, Pct, StanceChip, Star } from './ui'
 import { Chart } from './chart'
@@ -35,6 +35,7 @@ export function Home({ data }: { data: AppData }) {
 
       <TodayBrief data={data} />
       <JumpBar />
+      <DailyCard data={data} />
       <HeatTeaser data={data} />
       {macro && <MacroCard data={data} />}
       <FlowsCard data={data} />
@@ -86,6 +87,61 @@ function TodayBrief({ data }: { data: AppData }) {
   )
 }
 
+/** 每日盤勢點評：預設顯示最新一則，上方一排日期可切回前幾天（台股傍晚、美股早上各一則） */
+function DailyCard({ data }: { data: AppData }) {
+  const entries = data.daily.entries
+  const [pick, setPick] = useState(0)
+  if (!entries.length) return null
+  const e: DailyEntry = entries[Math.min(pick, entries.length - 1)]
+  const mkt = (m: DailyEntry['market']) => (m === 'TW' ? '台股' : '美股')
+  const toneClass = { 偏多: 'bull', 中性: 'neutral', 偏空: 'bear' }[e.tone]
+  return (
+    <section className="card daily" id="daily">
+      <header className="card-head">
+        <h2>📝 每日盤勢點評</h2>
+        <span className="muted small">台股收盤後、美股收盤後各一則</span>
+      </header>
+      <div className="daily-tabs" role="tablist" aria-label="選擇哪一天的點評">
+        {entries.slice(0, 8).map((x, i) => (
+          <button key={x.market + x.session} role="tab" aria-selected={i === pick} className={`chip link ${i === pick ? 'on' : ''}`} onClick={() => setPick(i)}>
+            {mkt(x.market)} {fmtDate(x.session)}
+          </button>
+        ))}
+      </div>
+      <h3 className="daily-headline">
+        <span className={`tag region-${e.market === 'TW' ? 'tw' : 'us'}`}>{mkt(e.market)}</span>
+        {e.headline}
+      </h3>
+      <p>
+        <span className={`chip stance ${toneClass}`}>盤面氣氛：{e.tone}</span> {gloss(e.summary)}
+      </p>
+      <ul className="daily-points">
+        {e.points.map((p, i) => (
+          <li key={i}>
+            <strong>{p.title}</strong>
+            <div>{gloss(p.text)}</div>
+            {p.ids.length > 0 && (
+              <div className="chips">
+                {p.ids.filter((id) => data.universe.companies[id]).map((id) => (
+                  <a key={id} className="chip link" href={companyHref(id)}>
+                    {data.universe.companies[id].name} <Pct v={data.quotes.quotes[id]?.pct ?? null} />
+                  </a>
+                ))}
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+      <h4>接下來看什麼</h4>
+      <ul className="daily-watch">
+        {e.watch.map((w, i) => <li key={i}>{gloss(w)}</li>)}
+      </ul>
+      <p className="muted small">{mkt(e.market)} {fmtDate(e.session)} 交易日的點評，{fmtDate(e.date)} 由 AI 輔助整理自公開資訊；只說明盤面與原因，不是投資建議。公司旁的漲跌是最新報價。</p>
+      <Sources list={e.sources} />
+    </section>
+  )
+}
+
 /** 首頁的類別強弱摘要：近一週最強與最弱各五個類別 */
 function HeatTeaser({ data }: { data: AppData }) {
   const { universe, quotes } = data
@@ -120,7 +176,7 @@ function HeatTeaser({ data }: { data: AppData }) {
 }
 
 /** 手機版首頁很長：摘要下方放一排可左右滑的快速跳轉（桌機隱藏）。站內是 hash 路由，不能用錨點連結，改用捲動 */
-const JUMPS: [string, string][] = [['heat-teaser', '類別強弱'], ['macro', '總經週報'], ['flows', '外資與量能'], ['earnings', '財報'], ['movers', '今日漲跌'], ['latest', '最新說明']]
+const JUMPS: [string, string][] = [['daily', '盤勢點評'], ['heat-teaser', '類別強弱'], ['macro', '總經週報'], ['flows', '外資與量能'], ['earnings', '財報'], ['movers', '今日漲跌'], ['latest', '最新說明']]
 function JumpBar() {
   return (
     <nav className="jumpbar" aria-label="本頁快速跳轉">
@@ -656,7 +712,7 @@ export function About({ data }: { data: AppData }) {
       <h2>免責聲明</h2>
       <ul>
         <li><strong>本站不是投資顧問，所有內容都不構成投資建議、推薦或買賣邀約。</strong>本站未經營證券投資顧問業務，也不提供個別的投資諮詢。</li>
-        <li>公司說明與總經週報由 <strong>AI 輔助撰寫</strong>，整理自公開資料。雖有自動檢查與來源連結，仍可能有錯誤、遺漏或過時之處，重要數字請以公司公告、公開資訊觀測站與交易所為準。</li>
+        <li>公司說明、每日盤勢點評與總經週報由 <strong>AI 輔助撰寫</strong>，整理自公開資料。雖有自動檢查與來源連結，仍可能有錯誤、遺漏或過時之處，重要數字請以公司公告、公開資訊觀測站與交易所為準。</li>
         <li>「觀點傾向（偏多／中性／偏空）」是對公司基本面與產業趨勢的整體看法，<strong>不是買賣訊號</strong>，也不預測股價。</li>
         <li>行情為 <strong>延遲報價</strong>，每個交易日更新數次，不是即時價格；財報日期可能為預估。</li>
         <li>榜單依市值排序，只代表公司規模，不代表投資價值。</li>

@@ -5,6 +5,7 @@ import { join } from 'node:path'
 import { DATA, readJson } from './lib.mjs'
 import { checkNoteFile } from './note-schema.mjs'
 import { checkMacro } from './gen-macro.mjs'
+import { checkDailyFile } from './gen-daily.mjs'
 
 const errors = []
 const warns = []
@@ -47,6 +48,10 @@ if (noNote.length) warns.push(`${noNote.length} 家還沒有說明`)
 // 總經週報
 if (existsSync(join(DATA, 'macro.json'))) checkMacro(readJson(join(DATA, 'macro.json'))).forEach((m) => errors.push(`macro: ${m}`))
 else warns.push('沒有 macro.json')
+
+// 每日盤勢點評
+if (existsSync(join(DATA, 'daily.json'))) checkDailyFile(readJson(join(DATA, 'daily.json')), universe.companies).forEach((m) => errors.push(`daily: ${m}`))
+else warns.push('沒有 daily.json')
 
 warns.forEach((w) => console.log('WARN  ' + w))
 errors.forEach((e) => console.log('ERROR ' + e))

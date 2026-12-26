@@ -15,6 +15,7 @@
 | `fundamentals.json` 本益比、殖利率、近四季 EPS、配息 | `fetch-calendar.mjs` | 證交所／櫃買 OpenAPI＋Yahoo | 本機 | 每日 2 次 |
 | `calendar.json` 財報日 | `fetch-calendar.mjs` | Yahoo quoteSummary（需 crumb） | 本機 | 每日 2 次 |
 | `notes/<id>.json` 公司說明 | `gen-notes.mjs` | `claude -p` + WebSearch | 本機 | 每次上限 12 家 |
+| `daily.json` 每日盤勢點評（保留 14 則） | `gen-daily.mjs` | 行情底稿＋`claude -p` + WebSearch | 本機 | 07:10 美股、18:40 台股（無新交易日略過） |
 | `macro.json` 總經週報 | `gen-macro.mjs` | `claude -p` + WebSearch | 本機 | 每週日 |
 | `notes-index.json` | `build-index.mjs` | 掃 notes/ | build 前自動 | — |
 

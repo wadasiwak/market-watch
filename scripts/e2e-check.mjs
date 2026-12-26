@@ -47,6 +47,7 @@ try {
   ok(!(await page.locator('.menu-btn').isVisible()) && (await page.locator('.top nav').isVisible()) && !(await page.locator('.jumpbar').isVisible()), '桌機版選單攤開、沒有選單按鈕')
   ok(await page.locator('#brief').innerText().then((t) => t.includes('大盤') && t.includes('類別')), '首頁有一分鐘摘要')
   ok((await page.locator('#macro table.macro tbody tr').count()) >= 3, '總經週報上週數據 ≥ 3 列')
+  ok((await page.locator('#daily .daily-points li').count()) >= 3 && (await page.locator('#daily .chip.stance').innerText()).startsWith('盤面氣氛'), '每日盤勢點評有焦點與氣氛標籤')
   ok((await page.locator('#earnings .agenda li').count()) >= 1, '近期財報有內容')
   ok(await page.locator('footer').innerText().then((t) => t.includes('不構成任何投資建議')), '頁尾有免責聲明')
   await page.screenshot({ path: join(SHOTS, '1-home.png'), fullPage: true })

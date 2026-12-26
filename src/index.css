@@ -268,6 +268,16 @@ html.font-big { font-size: 20.5px; }
 .brief ul { list-style: none; padding: 0; margin: 0; }
 .brief li { padding: 0.22rem 0; font-size: 1.02rem; }
 
+/* ───── 每日盤勢點評 ───── */
+.daily-tabs { display: flex; gap: 0.4rem; overflow-x: auto; padding-bottom: 0.3rem; margin-bottom: 0.4rem; scrollbar-width: thin; }
+.daily-tabs .chip.on { background: var(--ink); color: var(--card); }
+.daily-headline { font-size: 1.15rem; margin: 0.3rem 0 0.5rem; line-height: 1.4; }
+.daily-points { list-style: none; padding: 0; margin: 0.6rem 0; }
+.daily-points li { padding: 0.6rem 0; border-top: 1px solid var(--line); }
+.daily-points .chips .chip { display: inline-flex; gap: 0.35rem; align-items: baseline; }
+.daily-watch { margin: 0.3rem 0 0.6rem; padding-left: 1.2rem; }
+.daily-watch li { padding: 0.12rem 0; }
+
 /* ───── 名詞小辭典 ───── */
 button.term { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: help; border-bottom: 1.5px dotted var(--accent); line-height: inherit; }
 button.term:hover { color: var(--accent); }

@@ -89,3 +89,18 @@ export function rocDate(s) {
 }
 
 export const todayTW = () => new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10)
+
+/** 來源網址實測：只有確定死掉（404/410/DNS 失敗）才剔除；403/429/逾時視為擋爬蟲，放行。 */
+export async function liveSources(sources) {
+  const checked = await Promise.all(
+    sources.map(async (s) => {
+      try {
+        const r = await fetch(s.url, { headers: { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)' }, signal: AbortSignal.timeout(12000) })
+        return r.status === 404 || r.status === 410 ? null : s
+      } catch (e) {
+        return /ENOTFOUND|ERR_INVALID_URL/.test(String(e.cause?.code ?? e.message)) ? null : s
+      }
+    }),
+  )
+  return checked.filter(Boolean)
+}
