@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-30T14:43:56.403Z",
- "officialDate": "2026-12-29",
+ "generatedAt": "2026-12-30T23:13:17.473Z",
+ "officialDate": "2026-12-30",
  "items": {
   "1101": {
-   "pe": 69.14,
+   "pe": 69,
    "pb": 0.77,
    "yield": 3.31,
    "epsTtm": 0.29,
@@ -73,9 +73,9 @@
    "official": true
   },
   "1103": {
-   "pe": 12.92,
+   "pe": 12.76,
    "pb": 0.43,
-   "yield": 4.19,
+   "yield": 4.24,
    "epsTtm": 0.99,
    "divRate": 0.52,
    "exDiv": "2026-07-23",
@@ -102,10 +102,10 @@
    "official": true
   },
   "1104": {
-   "pe": 9.98,
-   "pb": 0.71,
-   "yield": 7.33,
-   "epsTtm": 2.53,
+   "pe": 9.92,
+   "pb": 0.7,
+   "yield": 7.37,
+   "epsTtm": 2.51,
    "divRate": 1.85,
    "exDiv": "2026-06-24",
    "quarters": [
@@ -147,9 +147,9 @@
    "official": true
   },
   "1210": {
-   "pe": 12.34,
+   "pe": 12.29,
    "pb": 1.62,
-   "yield": 5.75,
+   "yield": 5.77,
    "epsTtm": 4.21,
    "divRate": 3,
    "exDiv": "2026-08-07",
@@ -182,10 +182,10 @@
    "official": true
   },
   "1215": {
-   "pe": 13.56,
-   "pb": 2.69,
-   "yield": 6.51,
-   "epsTtm": 7.92,
+   "pe": 13.62,
+   "pb": 2.71,
+   "yield": 6.48,
+   "epsTtm": 7.96,
    "divRate": 7,
    "exDiv": "2026-05-27",
    "quarters": [
@@ -217,10 +217,10 @@
    "official": true
   },
   "1216": {
-   "pe": 18.22,
-   "pb": 3.02,
-   "yield": 3.9,
-   "epsTtm": 4.2,
+   "pe": 18.48,
+   "pb": 3.06,
+   "yield": 3.85,
+   "epsTtm": 4.26,
    "divRate": 3,
    "exDiv": "2026-07-30",
    "quarters": [
@@ -252,10 +252,10 @@
    "official": true
   },
   "1229": {
-   "pe": 13.31,
-   "pb": 1.18,
-   "yield": 4.65,
-   "epsTtm": 3.23,
+   "pe": 13.47,
+   "pb": 1.19,
+   "yield": 4.6,
+   "epsTtm": 3.27,
    "divRate": 1.8,
    "exDiv": "2026-07-08",
    "quarters": [
@@ -281,9 +281,9 @@
    "official": true
   },
   "1232": {
-   "pe": 16.17,
-   "pb": 4.47,
-   "yield": 4.26,
+   "pe": 16.46,
+   "pb": 4.55,
+   "yield": 4.19,
    "epsTtm": 10.43,
    "divRate": 7.2,
    "exDiv": "2026-06-15",
@@ -294,7 +294,7 @@
    "pe": 11.28,
    "pb": 1.59,
    "yield": 0.96,
-   "epsTtm": 4.58,
+   "epsTtm": 4.57,
    "divRate": 2.86,
    "exDiv": "2026-07-15",
    "quarters": [
@@ -314,10 +314,10 @@
    "official": true
   },
   "1301": {
-   "pe": 22.65,
+   "pe": 22.8,
    "pb": 0.56,
-   "yield": 0.84,
-   "epsTtm": 2.64,
+   "yield": 0.83,
+   "epsTtm": 2.66,
    "divRate": 0.5,
    "exDiv": "2026-06-30",
    "quarters": [
@@ -349,10 +349,10 @@
    "official": true
   },
   "1303": {
-   "pe": 17.77,
-   "pb": 2.83,
-   "yield": 0.42,
-   "epsTtm": 10.67,
+   "pe": 18.15,
+   "pb": 2.89,
+   "yield": 0.41,
+   "epsTtm": 10.9,
    "divRate": 0.8,
    "exDiv": "2026-07-08",
    "quarters": [
@@ -379,9 +379,9 @@
   },
   "1312": {
    "pe": null,
-   "pb": 0.45,
+   "pb": 0.46,
    "yield": null,
-   "epsTtm": -3.93,
+   "epsTtm": -3.99,
    "divRate": null,
    "exDiv": "2023-07-27",
    "quarters": [
@@ -414,9 +414,9 @@
   },
   "1314": {
    "pe": null,
-   "pb": 0.36,
+   "pb": 0.35,
    "yield": null,
-   "epsTtm": -0.82,
+   "epsTtm": -0.8,
    "divRate": null,
    "exDiv": "2022-06-27",
    "quarters": [
@@ -442,9 +442,9 @@
    "official": true
   },
   "1319": {
-   "pe": 11.68,
-   "pb": 1.6,
-   "yield": 6.66,
+   "pe": 11.77,
+   "pb": 1.61,
+   "yield": 6.61,
    "epsTtm": 6.43,
    "divRate": 5,
    "exDiv": "2026-06-22",
@@ -477,10 +477,10 @@
    "official": true
   },
   "1326": {
-   "pe": 21.24,
+   "pe": 21.41,
    "pb": 0.62,
-   "yield": 0.95,
-   "epsTtm": 2.98,
+   "yield": 0.94,
+   "epsTtm": 3,
    "divRate": 0.6,
    "exDiv": "2026-06-24",
    "quarters": [
@@ -512,9 +512,9 @@
    "official": true
   },
   "1402": {
-   "pe": 12.25,
+   "pe": 12.28,
    "pb": 0.59,
-   "yield": 4.79,
+   "yield": 4.78,
    "epsTtm": 2.26,
    "divRate": 1.25,
    "exDiv": "2026-07-14",
@@ -547,10 +547,10 @@
    "official": true
   },
   "1409": {
-   "pe": 9.59,
-   "pb": 0.63,
-   "yield": 4.29,
-   "epsTtm": 2.18,
+   "pe": 9.84,
+   "pb": 0.65,
+   "yield": 4.18,
+   "epsTtm": 2.24,
    "divRate": 0.9,
    "exDiv": "2026-08-27",
    "quarters": [
@@ -576,9 +576,9 @@
    "official": true
   },
   "1434": {
-   "pe": 17.41,
+   "pe": 17.47,
    "pb": 0.39,
-   "yield": 3.3,
+   "yield": 3.29,
    "epsTtm": 0.86,
    "divRate": 0.5,
    "exDiv": "2026-07-16",
@@ -586,10 +586,10 @@
    "official": true
   },
   "1476": {
-   "pe": 15.37,
-   "pb": 3.35,
-   "yield": 3.99,
-   "epsTtm": 24.45,
+   "pe": 15.3,
+   "pb": 3.34,
+   "yield": 4.01,
+   "epsTtm": 24.35,
    "divRate": 15,
    "exDiv": "2026-06-17",
    "quarters": [
@@ -621,9 +621,9 @@
    "official": true
   },
   "1477": {
-   "pe": 18.68,
-   "pb": 5.25,
-   "yield": 5.3,
+   "pe": 18.65,
+   "pb": 5.24,
+   "yield": 5.31,
    "epsTtm": 15.06,
    "divRate": 15,
    "exDiv": "2026-08-17",
@@ -656,9 +656,9 @@
    "official": true
   },
   "1504": {
-   "pe": 21.55,
+   "pe": 21.59,
    "pb": 1.48,
-   "yield": 3.28,
+   "yield": 3.27,
    "epsTtm": 2.82,
    "divRate": 2,
    "exDiv": "2026-06-17",
@@ -691,10 +691,10 @@
    "official": true
   },
   "1519": {
-   "pe": 43.83,
-   "pb": 22.04,
-   "yield": 1.79,
-   "epsTtm": 15.28,
+   "pe": 42.46,
+   "pb": 21.35,
+   "yield": 1.85,
+   "epsTtm": 14.8,
    "divRate": 11,
    "exDiv": "2026-08-05",
    "quarters": [
@@ -726,10 +726,10 @@
    "official": true
   },
   "1560": {
-   "pe": 44.54,
-   "pb": 8.67,
-   "yield": 0.83,
-   "epsTtm": 13.33,
+   "pe": 43.94,
+   "pb": 8.55,
+   "yield": 0.84,
+   "epsTtm": 13.15,
    "divRate": 4.94,
    "exDiv": "2026-07-16",
    "quarters": [
@@ -761,9 +761,9 @@
    "official": true
   },
   "1590": {
-   "pe": 18.47,
-   "pb": 3.55,
-   "yield": 2.83,
+   "pe": 18.29,
+   "pb": 3.51,
+   "yield": 2.85,
    "epsTtm": 55.75,
    "divRate": 30.01,
    "exDiv": "2026-07-23",
@@ -796,9 +796,9 @@
    "official": true
   },
   "1605": {
-   "pe": 6.01,
-   "pb": 0.62,
-   "yield": 1.71,
+   "pe": 6.09,
+   "pb": 0.63,
+   "yield": 1.69,
    "epsTtm": 4.86,
    "divRate": 0.5,
    "exDiv": "2026-06-11",
@@ -854,10 +854,10 @@
    "official": true
   },
   "1609": {
-   "pe": 10.55,
-   "pb": 1.13,
-   "yield": 2.51,
-   "epsTtm": 2.56,
+   "pe": 10.63,
+   "pb": 1.14,
+   "yield": 2.5,
+   "epsTtm": 2.58,
    "divRate": 0.7,
    "exDiv": "2026-06-23",
    "quarters": [
@@ -889,10 +889,10 @@
    "official": true
   },
   "1612": {
-   "pe": 7.42,
+   "pe": 7.47,
    "pb": 0.85,
-   "yield": 9.01,
-   "epsTtm": 3.71,
+   "yield": 8.94,
+   "epsTtm": 3.74,
    "divRate": 2.5,
    "exDiv": "2026-07-02",
    "quarters": [
@@ -924,10 +924,10 @@
    "official": true
   },
   "1623": {
-   "pe": 16.24,
-   "pb": 2.72,
-   "yield": 4.51,
-   "epsTtm": 11.27,
+   "pe": 16.47,
+   "pb": 2.75,
+   "yield": 4.44,
+   "epsTtm": 11.43,
    "divRate": 8,
    "exDiv": "2026-03-24",
    "quarters": [
@@ -959,10 +959,10 @@
    "official": true
   },
   "1717": {
-   "pe": 25.73,
-   "pb": 1.73,
-   "yield": 2.1,
-   "epsTtm": 1.86,
+   "pe": 25.62,
+   "pb": 1.72,
+   "yield": 2.11,
+   "epsTtm": 1.85,
    "divRate": 1,
    "exDiv": "2026-04-24",
    "quarters": [
@@ -994,9 +994,9 @@
    "official": true
   },
   "1722": {
-   "pe": 117.83,
+   "pe": 117.17,
    "pb": 0.63,
-   "yield": 5.66,
+   "yield": 5.69,
    "epsTtm": 0.3,
    "divRate": 2,
    "exDiv": "2026-08-25",
@@ -1029,9 +1029,9 @@
    "official": true
   },
   "1736": {
-   "pe": 9.44,
-   "pb": 2.27,
-   "yield": 4.11,
+   "pe": 9.35,
+   "pb": 2.25,
+   "yield": 4.15,
    "epsTtm": 11.6,
    "divRate": 4.5,
    "exDiv": "2026-08-04",
@@ -1064,10 +1064,10 @@
    "official": true
   },
   "1773": {
-   "pe": 15.72,
-   "pb": 3.33,
-   "yield": 2.95,
-   "epsTtm": 8.58,
+   "pe": 15.84,
+   "pb": 3.36,
+   "yield": 2.93,
+   "epsTtm": 8.64,
    "divRate": 4,
    "exDiv": "2026-06-17",
    "quarters": [
@@ -1099,10 +1099,10 @@
    "official": true
   },
   "1795": {
-   "pe": 19.06,
-   "pb": 1.7,
-   "yield": 1.7,
-   "epsTtm": 8.39,
+   "pe": 19.12,
+   "pb": 1.71,
+   "yield": 1.69,
+   "epsTtm": 8.41,
    "divRate": 2.57,
    "exDiv": "2026-08-31",
    "quarters": [
@@ -1134,7 +1134,7 @@
    "official": true
   },
   "1802": {
-   "pe": 30.59,
+   "pe": 30.53,
    "pb": 2.74,
    "yield": null,
    "epsTtm": 1.7,
@@ -1163,9 +1163,9 @@
    "official": true
   },
   "1806": {
-   "pe": 604,
+   "pe": 607,
    "pb": 0.44,
-   "yield": 2.48,
+   "yield": 2.47,
    "epsTtm": 0.01,
    "divRate": 0.15,
    "exDiv": "2026-07-23",
@@ -1192,9 +1192,9 @@
    "official": true
   },
   "1809": {
-   "pe": 146.75,
-   "pb": 1.67,
-   "yield": 0.85,
+   "pe": 145,
+   "pb": 1.65,
+   "yield": 0.86,
    "epsTtm": 0.2,
    "divRate": 0.25,
    "exDiv": "2026-07-23",
@@ -1221,10 +1221,10 @@
    "official": true
   },
   "1810": {
-   "pe": 4.94,
+   "pe": 4.92,
    "pb": 0.63,
-   "yield": 1.12,
-   "epsTtm": 3.57,
+   "yield": 1.13,
+   "epsTtm": 3.55,
    "divRate": 0.2,
    "exDiv": "2026-06-12",
    "quarters": [
@@ -1244,10 +1244,10 @@
    "official": true
   },
   "1817": {
-   "pe": 8,
-   "pb": 1.19,
-   "yield": 5.57,
-   "epsTtm": 4.91,
+   "pe": 7.96,
+   "pb": 1.18,
+   "yield": 5.6,
+   "epsTtm": 4.89,
    "divRate": 4,
    "exDiv": "2026-12-21",
    "quarters": [
@@ -1279,10 +1279,10 @@
    "official": true
   },
   "1903": {
-   "pe": 42.14,
-   "pb": 1.52,
+   "pe": 41.77,
+   "pb": 1.51,
    "yield": null,
-   "epsTtm": 0.95,
+   "epsTtm": 0.94,
    "divRate": null,
    "exDiv": null,
    "quarters": [
@@ -1308,10 +1308,10 @@
    "official": true
   },
   "1904": {
-   "pe": 7.8,
-   "pb": 0.67,
-   "yield": 2.37,
-   "epsTtm": 2.42,
+   "pe": 7.92,
+   "pb": 0.68,
+   "yield": 2.34,
+   "epsTtm": 2.46,
    "divRate": 0.45,
    "exDiv": "2026-06-22",
    "quarters": [
@@ -1360,10 +1360,10 @@
    "official": true
   },
   "1907": {
-   "pe": 14.58,
+   "pe": 14.7,
    "pb": 0.41,
-   "yield": 4.16,
-   "epsTtm": 1.65,
+   "yield": 4.12,
+   "epsTtm": 1.66,
    "divRate": 1,
    "exDiv": "2026-07-13",
    "quarters": [
@@ -1424,9 +1424,9 @@
    "official": true
   },
   "2002": {
-   "pe": 432.5,
+   "pe": 435,
    "pb": 0.88,
-   "yield": 0.87,
+   "yield": 0.86,
    "epsTtm": 0.03,
    "divRate": 0.15,
    "exDiv": "2026-07-24",
@@ -1459,9 +1459,9 @@
    "official": true
   },
   "2006": {
-   "pe": 10.62,
-   "pb": 1.81,
-   "yield": 4.83,
+   "pe": 10.89,
+   "pb": 1.85,
+   "yield": 4.71,
    "epsTtm": 8.35,
    "divRate": 4.3,
    "exDiv": "2026-03-20",
@@ -1529,9 +1529,9 @@
    "official": true
   },
   "2027": {
-   "pe": 8.08,
-   "pb": 1.3,
-   "yield": 3.22,
+   "pe": 8.22,
+   "pb": 1.33,
+   "yield": 3.16,
    "epsTtm": 5.47,
    "divRate": 1.5,
    "exDiv": "2026-07-14",
@@ -1564,10 +1564,10 @@
    "official": true
   },
   "2049": {
-   "pe": 45.12,
-   "pb": 3.47,
-   "yield": 0.5,
-   "epsTtm": 8.79,
+   "pe": 43.76,
+   "pb": 3.36,
+   "yield": 0.52,
+   "epsTtm": 8.52,
    "divRate": 2,
    "exDiv": "2026-07-08",
    "quarters": [
@@ -1599,8 +1599,8 @@
    "official": true
   },
   "2101": {
-   "pe": 3.39,
-   "pb": 1.13,
+   "pe": 3.38,
+   "pb": 1.12,
    "yield": 2.81,
    "epsTtm": 7.19,
    "divRate": 1.3,
@@ -1634,10 +1634,10 @@
    "official": true
   },
   "2103": {
-   "pe": 7.09,
-   "pb": 0.75,
-   "yield": 1.34,
-   "epsTtm": 2.83,
+   "pe": 7.16,
+   "pb": 0.76,
+   "yield": 1.32,
+   "epsTtm": 2.86,
    "divRate": 0.27,
    "exDiv": "2026-06-24",
    "quarters": [
@@ -1663,10 +1663,10 @@
    "official": true
   },
   "2105": {
-   "pe": 16.83,
+   "pe": 16.74,
    "pb": 1.02,
-   "yield": 6.41,
-   "epsTtm": 1.67,
+   "yield": 6.44,
+   "epsTtm": 1.66,
    "divRate": 1.8,
    "exDiv": "2026-06-17",
    "quarters": [
@@ -1727,10 +1727,10 @@
    "official": true
   },
   "2108": {
-   "pe": 13,
-   "pb": 0.81,
-   "yield": 4.05,
-   "epsTtm": 1.9,
+   "pe": 13.18,
+   "pb": 0.82,
+   "yield": 3.99,
+   "epsTtm": 1.93,
    "divRate": 1,
    "exDiv": "2026-03-26",
    "quarters": [
@@ -1756,10 +1756,10 @@
    "official": true
   },
   "2204": {
-   "pe": 8.09,
+   "pe": 8.15,
    "pb": 0.67,
-   "yield": 7.62,
-   "epsTtm": 5.92,
+   "yield": 7.56,
+   "epsTtm": 5.96,
    "divRate": 3.6,
    "exDiv": "2026-07-23",
    "quarters": [
@@ -1791,10 +1791,10 @@
    "official": true
   },
   "2206": {
-   "pe": 10.51,
-   "pb": 1.68,
-   "yield": 5.15,
-   "epsTtm": 5.54,
+   "pe": 10.6,
+   "pb": 1.69,
+   "yield": 5.11,
+   "epsTtm": 5.59,
    "divRate": 3.06,
    "exDiv": "2026-07-22",
    "quarters": [
@@ -1826,10 +1826,10 @@
    "official": true
   },
   "2207": {
-   "pe": 13.95,
-   "pb": 3.43,
-   "yield": 3.5,
-   "epsTtm": 40.89,
+   "pe": 13.93,
+   "pb": 3.42,
+   "yield": 3.51,
+   "epsTtm": 40.82,
    "divRate": 20,
    "exDiv": "2026-06-12",
    "quarters": [
@@ -1878,9 +1878,9 @@
    "official": true
   },
   "2303": {
-   "pe": 12.53,
-   "pb": 2.26,
-   "yield": 3.08,
+   "pe": 12.41,
+   "pb": 2.24,
+   "yield": 3.11,
    "epsTtm": 6.7,
    "divRate": 2.61,
    "exDiv": "2026-07-08",
@@ -1913,9 +1913,9 @@
    "official": true
   },
   "2308": {
-   "pe": 33.03,
-   "pb": 8.98,
-   "yield": 1.05,
+   "pe": 32.73,
+   "pb": 8.9,
+   "yield": 1.06,
    "epsTtm": 33.24,
    "divRate": 11.6,
    "exDiv": "2026-06-17",
@@ -1948,10 +1948,10 @@
    "official": true
   },
   "2313": {
-   "pe": 31.46,
-   "pb": 3.93,
-   "yield": 1.47,
-   "epsTtm": 6.19,
+   "pe": 30.79,
+   "pb": 3.84,
+   "yield": 1.51,
+   "epsTtm": 6.06,
    "divRate": 2.78,
    "exDiv": "2026-06-02",
    "quarters": [
@@ -1983,10 +1983,10 @@
    "official": true
   },
   "2317": {
-   "pe": 13.85,
-   "pb": 1.63,
-   "yield": 3.13,
-   "epsTtm": 16.42,
+   "pe": 13.64,
+   "pb": 1.6,
+   "yield": 3.18,
+   "epsTtm": 16.17,
    "divRate": 7.17,
    "exDiv": "2026-07-02",
    "quarters": [
@@ -2018,10 +2018,10 @@
    "official": true
   },
   "2327": {
-   "pe": 19.42,
-   "pb": 3.7,
-   "yield": 1.76,
-   "epsTtm": 17.55,
+   "pe": 19.28,
+   "pb": 3.67,
+   "yield": 1.77,
+   "epsTtm": 17.42,
    "divRate": 6,
    "exDiv": "2026-06-12",
    "quarters": [
@@ -2053,10 +2053,10 @@
    "official": true
   },
   "2330": {
-   "pe": 21.78,
-   "pb": 7.93,
-   "yield": 1.03,
-   "epsTtm": 97.47,
+   "pe": 22.14,
+   "pb": 8.06,
+   "yield": 1.01,
+   "epsTtm": 99.06,
    "divRate": 26,
    "exDiv": "2027-03-11",
    "quarters": [
@@ -2088,10 +2088,10 @@
    "official": true
   },
   "2337": {
-   "pe": 5.96,
-   "pb": 1.64,
+   "pe": 6.03,
+   "pb": 1.66,
    "yield": null,
-   "epsTtm": 9.98,
+   "epsTtm": 10.1,
    "divRate": null,
    "exDiv": "2024-06-24",
    "quarters": [
@@ -2124,7 +2124,7 @@
   },
   "2342": {
    "pe": null,
-   "pb": 2.06,
+   "pb": 2.07,
    "yield": null,
    "epsTtm": -0.47,
    "divRate": 0.3,
@@ -2193,10 +2193,10 @@
    "official": true
   },
   "2345": {
-   "pe": 23.41,
-   "pb": 11.65,
+   "pe": 23.34,
+   "pb": 11.62,
    "yield": 0.88,
-   "epsTtm": 72.25,
+   "epsTtm": 72.04,
    "divRate": 14.94,
    "exDiv": "2026-07-30",
    "quarters": [
@@ -2228,10 +2228,10 @@
    "official": true
   },
   "2347": {
-   "pe": 8.52,
-   "pb": 1.33,
-   "yield": 5.67,
-   "epsTtm": 8.7,
+   "pe": 8.63,
+   "pb": 1.35,
+   "yield": 5.59,
+   "epsTtm": 8.82,
    "divRate": 4.2,
    "exDiv": "2026-07-13",
    "quarters": [
@@ -2263,9 +2263,9 @@
    "official": true
   },
   "2356": {
-   "pe": 13.61,
-   "pb": 1.84,
-   "yield": 4.82,
+   "pe": 13.46,
+   "pb": 1.82,
+   "yield": 4.87,
    "epsTtm": 3.03,
    "divRate": 2,
    "exDiv": "2026-07-15",
@@ -2292,9 +2292,9 @@
    "official": true
   },
   "2357": {
-   "pe": 9.7,
-   "pb": 1.71,
-   "yield": 5.2,
+   "pe": 9.6,
+   "pb": 1.69,
+   "yield": 5.25,
    "epsTtm": 82.46,
    "divRate": 42,
    "exDiv": "2026-07-01",
@@ -2321,9 +2321,9 @@
    "official": true
   },
   "2360": {
-   "pe": 23.02,
-   "pb": 10.26,
-   "yield": 2.09,
+   "pe": 23.17,
+   "pb": 10.32,
+   "yield": 2.07,
    "epsTtm": 40.5,
    "divRate": 19.5,
    "exDiv": "2026-06-17",
@@ -2356,10 +2356,10 @@
    "official": true
   },
   "2368": {
-   "pe": 19.16,
-   "pb": 6.31,
-   "yield": 1.53,
-   "epsTtm": 33.78,
+   "pe": 18.65,
+   "pb": 6.14,
+   "yield": 1.58,
+   "epsTtm": 32.88,
    "divRate": 9.8,
    "exDiv": "2026-06-23",
    "quarters": [
@@ -2391,10 +2391,10 @@
    "official": true
   },
   "2379": {
-   "pe": 31.46,
-   "pb": 8.58,
-   "yield": 2.75,
-   "epsTtm": 28.37,
+   "pe": 31.7,
+   "pb": 8.64,
+   "yield": 2.73,
+   "epsTtm": 28.59,
    "divRate": 25,
    "exDiv": "2026-09-08",
    "quarters": [
@@ -2426,10 +2426,10 @@
    "official": true
   },
   "2382": {
-   "pe": 11.91,
-   "pb": 3.48,
-   "yield": 5.34,
-   "epsTtm": 22.06,
+   "pe": 11.79,
+   "pb": 3.44,
+   "yield": 5.4,
+   "epsTtm": 21.83,
    "divRate": 15.6,
    "exDiv": "2026-07-16",
    "quarters": [
@@ -2461,10 +2461,10 @@
    "official": true
   },
   "2383": {
-   "pe": 37.12,
-   "pb": 16.9,
-   "yield": 0.72,
-   "epsTtm": 93.29,
+   "pe": 36.58,
+   "pb": 16.66,
+   "yield": 0.73,
+   "epsTtm": 91.95,
    "divRate": 25,
    "exDiv": "2026-08-28",
    "quarters": [
@@ -2496,9 +2496,9 @@
    "official": true
   },
   "2395": {
-   "pe": 42.43,
-   "pb": 11.63,
-   "yield": 1.33,
+   "pe": 40.76,
+   "pb": 11.17,
+   "yield": 1.39,
    "epsTtm": 19.65,
    "divRate": 11.16,
    "exDiv": "2026-07-17",
@@ -2560,10 +2560,10 @@
    "official": true
   },
   "2408": {
-   "pe": 5.67,
-   "pb": 2.42,
-   "yield": 0.47,
-   "epsTtm": 50.82,
+   "pe": 5.59,
+   "pb": 2.38,
+   "yield": 0.48,
+   "epsTtm": 50.11,
    "divRate": 1.35,
    "exDiv": "2026-07-07",
    "quarters": [
@@ -2595,9 +2595,9 @@
    "official": true
   },
   "2409": {
-   "pe": 266.88,
-   "pb": 1.06,
-   "yield": 1.87,
+   "pe": 268.75,
+   "pb": 1.07,
+   "yield": 1.86,
    "epsTtm": 0.08,
    "divRate": 0.4,
    "exDiv": "2026-07-30",
@@ -2630,9 +2630,9 @@
    "official": true
   },
   "2412": {
-   "pe": 31.56,
-   "pb": 3.53,
-   "yield": 3.02,
+   "pe": 32.11,
+   "pb": 3.59,
+   "yield": 2.97,
    "epsTtm": 5.44,
    "divRate": 5.2,
    "exDiv": "2026-07-09",
@@ -2665,10 +2665,10 @@
    "official": true
   },
   "2421": {
-   "pe": 12.59,
-   "pb": 3.15,
-   "yield": 4.16,
-   "epsTtm": 10.19,
+   "pe": 12.79,
+   "pb": 3.2,
+   "yield": 4.09,
+   "epsTtm": 10.35,
    "divRate": 5.24,
    "exDiv": "2026-06-10",
    "quarters": [
@@ -2700,9 +2700,9 @@
    "official": true
   },
   "2441": {
-   "pe": 13.99,
-   "pb": 1.91,
-   "yield": 3.26,
+   "pe": 14.22,
+   "pb": 1.94,
+   "yield": 3.21,
    "epsTtm": 6.48,
    "divRate": 3.01,
    "exDiv": "2026-08-27",
@@ -2735,10 +2735,10 @@
    "official": true
   },
   "2449": {
-   "pe": 22.71,
-   "pb": 3.34,
-   "yield": 0.88,
-   "epsTtm": 7.5,
+   "pe": 22.31,
+   "pb": 3.28,
+   "yield": 0.89,
+   "epsTtm": 7.37,
    "divRate": 1,
    "exDiv": "2026-07-28",
    "quarters": [
@@ -2770,10 +2770,10 @@
    "official": true
   },
   "2451": {
-   "pe": 4.31,
+   "pe": 4.3,
    "pb": 2.86,
    "yield": 3.91,
-   "epsTtm": 69.76,
+   "epsTtm": 69.64,
    "divRate": 11.78,
    "exDiv": "2026-06-25",
    "quarters": [
@@ -2799,10 +2799,10 @@
    "official": true
   },
   "2454": {
-   "pe": 59.11,
-   "pb": 12.61,
-   "yield": 1.46,
-   "epsTtm": 62.2,
+   "pe": 59.84,
+   "pb": 12.77,
+   "yield": 1.44,
+   "epsTtm": 62.96,
    "divRate": 53.5,
    "exDiv": "2027-01-05",
    "quarters": [
@@ -2834,9 +2834,9 @@
    "official": true
   },
   "2455": {
-   "pe": 57.03,
-   "pb": 12.48,
-   "yield": 0.92,
+   "pe": 56.83,
+   "pb": 12.43,
+   "yield": 0.93,
    "epsTtm": 4.97,
    "divRate": 2.62,
    "exDiv": "2026-06-26",
@@ -2869,10 +2869,10 @@
    "official": true
   },
   "2459": {
-   "pe": 12.54,
+   "pe": 12.5,
    "pb": 1.05,
-   "yield": 6.98,
-   "epsTtm": 4.79,
+   "yield": 7,
+   "epsTtm": 4.77,
    "divRate": 4.2,
    "exDiv": "2026-06-16",
    "quarters": [
@@ -2904,10 +2904,10 @@
    "official": true
   },
   "2464": {
-   "pe": 65.9,
-   "pb": 5.77,
+   "pe": 66.72,
+   "pb": 5.84,
    "yield": 0.23,
-   "epsTtm": 3.22,
+   "epsTtm": 3.26,
    "divRate": 0.47,
    "exDiv": "2026-09-02",
    "quarters": [
@@ -2939,10 +2939,10 @@
    "official": true
   },
   "2467": {
-   "pe": 21.29,
-   "pb": 2.7,
-   "yield": 2.13,
-   "epsTtm": 5.08,
+   "pe": 20.76,
+   "pb": 2.64,
+   "yield": 2.18,
+   "epsTtm": 4.95,
    "divRate": 5.5,
    "exDiv": "2026-06-18",
    "quarters": [
@@ -2974,10 +2974,10 @@
    "official": true
   },
   "2471": {
-   "pe": 18.36,
-   "pb": 4.64,
-   "yield": 3.61,
-   "epsTtm": 4.93,
+   "pe": 20.1,
+   "pb": 5.08,
+   "yield": 3.29,
+   "epsTtm": 5.4,
    "divRate": 3.31,
    "exDiv": "2026-07-22",
    "quarters": [
@@ -3003,10 +3003,10 @@
    "official": true
   },
   "2480": {
-   "pe": 22.84,
-   "pb": 6.27,
-   "yield": 3.69,
-   "epsTtm": 9.22,
+   "pe": 25.11,
+   "pb": 6.89,
+   "yield": 3.35,
+   "epsTtm": 10.14,
    "divRate": 7.8,
    "exDiv": "2026-06-16",
    "quarters": [
@@ -3038,10 +3038,10 @@
    "official": true
   },
   "2481": {
-   "pe": 18.99,
-   "pb": 2.15,
+   "pe": 19.01,
+   "pb": 2.16,
    "yield": 2.03,
-   "epsTtm": 4.66,
+   "epsTtm": 4.67,
    "divRate": 1.8,
    "exDiv": "2026-04-16",
    "quarters": [
@@ -3073,19 +3073,19 @@
    "official": true
   },
   "2540": {
-   "pe": 44.95,
-   "pb": 3.93,
-   "yield": 12.24,
-   "epsTtm": 1.09,
+   "pe": 45.46,
+   "pb": 3.98,
+   "yield": 12.11,
+   "epsTtm": 1.1,
    "divRate": 6,
    "exDiv": "2026-08-10",
    "quarters": [],
    "official": true
   },
   "2542": {
-   "pe": 7.56,
-   "pb": 1.52,
-   "yield": 10.62,
+   "pe": 7.53,
+   "pb": 1.51,
+   "yield": 10.67,
    "epsTtm": 4.97,
    "divRate": 4,
    "exDiv": "2026-09-23",
@@ -3112,10 +3112,10 @@
    "official": true
   },
   "2597": {
-   "pe": 17.13,
-   "pb": 7.07,
-   "yield": 4.78,
-   "epsTtm": 11.82,
+   "pe": 16.5,
+   "pb": 6.81,
+   "yield": 4.96,
+   "epsTtm": 11.38,
    "divRate": 9.67,
    "exDiv": "2026-06-18",
    "quarters": [
@@ -3147,10 +3147,10 @@
    "official": true
   },
   "2603": {
-   "pe": 7.11,
-   "pb": 0.93,
-   "yield": 6.13,
-   "epsTtm": 36.66,
+   "pe": 7.34,
+   "pb": 0.96,
+   "yield": 5.94,
+   "epsTtm": 37.85,
    "divRate": 16,
    "exDiv": "2026-06-17",
    "quarters": [
@@ -3182,9 +3182,9 @@
    "official": true
   },
   "2609": {
-   "pe": 7.61,
-   "pb": 0.62,
-   "yield": 3.28,
+   "pe": 7.79,
+   "pb": 0.63,
+   "yield": 3.2,
    "epsTtm": 8.02,
    "divRate": 2,
    "exDiv": "2026-07-14",
@@ -3217,10 +3217,10 @@
    "official": true
   },
   "2610": {
-   "pe": 8.64,
-   "pb": 1.21,
-   "yield": 3.92,
-   "epsTtm": 2.38,
+   "pe": 8.85,
+   "pb": 1.24,
+   "yield": 3.83,
+   "epsTtm": 2.44,
    "divRate": 0.81,
    "exDiv": "2026-07-13",
    "quarters": [
@@ -3252,9 +3252,9 @@
    "official": true
   },
   "2615": {
-   "pe": 5.8,
-   "pb": 0.96,
-   "yield": 2.84,
+   "pe": 5.97,
+   "pb": 0.98,
+   "yield": 2.76,
    "epsTtm": 18.16,
    "divRate": 3,
    "exDiv": "2026-07-06",
@@ -3287,9 +3287,9 @@
    "official": true
   },
   "2618": {
-   "pe": 9.35,
-   "pb": 1.69,
-   "yield": 4.35,
+   "pe": 9.65,
+   "pb": 1.74,
+   "yield": 4.21,
    "epsTtm": 4.88,
    "divRate": 2,
    "exDiv": "2026-07-08",
@@ -3322,9 +3322,9 @@
    "official": true
   },
   "2633": {
-   "pe": 20.41,
-   "pb": 1.96,
-   "yield": 4.62,
+   "pe": 20.37,
+   "pb": 1.95,
+   "yield": 4.63,
    "epsTtm": 1.22,
    "divRate": 1.15,
    "exDiv": "2026-07-14",
@@ -3332,10 +3332,10 @@
    "official": true
   },
   "2704": {
-   "pe": 25.91,
+   "pe": 25.68,
    "pb": 0.5,
-   "yield": 1.25,
-   "epsTtm": 1.54,
+   "yield": 1.26,
+   "epsTtm": 1.53,
    "divRate": 0.5,
    "exDiv": "2026-07-21",
    "quarters": [
@@ -3367,10 +3367,10 @@
    "official": true
   },
   "2707": {
-   "pe": 11.17,
-   "pb": 4.93,
-   "yield": 6.6,
-   "epsTtm": 14.51,
+   "pe": 11.27,
+   "pb": 4.97,
+   "yield": 6.53,
+   "epsTtm": 14.64,
    "divRate": 10.75,
    "exDiv": "2026-04-16",
    "quarters": [
@@ -3402,10 +3402,10 @@
    "official": true
   },
   "2727": {
-   "pe": 12.15,
-   "pb": 4.12,
-   "yield": 7.18,
-   "epsTtm": 17.79,
+   "pe": 12.28,
+   "pb": 4.17,
+   "yield": 7.1,
+   "epsTtm": 17.99,
    "divRate": 16.12,
    "exDiv": "2026-07-16",
    "quarters": [
@@ -3472,10 +3472,10 @@
    "official": true
   },
   "2753": {
-   "pe": 12.68,
-   "pb": 3.23,
-   "yield": 7.1,
-   "epsTtm": 12.63,
+   "pe": 12.75,
+   "pb": 3.25,
+   "yield": 7.06,
+   "epsTtm": 12.71,
    "divRate": 12.1,
    "exDiv": "2026-12-23",
    "quarters": [
@@ -3507,9 +3507,9 @@
    "official": true
   },
   "2881": {
-   "pe": 12.55,
-   "pb": 1.47,
-   "yield": 3.36,
+   "pe": 12.7,
+   "pb": 1.49,
+   "yield": 3.32,
    "epsTtm": 10.7,
    "divRate": 4.25,
    "exDiv": "2026-07-01",
@@ -3542,9 +3542,9 @@
    "official": true
   },
   "2882": {
-   "pe": 11.07,
-   "pb": 1.34,
-   "yield": 3.71,
+   "pe": 11.12,
+   "pb": 1.35,
+   "yield": 3.7,
    "epsTtm": 8.89,
    "divRate": 3.5,
    "exDiv": "2026-06-30",
@@ -3577,9 +3577,9 @@
    "official": true
   },
   "2884": {
-   "pe": 15.74,
-   "pb": 1.84,
-   "yield": 3.87,
+   "pe": 16.02,
+   "pb": 1.87,
+   "yield": 3.8,
    "epsTtm": 2.49,
    "divRate": 1.4,
    "exDiv": "2026-07-01",
@@ -3612,9 +3612,9 @@
    "official": true
   },
   "2885": {
-   "pe": 12.59,
-   "pb": 2,
-   "yield": 3.74,
+   "pe": 12.72,
+   "pb": 2.02,
+   "yield": 3.7,
    "epsTtm": 2.63,
    "divRate": 1.73,
    "exDiv": "2026-07-21",
@@ -3647,10 +3647,10 @@
    "official": true
   },
   "2886": {
-   "pe": 15.96,
-   "pb": 1.55,
-   "yield": 4.11,
-   "epsTtm": 2.57,
+   "pe": 16.16,
+   "pb": 1.57,
+   "yield": 4.06,
+   "epsTtm": 2.6,
    "divRate": 1.75,
    "exDiv": "2026-08-13",
    "quarters": [
@@ -3682,10 +3682,10 @@
    "official": true
   },
   "2887": {
-   "pe": 10.66,
-   "pb": 1.17,
-   "yield": 3.48,
-   "epsTtm": 3.07,
+   "pe": 10.61,
+   "pb": 1.16,
+   "yield": 3.49,
+   "epsTtm": 3.06,
    "divRate": 1,
    "exDiv": "2026-07-21",
    "quarters": [
@@ -3717,10 +3717,10 @@
    "official": true
   },
   "2891": {
-   "pe": 13.93,
-   "pb": 1.59,
-   "yield": 4.36,
-   "epsTtm": 4.17,
+   "pe": 14.15,
+   "pb": 1.61,
+   "yield": 4.29,
+   "epsTtm": 4.24,
    "divRate": 2.5,
    "exDiv": "2026-07-13",
    "quarters": [
@@ -3752,9 +3752,9 @@
    "official": true
   },
   "2903": {
-   "pe": 13.4,
-   "pb": 0.87,
-   "yield": 6.61,
+   "pe": 13.37,
+   "pb": 0.86,
+   "yield": 6.63,
    "epsTtm": 1.41,
    "divRate": 1.25,
    "exDiv": "2026-07-01",
@@ -3782,9 +3782,9 @@
   },
   "2905": {
    "pe": null,
-   "pb": 0.5,
-   "yield": 2.36,
-   "epsTtm": 0.71,
+   "pb": 0.51,
+   "yield": 2.32,
+   "epsTtm": 0.72,
    "divRate": 0.3,
    "exDiv": "2026-08-31",
    "quarters": [
@@ -3810,10 +3810,10 @@
    "official": true
   },
   "2908": {
-   "pe": 14.83,
-   "pb": 1.49,
-   "yield": 2.52,
-   "epsTtm": 1.47,
+   "pe": 14.69,
+   "pb": 1.48,
+   "yield": 2.55,
+   "epsTtm": 1.46,
    "divRate": 0.55,
    "exDiv": "2026-06-16",
    "quarters": [
@@ -3845,10 +3845,10 @@
    "official": true
   },
   "2912": {
-   "pe": 18.1,
-   "pb": 4.74,
-   "yield": 4.46,
-   "epsTtm": 11.12,
+   "pe": 18.19,
+   "pb": 4.76,
+   "yield": 4.43,
+   "epsTtm": 11.18,
    "divRate": 9,
    "exDiv": "2026-07-30",
    "quarters": [
@@ -3880,9 +3880,9 @@
    "official": true
   },
   "2915": {
-   "pe": 3.41,
+   "pe": 3.38,
    "pb": 0.28,
-   "yield": 3.86,
+   "yield": 3.89,
    "epsTtm": 14.86,
    "divRate": 1.9,
    "exDiv": "2026-07-17",
@@ -3916,9 +3916,9 @@
   },
   "2923": {
    "pe": null,
-   "pb": 1.14,
-   "yield": 0.39,
-   "epsTtm": -3.19,
+   "pb": 1.18,
+   "yield": 0.38,
+   "epsTtm": -3.3,
    "divRate": 0.12,
    "exDiv": "2026-09-02",
    "quarters": [
@@ -3938,10 +3938,10 @@
    "official": true
   },
   "3006": {
-   "pe": 2.61,
-   "pb": 1.73,
+   "pe": 2.59,
+   "pb": 1.72,
    "yield": 0.54,
-   "epsTtm": 67.58,
+   "epsTtm": 67.03,
    "divRate": 1,
    "exDiv": "2026-07-02",
    "quarters": [
@@ -3967,9 +3967,9 @@
    "official": true
   },
   "3008": {
-   "pe": 24.52,
-   "pb": 2.91,
-   "yield": 1.88,
+   "pe": 24.26,
+   "pb": 2.88,
+   "yield": 1.9,
    "epsTtm": 170.68,
    "divRate": 93.5,
    "exDiv": "2026-08-13",
@@ -4002,10 +4002,10 @@
    "official": true
   },
   "3010": {
-   "pe": 9.78,
-   "pb": 1.06,
-   "yield": 4.53,
-   "epsTtm": 11.82,
+   "pe": 9.74,
+   "pb": 1.05,
+   "yield": 4.55,
+   "epsTtm": 11.77,
    "divRate": 5.3,
    "exDiv": "2026-06-23",
    "quarters": [
@@ -4037,9 +4037,9 @@
    "official": true
   },
   "3017": {
-   "pe": 27.75,
-   "pb": 14.72,
-   "yield": 0.83,
+   "pe": 26.97,
+   "pb": 14.31,
+   "yield": 0.86,
    "epsTtm": 89.52,
    "divRate": 17.9,
    "exDiv": "2026-08-19",
@@ -4072,10 +4072,10 @@
    "official": true
   },
   "3028": {
-   "pe": 6.56,
+   "pe": 6.59,
    "pb": 1.52,
-   "yield": 5.59,
-   "epsTtm": 8.59,
+   "yield": 5.57,
+   "epsTtm": 8.62,
    "divRate": 2.95,
    "exDiv": "2026-06-17",
    "quarters": [
@@ -4107,10 +4107,10 @@
    "official": true
   },
   "3029": {
-   "pe": 22.79,
-   "pb": 5.04,
-   "yield": 3.23,
-   "epsTtm": 7.42,
+   "pe": 24.67,
+   "pb": 5.46,
+   "yield": 2.98,
+   "epsTtm": 8.03,
    "divRate": 5.5,
    "exDiv": "2026-03-19",
    "quarters": [
@@ -4142,10 +4142,10 @@
    "official": true
   },
   "3033": {
-   "pe": 6.02,
-   "pb": 1.32,
-   "yield": 5.51,
-   "epsTtm": 5.26,
+   "pe": 6.04,
+   "pb": 1.33,
+   "yield": 5.49,
+   "epsTtm": 5.28,
    "divRate": 1.92,
    "exDiv": "2026-08-06",
    "quarters": [
@@ -4171,9 +4171,9 @@
    "official": true
   },
   "3034": {
-   "pe": 13.79,
-   "pb": 3.64,
-   "yield": 5.13,
+   "pe": 13.53,
+   "pb": 3.58,
+   "yield": 5.23,
    "epsTtm": 32.6,
    "divRate": 23,
    "exDiv": "2026-07-13",
@@ -4206,10 +4206,10 @@
    "official": true
   },
   "3035": {
-   "pe": 62.71,
-   "pb": 2.75,
+   "pe": 62.38,
+   "pb": 2.73,
    "yield": 0.95,
-   "epsTtm": 3.02,
+   "epsTtm": 3,
    "divRate": 1.8,
    "exDiv": "2026-06-16",
    "quarters": [
@@ -4241,9 +4241,9 @@
    "official": true
   },
   "3036": {
-   "pe": 9.38,
-   "pb": 1.96,
-   "yield": 3.59,
+   "pe": 8.92,
+   "pb": 1.87,
+   "yield": 3.77,
    "epsTtm": 22.65,
    "divRate": 7.8,
    "exDiv": "2026-06-08",
@@ -4270,10 +4270,10 @@
    "official": true
   },
   "3037": {
-   "pe": 31.47,
-   "pb": 5.62,
-   "yield": 0.33,
-   "epsTtm": 19.99,
+   "pe": 32.66,
+   "pb": 5.83,
+   "yield": 0.31,
+   "epsTtm": 20.74,
    "divRate": 1.98,
    "exDiv": "2026-07-06",
    "quarters": [
@@ -4305,9 +4305,9 @@
    "official": true
   },
   "3044": {
-   "pe": 16.82,
-   "pb": 4.21,
-   "yield": 2.55,
+   "pe": 16.86,
+   "pb": 4.22,
+   "yield": 2.54,
    "epsTtm": 30.69,
    "divRate": 12.7,
    "exDiv": "2026-07-09",
@@ -4340,10 +4340,10 @@
    "official": true
   },
   "3045": {
-   "pe": 22.91,
-   "pb": 4.34,
-   "yield": 3.76,
-   "epsTtm": 5.42,
+   "pe": 23.45,
+   "pb": 4.44,
+   "yield": 3.67,
+   "epsTtm": 5.55,
    "divRate": 4.74,
    "exDiv": "2026-07-09",
    "quarters": [
@@ -4375,10 +4375,10 @@
    "official": true
   },
   "3048": {
-   "pe": 7.21,
-   "pb": 1.46,
-   "yield": 2.4,
-   "epsTtm": 5.74,
+   "pe": 7.15,
+   "pb": 1.45,
+   "yield": 2.42,
+   "epsTtm": 5.68,
    "divRate": 1,
    "exDiv": "2026-07-07",
    "quarters": [
@@ -4471,7 +4471,7 @@
    "pe": 19.5,
    "pb": 7.38,
    "yield": 4.06,
-   "epsTtm": 57.96,
+   "epsTtm": 56.71,
    "divRate": 46.08,
    "exDiv": "2026-07-29",
    "quarters": [
@@ -4503,10 +4503,10 @@
    "official": true
   },
   "3189": {
-   "pe": 42.19,
-   "pb": 4.39,
-   "yield": 0.39,
-   "epsTtm": 9.71,
+   "pe": 42.62,
+   "pb": 4.44,
+   "yield": 0.38,
+   "epsTtm": 9.81,
    "divRate": 1.52,
    "exDiv": "2026-07-02",
    "quarters": [
@@ -4538,9 +4538,9 @@
    "official": true
   },
   "3209": {
-   "pe": 7.07,
-   "pb": 1.83,
-   "yield": 5.53,
+   "pe": 7.16,
+   "pb": 1.85,
+   "yield": 5.46,
    "epsTtm": 6.33,
    "divRate": 2,
    "exDiv": "2026-08-31",
@@ -4558,7 +4558,7 @@
    "pe": 16.24,
    "pb": 1.98,
    "yield": 4.92,
-   "epsTtm": 12.53,
+   "epsTtm": 12.59,
    "divRate": 10.01,
    "exDiv": "2026-07-13",
    "quarters": [
@@ -4590,10 +4590,10 @@
    "official": true
   },
   "3231": {
-   "pe": 10.15,
-   "pb": 1.94,
-   "yield": 3.64,
-   "epsTtm": 14.6,
+   "pe": 10.05,
+   "pb": 1.92,
+   "yield": 3.68,
+   "epsTtm": 14.46,
    "divRate": 5.5,
    "exDiv": "2026-07-08",
    "quarters": [
@@ -4628,7 +4628,7 @@
    "pe": 2.77,
    "pb": 2.05,
    "yield": 5.63,
-   "epsTtm": 111.59,
+   "epsTtm": 107.66,
    "divRate": 34.81,
    "exDiv": "2026-09-21",
    "quarters": [
@@ -4692,7 +4692,7 @@
    "pe": 22.33,
    "pb": 1.96,
    "yield": 4.19,
-   "epsTtm": 4.81,
+   "epsTtm": 4.88,
    "divRate": 6.4,
    "exDiv": "2026-11-05",
    "quarters": [
@@ -4727,7 +4727,7 @@
    "pe": 17.71,
    "pb": 12.27,
    "yield": 4.43,
-   "epsTtm": 44.95,
+   "epsTtm": 44.62,
    "divRate": 36,
    "exDiv": "2026-07-08",
    "quarters": [
@@ -4797,7 +4797,7 @@
    "pe": null,
    "pb": 5.32,
    "yield": 0,
-   "epsTtm": -1.45,
+   "epsTtm": -1.59,
    "divRate": null,
    "exDiv": "2024-03-11",
    "quarters": [
@@ -4864,10 +4864,10 @@
    "official": true
   },
   "3406": {
-   "pe": 20.58,
-   "pb": 2.78,
-   "yield": 2.42,
-   "epsTtm": 34.02,
+   "pe": 20.35,
+   "pb": 2.75,
+   "yield": 2.45,
+   "epsTtm": 33.63,
    "divRate": 17,
    "exDiv": "2026-06-08",
    "quarters": [
@@ -4899,9 +4899,9 @@
    "official": true
   },
   "3413": {
-   "pe": 11.83,
-   "pb": 1.55,
-   "yield": 4.53,
+   "pe": 11.73,
+   "pb": 1.54,
+   "yield": 4.57,
    "epsTtm": 20.61,
    "divRate": 10.98,
    "exDiv": "2026-05-27",
@@ -4928,10 +4928,10 @@
    "official": true
   },
   "3443": {
-   "pe": 133.84,
-   "pb": 56.44,
-   "yield": 0.3,
-   "epsTtm": 49.42,
+   "pe": 138.48,
+   "pb": 58.4,
+   "yield": 0.29,
+   "epsTtm": 51.14,
    "divRate": 20,
    "exDiv": "2026-06-08",
    "quarters": [
@@ -4963,10 +4963,10 @@
    "official": true
   },
   "3450": {
-   "pe": 36.99,
-   "pb": 6.58,
-   "yield": 0.37,
-   "epsTtm": 7.36,
+   "pe": 37.2,
+   "pb": 6.61,
+   "yield": 0.36,
+   "epsTtm": 7.4,
    "divRate": 1,
    "exDiv": "2026-06-17",
    "quarters": [
@@ -4998,10 +4998,10 @@
    "official": true
   },
   "3481": {
-   "pe": 17.95,
+   "pe": 17.86,
    "pb": 1.06,
-   "yield": 3.22,
-   "epsTtm": 1.73,
+   "yield": 3.24,
+   "epsTtm": 1.72,
    "divRate": 1,
    "exDiv": "2026-06-11",
    "quarters": [
@@ -5036,7 +5036,7 @@
    "pe": 125,
    "pb": 72.01,
    "yield": 0.52,
-   "epsTtm": 31.76,
+   "epsTtm": 31.72,
    "divRate": 20.5,
    "exDiv": "2026-06-25",
    "quarters": [
@@ -5068,10 +5068,10 @@
    "official": true
   },
   "3532": {
-   "pe": 178.76,
-   "pb": 3.2,
+   "pe": 176.11,
+   "pb": 3.16,
    "yield": 0.5,
-   "epsTtm": 1.12,
+   "epsTtm": 1.1,
    "divRate": 1,
    "exDiv": "2026-07-14",
    "quarters": [
@@ -5091,10 +5091,10 @@
    "official": true
   },
   "3563": {
-   "pe": 31.05,
-   "pb": 6.37,
-   "yield": 2.42,
-   "epsTtm": 18.59,
+   "pe": 31.31,
+   "pb": 6.42,
+   "yield": 2.4,
+   "epsTtm": 18.75,
    "divRate": 13,
    "exDiv": "2026-10-29",
    "quarters": [
@@ -5120,9 +5120,9 @@
    "official": true
   },
   "3583": {
-   "pe": 19.79,
-   "pb": 2.75,
-   "yield": 1.62,
+   "pe": 20.04,
+   "pb": 2.79,
+   "yield": 1.6,
    "epsTtm": 18.04,
    "divRate": 5.75,
    "exDiv": "2026-07-30",
@@ -5190,10 +5190,10 @@
    "official": true
   },
   "3596": {
-   "pe": 16.1,
-   "pb": 2.69,
-   "yield": 4.29,
-   "epsTtm": 12.83,
+   "pe": 15.76,
+   "pb": 2.63,
+   "yield": 4.38,
+   "epsTtm": 12.56,
    "divRate": 9,
    "exDiv": "2026-03-26",
    "quarters": [
@@ -5225,10 +5225,10 @@
    "official": true
   },
   "3653": {
-   "pe": 101.03,
-   "pb": 30.12,
+   "pe": 102.03,
+   "pb": 30.42,
    "yield": 0.39,
-   "epsTtm": 54.72,
+   "epsTtm": 55.27,
    "divRate": 21.72,
    "exDiv": "2026-07-22",
    "quarters": [
@@ -5254,10 +5254,10 @@
    "official": true
   },
   "3661": {
-   "pe": 42.67,
-   "pb": 5.22,
-   "yield": 0.84,
-   "epsTtm": 89.9,
+   "pe": 43.39,
+   "pb": 5.31,
+   "yield": 0.83,
+   "epsTtm": 91.41,
    "divRate": 32.57,
    "exDiv": "2026-09-03",
    "quarters": [
@@ -5327,7 +5327,7 @@
    "pe": 22.11,
    "pb": 3,
    "yield": 1.76,
-   "epsTtm": 17.43,
+   "epsTtm": 16.45,
    "divRate": 15,
    "exDiv": "2026-11-12",
    "quarters": [
@@ -5359,9 +5359,9 @@
    "official": true
   },
   "3702": {
-   "pe": 5.86,
-   "pb": 1.48,
-   "yield": 3.97,
+   "pe": 5.66,
+   "pb": 1.43,
+   "yield": 4.11,
    "epsTtm": 15.66,
    "divRate": 3.64,
    "exDiv": "2026-08-27",
@@ -5397,7 +5397,7 @@
    "pe": null,
    "pb": 2.07,
    "yield": 0,
-   "epsTtm": -1.19,
+   "epsTtm": -1.17,
    "divRate": null,
    "exDiv": "2023-07-17",
    "quarters": [
@@ -5423,9 +5423,9 @@
    "official": true
   },
   "3711": {
-   "pe": 29.85,
-   "pb": 5.43,
-   "yield": 1.27,
+   "pe": 29.51,
+   "pb": 5.37,
+   "yield": 1.28,
    "epsTtm": 16.42,
    "divRate": 6.58,
    "exDiv": "2026-07-03",
@@ -5461,7 +5461,7 @@
    "pe": null,
    "pb": 1.43,
    "yield": 0,
-   "epsTtm": -0.39,
+   "epsTtm": -0.4,
    "divRate": null,
    "exDiv": "2023-07-28",
    "quarters": [
@@ -5532,10 +5532,10 @@
    "official": true
   },
   "4763": {
-   "pe": 11.48,
-   "pb": 1.73,
-   "yield": 8.83,
-   "epsTtm": 3.01,
+   "pe": 11.35,
+   "pb": 1.71,
+   "yield": 8.93,
+   "epsTtm": 2.98,
    "divRate": 3.05,
    "exDiv": "2026-09-16",
    "quarters": [
@@ -5567,9 +5567,9 @@
    "official": true
   },
   "4766": {
-   "pe": 12.19,
+   "pe": 12.21,
    "pb": 2.38,
-   "yield": 6.17,
+   "yield": 6.16,
    "epsTtm": 23.85,
    "divRate": 18,
    "exDiv": "2026-06-23",
@@ -5599,7 +5599,7 @@
    "pe": 28.6,
    "pb": 6.37,
    "yield": 1.75,
-   "epsTtm": 5.95,
+   "epsTtm": 5.88,
    "divRate": 3,
    "exDiv": "2026-07-07",
    "quarters": [
@@ -5631,9 +5631,9 @@
    "official": true
   },
   "4904": {
-   "pe": 24.28,
-   "pb": 4.07,
-   "yield": 3.75,
+   "pe": 24.64,
+   "pb": 4.13,
+   "yield": 3.7,
    "epsTtm": 4.17,
    "divRate": 3.81,
    "exDiv": "2026-07-08",
@@ -5660,10 +5660,10 @@
    "official": true
   },
   "4958": {
-   "pe": 26.7,
-   "pb": 1.83,
-   "yield": 1.26,
-   "epsTtm": 10.57,
+   "pe": 26.6,
+   "pb": 1.82,
+   "yield": 1.27,
+   "epsTtm": 10.53,
    "divRate": 3.42,
    "exDiv": "2026-06-08",
    "quarters": [
@@ -5692,7 +5692,7 @@
    "pe": 13.57,
    "pb": 1.31,
    "yield": 4.59,
-   "epsTtm": 28.7,
+   "epsTtm": 28.33,
    "divRate": 17.79,
    "exDiv": "2027-04-01",
    "quarters": [
@@ -5724,10 +5724,10 @@
    "official": true
   },
   "4967": {
-   "pe": 2.27,
+   "pe": 2.26,
    "pb": 1.29,
-   "yield": 4.1,
-   "epsTtm": 91.01,
+   "yield": 4.11,
+   "epsTtm": 90.58,
    "divRate": 8.62,
    "exDiv": "2026-08-17",
    "quarters": [
@@ -5785,7 +5785,7 @@
    "pe": 54.21,
    "pb": 6.15,
    "yield": 0,
-   "epsTtm": 4.44,
+   "epsTtm": 4.66,
    "divRate": null,
    "exDiv": "2020-08-27",
    "quarters": [
@@ -5817,10 +5817,10 @@
    "official": true
   },
   "5203": {
-   "pe": 21.15,
-   "pb": 1.13,
-   "yield": 5.74,
-   "epsTtm": 2.9,
+   "pe": 21.91,
+   "pb": 1.17,
+   "yield": 5.54,
+   "epsTtm": 3,
    "divRate": 3.69,
    "exDiv": "2026-08-12",
    "quarters": [
@@ -5887,9 +5887,9 @@
    "official": true
   },
   "5269": {
-   "pe": 12.22,
-   "pb": 2.31,
-   "yield": 3.75,
+   "pe": 11.92,
+   "pb": 2.25,
+   "yield": 3.85,
    "epsTtm": 98.18,
    "divRate": 45.38,
    "exDiv": "2026-07-21",
@@ -5960,7 +5960,7 @@
    "pe": 3.01,
    "pb": 2.33,
    "yield": 2.16,
-   "epsTtm": 258.05,
+   "epsTtm": 254.5,
    "divRate": 16.83,
    "exDiv": "2026-08-27",
    "quarters": [
@@ -6062,10 +6062,10 @@
    "official": true
   },
   "5388": {
-   "pe": 21.61,
-   "pb": 2.02,
-   "yield": 2.21,
-   "epsTtm": 5.14,
+   "pe": 21.51,
+   "pb": 2.01,
+   "yield": 2.22,
+   "epsTtm": 5.12,
    "divRate": 2.5,
    "exDiv": "2026-04-09",
    "quarters": [
@@ -6094,7 +6094,7 @@
    "pe": 21.65,
    "pb": 2.1,
    "yield": 2.91,
-   "epsTtm": 3.45,
+   "epsTtm": 3.46,
    "divRate": 2.02,
    "exDiv": "2026-07-27",
    "quarters": [
@@ -6114,10 +6114,10 @@
    "official": true
   },
   "5434": {
-   "pe": 13.28,
-   "pb": 3.41,
-   "yield": 3.21,
-   "epsTtm": 31.13,
+   "pe": 13.09,
+   "pb": 3.36,
+   "yield": 3.26,
+   "epsTtm": 30.68,
    "divRate": 13.39,
    "exDiv": "2026-07-16",
    "quarters": [
@@ -6187,7 +6187,7 @@
    "pe": 18.27,
    "pb": 1.47,
    "yield": 2.17,
-   "epsTtm": 9.21,
+   "epsTtm": 9.13,
    "divRate": 3.5,
    "exDiv": "2027-01-05",
    "quarters": [
@@ -6213,9 +6213,9 @@
    "official": true
   },
   "5522": {
-   "pe": 6.24,
-   "pb": 1.04,
-   "yield": 8.46,
+   "pe": 6.1,
+   "pb": 1.01,
+   "yield": 8.65,
    "epsTtm": 10.41,
    "divRate": 2,
    "exDiv": "2026-10-29",
@@ -6248,10 +6248,10 @@
    "official": true
   },
   "5871": {
-   "pe": 8.74,
+   "pe": 8.75,
    "pb": 0.94,
    "yield": 6.3,
-   "epsTtm": 11.47,
+   "epsTtm": 11.48,
    "divRate": 5.8,
    "exDiv": "2026-07-29",
    "quarters": [
@@ -6296,7 +6296,7 @@
    "pe": 17.14,
    "pb": 7.94,
    "yield": 4.13,
-   "epsTtm": 3.58,
+   "epsTtm": 3.6,
    "divRate": 2.55,
    "exDiv": "2026-07-16",
    "quarters": [
@@ -6338,10 +6338,10 @@
    "official": true
   },
   "6139": {
-   "pe": 11.33,
-   "pb": 6,
-   "yield": 3.73,
-   "epsTtm": 54.23,
+   "pe": 11.4,
+   "pb": 6.04,
+   "yield": 3.71,
+   "epsTtm": 54.58,
    "divRate": 23,
    "exDiv": "2026-09-02",
    "quarters": [
@@ -6405,7 +6405,7 @@
    "pe": null,
    "pb": 1.66,
    "yield": 2.6,
-   "epsTtm": -0.83,
+   "epsTtm": -0.84,
    "divRate": 1.03,
    "exDiv": "2026-07-30",
    "quarters": [
@@ -6440,7 +6440,7 @@
    "pe": 207,
    "pb": 2.25,
    "yield": 0,
-   "epsTtm": 0.32,
+   "epsTtm": 0.33,
    "divRate": null,
    "exDiv": "2024-07-23",
    "quarters": [
@@ -6472,9 +6472,9 @@
    "official": true
   },
   "6183": {
-   "pe": 25.05,
-   "pb": 6.16,
-   "yield": 2.92,
+   "pe": 24.95,
+   "pb": 6.14,
+   "yield": 2.93,
    "epsTtm": 4.83,
    "divRate": 3.55,
    "exDiv": "2026-08-28",
@@ -6530,9 +6530,9 @@
    "official": true
   },
   "6189": {
-   "pe": 10.29,
+   "pe": 10.27,
    "pb": 1.62,
-   "yield": 6.99,
+   "yield": 7.01,
    "epsTtm": 3.71,
    "divRate": 2.7,
    "exDiv": "2026-06-25",
@@ -6565,9 +6565,9 @@
    "official": true
   },
   "6196": {
-   "pe": 14.29,
-   "pb": 3.63,
-   "yield": 2.05,
+   "pe": 14.18,
+   "pb": 3.6,
+   "yield": 2.07,
    "epsTtm": 22.42,
    "divRate": 6.45,
    "exDiv": "2026-06-24",
@@ -6600,9 +6600,9 @@
    "official": true
   },
   "6213": {
-   "pe": 30.42,
-   "pb": 5.97,
-   "yield": 0.71,
+   "pe": 30.92,
+   "pb": 6.06,
+   "yield": 0.69,
    "epsTtm": 13.96,
    "divRate": 3,
    "exDiv": "2026-07-02",
@@ -6635,10 +6635,10 @@
    "official": true
   },
   "6214": {
-   "pe": 21.83,
-   "pb": 3.13,
-   "yield": 2.78,
-   "epsTtm": 9.85,
+   "pe": 24.01,
+   "pb": 3.44,
+   "yield": 2.53,
+   "epsTtm": 10.83,
    "divRate": 6,
    "exDiv": "2026-06-23",
    "quarters": [
@@ -6661,7 +6661,7 @@
    "pe": 53.74,
    "pb": 16.5,
    "yield": 0.72,
-   "epsTtm": 57.3,
+   "epsTtm": 56.02,
    "divRate": 22,
    "exDiv": "2026-07-09",
    "quarters": [
@@ -6693,9 +6693,9 @@
    "official": true
   },
   "6239": {
-   "pe": 16.81,
-   "pb": 2.52,
-   "yield": 2.28,
+   "pe": 16.64,
+   "pb": 2.5,
+   "yield": 2.31,
    "epsTtm": 11.53,
    "divRate": 4.5,
    "exDiv": "2026-07-30",
@@ -6728,10 +6728,10 @@
    "official": true
   },
   "6257": {
-   "pe": 13.59,
-   "pb": 2.4,
-   "yield": 3.21,
-   "epsTtm": 9.62,
+   "pe": 13.44,
+   "pb": 2.38,
+   "yield": 3.24,
+   "epsTtm": 9.51,
    "divRate": 4.25,
    "exDiv": "2026-07-07",
    "quarters": [
@@ -6801,7 +6801,7 @@
    "pe": 19.39,
    "pb": 5.89,
    "yield": 1.36,
-   "epsTtm": 19.42,
+   "epsTtm": 19.35,
    "divRate": 7.51,
    "exDiv": "2026-04-16",
    "quarters": [
@@ -6833,10 +6833,10 @@
    "official": true
   },
   "6285": {
-   "pe": 21.94,
-   "pb": 3.3,
-   "yield": 1.62,
-   "epsTtm": 11.96,
+   "pe": 22.48,
+   "pb": 3.39,
+   "yield": 1.58,
+   "epsTtm": 12.25,
    "divRate": 4.3,
    "exDiv": "2026-07-01",
    "quarters": [
@@ -6868,10 +6868,10 @@
    "official": true
   },
   "6415": {
-   "pe": 30.84,
-   "pb": 3,
-   "yield": 0.79,
-   "epsTtm": 10.24,
+   "pe": 30.6,
+   "pb": 2.97,
+   "yield": 0.8,
+   "epsTtm": 10.16,
    "divRate": 2.55,
    "exDiv": "2026-03-26",
    "quarters": [
@@ -6906,7 +6906,7 @@
    "pe": 11.99,
    "pb": 2.89,
    "yield": 4.29,
-   "epsTtm": 14.39,
+   "epsTtm": 14.23,
    "divRate": 7.5,
    "exDiv": "2026-07-24",
    "quarters": [
@@ -6938,10 +6938,10 @@
    "official": true
   },
   "6442": {
-   "pe": 23.17,
+   "pe": 23.19,
    "pb": 5.27,
    "yield": 1.13,
-   "epsTtm": 43.47,
+   "epsTtm": 43.51,
    "divRate": 11.26,
    "exDiv": "2026-07-15",
    "quarters": [
@@ -6973,10 +6973,10 @@
    "official": true
   },
   "6446": {
-   "pe": 66.64,
-   "pb": 14.79,
+   "pe": 65.04,
+   "pb": 14.43,
    "yield": 0.18,
-   "epsTtm": 21.97,
+   "epsTtm": 21.44,
    "divRate": 1.49,
    "exDiv": "2026-07-09",
    "quarters": [
@@ -7008,10 +7008,10 @@
    "official": true
   },
   "6472": {
-   "pe": 29.6,
-   "pb": 2.86,
-   "yield": 2.82,
-   "epsTtm": 12.52,
+   "pe": 31.52,
+   "pb": 3.05,
+   "yield": 2.65,
+   "epsTtm": 13.33,
    "divRate": 10,
    "exDiv": "2026-07-31",
    "quarters": [
@@ -7046,7 +7046,7 @@
    "pe": 32.15,
    "pb": 2.07,
    "yield": 1.35,
-   "epsTtm": 19.58,
+   "epsTtm": 19.34,
    "divRate": 13.7,
    "exDiv": "2026-12-29",
    "quarters": [
@@ -7078,10 +7078,10 @@
    "official": true
   },
   "6505": {
-   "pe": 10.24,
-   "pb": 1.35,
-   "yield": 1.54,
-   "epsTtm": 7.61,
+   "pe": 10.77,
+   "pb": 1.42,
+   "yield": 1.46,
+   "epsTtm": 8.01,
    "divRate": 1.2,
    "exDiv": "2026-06-23",
    "quarters": [
@@ -7177,10 +7177,10 @@
    "official": true
   },
   "6515": {
-   "pe": 34.74,
-   "pb": 10.26,
-   "yield": 1.8,
-   "epsTtm": 79.47,
+   "pe": 33.41,
+   "pb": 9.86,
+   "yield": 1.87,
+   "epsTtm": 76.44,
    "divRate": 49.44,
    "exDiv": "2026-07-17",
    "quarters": [
@@ -7212,10 +7212,10 @@
    "official": true
   },
   "6526": {
-   "pe": 47.76,
-   "pb": 7.69,
-   "yield": 1.47,
-   "epsTtm": 19.17,
+   "pe": 46.77,
+   "pb": 7.54,
+   "yield": 1.51,
+   "epsTtm": 18.77,
    "divRate": 13.5,
    "exDiv": "2026-07-07",
    "quarters": [
@@ -7247,10 +7247,10 @@
    "official": true
   },
   "6531": {
-   "pe": 21.75,
-   "pb": 5.19,
-   "yield": 1.59,
-   "epsTtm": 20.09,
+   "pe": 21.18,
+   "pb": 5.05,
+   "yield": 1.63,
+   "epsTtm": 19.56,
    "divRate": 6.99,
    "exDiv": "2026-06-22",
    "quarters": [
@@ -7283,7 +7283,7 @@
   },
   "6533": {
    "pe": null,
-   "pb": 2.95,
+   "pb": 2.89,
    "yield": null,
    "epsTtm": -6.12,
    "divRate": null,
@@ -7362,10 +7362,10 @@
    "official": true
   },
   "6669": {
-   "pe": 14.47,
-   "pb": 5.1,
-   "yield": 10.01,
-   "epsTtm": 112.18,
+   "pe": 14.56,
+   "pb": 5.13,
+   "yield": 9.95,
+   "epsTtm": 112.86,
    "divRate": 48.41,
    "exDiv": "2026-06-22",
    "quarters": [
@@ -7397,10 +7397,10 @@
    "official": true
   },
   "6670": {
-   "pe": 11.39,
-   "pb": 2.51,
-   "yield": 5.47,
-   "epsTtm": 24.89,
+   "pe": 11.33,
+   "pb": 2.49,
+   "yield": 5.5,
+   "epsTtm": 24.76,
    "divRate": 16,
    "exDiv": "2026-06-24",
    "quarters": [
@@ -7432,10 +7432,10 @@
    "official": true
   },
   "6691": {
-   "pe": 15,
-   "pb": 8.24,
-   "yield": 3.86,
-   "epsTtm": 37.96,
+   "pe": 14.92,
+   "pb": 8.2,
+   "yield": 3.88,
+   "epsTtm": 37.76,
    "divRate": 21,
    "exDiv": "2026-08-20",
    "quarters": [
@@ -7455,9 +7455,9 @@
    "official": true
   },
   "6757": {
-   "pe": 8.42,
-   "pb": 2.79,
-   "yield": 4.67,
+   "pe": 8.47,
+   "pb": 2.8,
+   "yield": 4.64,
    "epsTtm": 6.14,
    "divRate": 2.42,
    "exDiv": "2026-07-28",
@@ -7535,9 +7535,9 @@
    "official": true
   },
   "6830": {
-   "pe": 255.65,
-   "pb": 4.7,
-   "yield": 0.32,
+   "pe": 264.52,
+   "pb": 4.86,
+   "yield": 0.3,
    "epsTtm": 1.28,
    "divRate": 1,
    "exDiv": "2026-04-09",
@@ -7600,7 +7600,7 @@
   },
   "6919": {
    "pe": null,
-   "pb": 13.77,
+   "pb": 13.59,
    "yield": null,
    "epsTtm": -0.4,
    "divRate": null,
@@ -7634,10 +7634,10 @@
    "official": true
   },
   "6944": {
-   "pe": 18.76,
-   "pb": 6.55,
-   "yield": 3.25,
-   "epsTtm": 32.11,
+   "pe": 18.3,
+   "pb": 6.39,
+   "yield": 3.33,
+   "epsTtm": 31.33,
    "divRate": 17,
    "exDiv": "2026-07-23",
    "quarters": [
@@ -7670,7 +7670,7 @@
   },
   "6949": {
    "pe": null,
-   "pb": 19.45,
+   "pb": 19.55,
    "yield": null,
    "epsTtm": -0.34,
    "divRate": null,
@@ -7679,8 +7679,8 @@
    "official": true
   },
   "7610": {
-   "pe": 15.87,
-   "pb": 9.32,
+   "pe": 15.47,
+   "pb": 9.08,
    "yield": 0.3,
    "epsTtm": 52.95,
    "divRate": 0.42,
@@ -7708,10 +7708,10 @@
    "official": true
   },
   "7722": {
-   "pe": 27.33,
-   "pb": 1.3,
+   "pe": 27.26,
+   "pb": 1.29,
    "yield": 0.99,
-   "epsTtm": 7.23,
+   "epsTtm": 7.21,
    "divRate": 1.43,
    "exDiv": "2026-06-15",
    "quarters": [
@@ -7746,7 +7746,7 @@
    "pe": 28.65,
    "pb": 5.91,
    "yield": 1.28,
-   "epsTtm": 54.25,
+   "epsTtm": 53.05,
    "divRate": 19.85,
    "exDiv": "2026-07-06",
    "quarters": [
@@ -7772,10 +7772,10 @@
    "official": true
   },
   "7765": {
-   "pe": 60.48,
-   "pb": 14.23,
-   "yield": 1.37,
-   "epsTtm": 11.66,
+   "pe": 66.47,
+   "pb": 15.64,
+   "yield": 1.24,
+   "epsTtm": 12.81,
    "divRate": 9.67,
    "exDiv": "2026-06-18",
    "quarters": [
@@ -7807,10 +7807,10 @@
    "official": true
   },
   "7786": {
-   "pe": 10.42,
-   "pb": 1.81,
-   "yield": 5.28,
-   "epsTtm": 10.14,
+   "pe": 10.32,
+   "pb": 1.79,
+   "yield": 5.33,
+   "epsTtm": 10.04,
    "divRate": 5.6,
    "exDiv": "2026-07-28",
    "quarters": [
@@ -7843,9 +7843,9 @@
   },
   "7799": {
    "pe": null,
-   "pb": 6.99,
+   "pb": 6.85,
    "yield": null,
-   "epsTtm": -2.27,
+   "epsTtm": -2.22,
    "divRate": null,
    "exDiv": null,
    "quarters": [
@@ -7874,11 +7874,21 @@
    "quarters": [],
    "official": true
   },
+  "7867": {
+   "pe": 15.87,
+   "pb": 1.67,
+   "yield": 4.49,
+   "epsTtm": 3.86,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [],
+   "official": true
+  },
   "8016": {
-   "pe": 11.15,
-   "pb": 2.21,
-   "yield": 4.41,
-   "epsTtm": 23.15,
+   "pe": 11.3,
+   "pb": 2.23,
+   "yield": 4.35,
+   "epsTtm": 23.46,
    "divRate": 11.5,
    "exDiv": "2026-06-15",
    "quarters": [
@@ -7945,10 +7955,10 @@
    "official": true
   },
   "8046": {
-   "pe": 39.91,
-   "pb": 6.09,
-   "yield": 0.4,
-   "epsTtm": 12.49,
+   "pe": 39.31,
+   "pb": 6,
+   "yield": 0.41,
+   "epsTtm": 12.3,
    "divRate": 2,
    "exDiv": "2026-06-25",
    "quarters": [
@@ -7983,7 +7993,7 @@
    "pe": 16.5,
    "pb": 2.06,
    "yield": 4.01,
-   "epsTtm": 8.88,
+   "epsTtm": 8.7,
    "divRate": 5.89,
    "exDiv": "2026-07-20",
    "quarters": [
@@ -8012,7 +8022,7 @@
    "pe": 16.1,
    "pb": 1.91,
    "yield": 2,
-   "epsTtm": 5.2,
+   "epsTtm": 5.18,
    "divRate": 1.68,
    "exDiv": "2026-09-01",
    "quarters": [
@@ -8041,16 +8051,16 @@
    "pe": 59.77,
    "pb": 12.2,
    "yield": 1,
-   "epsTtm": 3.51,
+   "epsTtm": 3.79,
    "divRate": 2.1,
    "exDiv": "2026-09-07",
    "quarters": [],
    "official": true
   },
   "8112": {
-   "pe": 4.23,
-   "pb": 1.58,
-   "yield": 4.82,
+   "pe": 4.2,
+   "pb": 1.57,
+   "yield": 4.85,
    "epsTtm": 19.01,
    "divRate": 3.8,
    "exDiv": "2026-07-06",
@@ -8083,10 +8093,10 @@
    "official": true
   },
   "8150": {
-   "pe": 13.48,
+   "pe": 13.43,
    "pb": 1.66,
-   "yield": 1.98,
-   "epsTtm": 4.67,
+   "yield": 1.99,
+   "epsTtm": 4.65,
    "divRate": 1.23,
    "exDiv": "2026-06-29",
    "quarters": [
@@ -8147,9 +8157,9 @@
    "official": true
   },
   "8261": {
-   "pe": 15.9,
-   "pb": 2.01,
-   "yield": 5.03,
+   "pe": 15.79,
+   "pb": 1.99,
+   "yield": 5.07,
    "epsTtm": 6.52,
    "divRate": 5,
    "exDiv": "2026-07-09",
@@ -8185,7 +8195,7 @@
    "pe": 5.21,
    "pb": 3.34,
    "yield": 1.28,
-   "epsTtm": 318.22,
+   "epsTtm": 321.79,
    "divRate": 77.44,
    "exDiv": "2026-12-15",
    "quarters": [
@@ -8220,7 +8230,7 @@
    "pe": 11.07,
    "pb": 1.63,
    "yield": 2.95,
-   "epsTtm": 4.64,
+   "epsTtm": 4.63,
    "divRate": 1.5,
    "exDiv": "2026-07-02",
    "quarters": [
@@ -8252,10 +8262,10 @@
    "official": true
   },
   "8422": {
-   "pe": 19.49,
-   "pb": 2.85,
-   "yield": 5.26,
-   "epsTtm": 1.17,
+   "pe": 19.23,
+   "pb": 2.82,
+   "yield": 5.33,
+   "epsTtm": 1.16,
    "divRate": 1.2,
    "exDiv": "2026-06-29",
    "quarters": [
@@ -8281,10 +8291,10 @@
    "official": true
   },
   "8454": {
-   "pe": 21.26,
-   "pb": 6.64,
-   "yield": 4.48,
-   "epsTtm": 10.49,
+   "pe": 22.26,
+   "pb": 6.95,
+   "yield": 4.28,
+   "epsTtm": 10.98,
    "divRate": 10,
    "exDiv": "2026-06-11",
    "quarters": [
@@ -8316,10 +8326,10 @@
    "official": true
   },
   "8464": {
-   "pe": 15.03,
-   "pb": 3.37,
-   "yield": 4.54,
-   "epsTtm": 23.4,
+   "pe": 14.75,
+   "pb": 3.31,
+   "yield": 4.62,
+   "epsTtm": 22.97,
    "divRate": 16,
    "exDiv": "2026-03-25",
    "quarters": [
@@ -8350,31 +8360,31 @@
    ],
    "official": true
   },
-  "8908": {
-   "pe": 17.8,
-   "pb": 2.94,
-   "yield": 4.64,
-   "epsTtm": 2.17,
-   "divRate": 1.5,
-   "exDiv": "2026-03-26",
+  "8917": {
+   "pe": 20.84,
+   "pb": 3.12,
+   "yield": 4.03,
+   "epsTtm": 2.49,
+   "divRate": 2.1,
+   "exDiv": "2026-07-02",
    "quarters": [],
    "official": true
   },
   "8926": {
-   "pe": 14.95,
-   "pb": 2.41,
-   "yield": 3.6,
-   "epsTtm": 4.21,
+   "pe": 14.34,
+   "pb": 2.31,
+   "yield": 3.75,
+   "epsTtm": 4.04,
    "divRate": 2.12,
    "exDiv": "2026-07-02",
    "quarters": [],
    "official": true
   },
   "8996": {
-   "pe": 70.18,
-   "pb": 20.56,
-   "yield": 0.37,
-   "epsTtm": 17.75,
+   "pe": 71.31,
+   "pb": 20.89,
+   "yield": 0.36,
+   "epsTtm": 18.04,
    "divRate": 4.56,
    "exDiv": "2026-03-27",
    "quarters": [
@@ -8441,10 +8451,10 @@
    "official": true
   },
   "9908": {
-   "pe": 12.72,
+   "pe": 12.68,
    "pb": 0.9,
-   "yield": 4.21,
-   "epsTtm": 2.23,
+   "yield": 4.23,
+   "epsTtm": 2.22,
    "divRate": 1.2,
    "exDiv": "2026-07-15",
    "quarters": [
@@ -8458,10 +8468,10 @@
    "official": true
   },
   "9910": {
-   "pe": 13.86,
-   "pb": 2.32,
-   "yield": 7.09,
-   "epsTtm": 4.16,
+   "pe": 13.48,
+   "pb": 2.25,
+   "yield": 7.3,
+   "epsTtm": 4.04,
    "divRate": 4.1,
    "exDiv": "2026-06-15",
    "quarters": [
@@ -8493,10 +8503,10 @@
    "official": true
   },
   "9911": {
-   "pe": 12.46,
-   "pb": 2.57,
-   "yield": 6.21,
-   "epsTtm": 6.46,
+   "pe": 12.54,
+   "pb": 2.58,
+   "yield": 6.17,
+   "epsTtm": 6.5,
    "divRate": 5,
    "exDiv": "2026-04-01",
    "quarters": [
@@ -8528,10 +8538,10 @@
    "official": true
   },
   "9917": {
-   "pe": 16.11,
-   "pb": 3.73,
-   "yield": 5.79,
-   "epsTtm": 6.63,
+   "pe": 16.64,
+   "pb": 3.85,
+   "yield": 5.61,
+   "epsTtm": 6.84,
    "divRate": 5.43,
    "exDiv": "2026-06-24",
    "quarters": [
@@ -8557,9 +8567,9 @@
    "official": true
   },
   "9921": {
-   "pe": 61.8,
-   "pb": 1.04,
-   "yield": 1.96,
+   "pe": 60.67,
+   "pb": 1.02,
+   "yield": 2,
    "epsTtm": 1.49,
    "divRate": 1.82,
    "exDiv": "2026-08-25",
@@ -8591,46 +8601,11 @@
    ],
    "official": true
   },
-  "9924": {
-   "pe": 11.83,
-   "pb": 0.81,
-   "yield": 6.61,
-   "epsTtm": 3.1,
-   "divRate": 2.5,
-   "exDiv": "2026-06-09",
-   "quarters": [
-    {
-     "q": "4Q2013",
-     "eps": 0.56,
-     "est": 0.65,
-     "end": "2013-12-31"
-    },
-    {
-     "q": "1Q2014",
-     "eps": 0.35,
-     "est": 0.69,
-     "end": "2014-03-31"
-    },
-    {
-     "q": "2Q2014",
-     "eps": 0.91,
-     "est": null,
-     "end": "2014-06-30"
-    },
-    {
-     "q": "3Q2014",
-     "eps": 1.25,
-     "est": null,
-     "end": "2014-09-30"
-    }
-   ],
-   "official": true
-  },
   "9933": {
-   "pe": 8.7,
-   "pb": 2.14,
-   "yield": 1.63,
-   "epsTtm": 6.14,
+   "pe": 8.67,
+   "pb": 2.13,
+   "yield": 1.64,
+   "epsTtm": 6.12,
    "divRate": 0.76,
    "exDiv": "2026-09-08",
    "quarters": [
@@ -8696,46 +8671,46 @@
    ],
    "official": true
   },
-  "9941": {
-   "pe": 9.93,
-   "pb": 1.12,
-   "yield": 6.73,
-   "epsTtm": 7.45,
-   "divRate": 4.38,
-   "exDiv": "2026-09-01",
+  "9939": {
+   "pe": 11.99,
+   "pb": 1.89,
+   "yield": 4.56,
+   "epsTtm": 11.5,
+   "divRate": 6.2,
+   "exDiv": "2026-07-02",
    "quarters": [
     {
-     "q": "2Q2025",
-     "eps": 1.7,
-     "est": 2.18,
-     "end": "2025-06-30"
-    },
-    {
-     "q": "3Q2025",
-     "eps": 2.04,
-     "est": 2.01,
-     "end": "2025-09-30"
-    },
-    {
      "q": "4Q2025",
-     "eps": 1.84,
-     "est": 1.72,
+     "eps": 1.5,
+     "est": 1.26,
      "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 0.98,
-     "est": 1.96,
+     "eps": 2,
+     "est": null,
      "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 4.3,
+     "est": 4.13,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 3.29,
+     "est": null,
+     "end": "2026-09-30"
     }
    ],
    "official": true
   },
   "9945": {
-   "pe": 4.34,
+   "pe": 4.31,
    "pb": 0.41,
-   "yield": 4.11,
-   "epsTtm": 6.39,
+   "yield": 4.14,
+   "epsTtm": 6.35,
    "divRate": 1.1,
    "exDiv": "2026-07-07",
    "quarters": [
@@ -8760,184 +8735,9 @@
    ],
    "official": true
   },
-  "AAPL": {
-   "pe": 38.2,
-   "pb": 44.44,
-   "yield": 0.31,
-   "epsTtm": 8.98,
-   "divRate": 1.08,
-   "exDiv": "2026-11-12",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 2.84,
-     "est": 2.67,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 2.01,
-     "est": 1.94,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 2.02,
-     "est": 1.89,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2.1,
-     "est": 1.98,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "GOOGL": {
-   "pe": 14.9,
-   "pb": 5.3,
-   "yield": 0.31,
-   "epsTtm": 19.15,
-   "divRate": 0.88,
-   "exDiv": "2026-12-07",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 2.82,
-     "est": 2.64,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 5.11,
-     "est": 2.67,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 9.11,
-     "est": 2.9,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2.12,
-     "est": 3.01,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "NVDA": {
-   "pe": 14.7,
-   "pb": 12.37,
-   "yield": 0.71,
-   "epsTtm": 9.31,
-   "divRate": 1,
-   "exDiv": "2026-12-02",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.62,
-     "est": 1.54,
-     "end": "2026-01-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.87,
-     "est": 1.77,
-     "end": "2026-04-30"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 2.22,
-     "est": 2.09,
-     "end": "2026-07-31"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2.68,
-     "est": 2.48,
-     "end": "2026-10-31"
-    }
-   ],
-   "official": false
-  },
-  "META": {
-   "pe": 24.4,
-   "pb": 6.72,
-   "yield": 0.29,
-   "epsTtm": 29.31,
-   "divRate": 2.1,
-   "exDiv": "2026-12-14",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 8.88,
-     "est": 8.22,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 10.44,
-     "est": 6.66,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 6.18,
-     "est": 7.22,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 3.83,
-     "est": 5.42,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "AMZN": {
-   "pe": 22.2,
-   "pb": 4.84,
-   "yield": 0,
-   "epsTtm": 12.37,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.95,
-     "est": 1.96,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 2.78,
-     "est": 1.65,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 5.75,
-     "est": 1.82,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 1.89,
-     "est": 1.96,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "MSFT": {
-   "pe": 24.2,
-   "pb": 7.31,
+   "pe": 24.1,
+   "pb": 7.3,
    "yield": 0.85,
    "epsTtm": 19.16,
    "divRate": 3.92,
@@ -8970,9 +8770,184 @@
    ],
    "official": false
   },
+  "GOOGL": {
+   "pe": 14.7,
+   "pb": 5.26,
+   "yield": 0.31,
+   "epsTtm": 19.15,
+   "divRate": 0.88,
+   "exDiv": "2026-12-07",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 2.82,
+     "est": 2.64,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 5.11,
+     "est": 2.67,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 9.11,
+     "est": 2.9,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.12,
+     "est": 3.01,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "AAPL": {
+   "pe": 37.9,
+   "pb": 44.08,
+   "yield": 0.31,
+   "epsTtm": 8.98,
+   "divRate": 1.08,
+   "exDiv": "2026-11-12",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 2.84,
+     "est": 2.67,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 2.01,
+     "est": 1.94,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.02,
+     "est": 1.89,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.1,
+     "est": 1.98,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "META": {
+   "pe": 24.1,
+   "pb": 6.62,
+   "yield": 0.29,
+   "epsTtm": 29.31,
+   "divRate": 2.1,
+   "exDiv": "2026-12-14",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 8.88,
+     "est": 8.22,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 10.44,
+     "est": 6.66,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 6.18,
+     "est": 7.22,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 3.83,
+     "est": 5.42,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "NVDA": {
+   "pe": 14.7,
+   "pb": 12.33,
+   "yield": 0.71,
+   "epsTtm": 9.31,
+   "divRate": 1,
+   "exDiv": "2026-12-02",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.62,
+     "est": 1.54,
+     "end": "2026-01-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.87,
+     "est": 1.77,
+     "end": "2026-04-30"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.22,
+     "est": 2.09,
+     "end": "2026-07-31"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.68,
+     "est": 2.48,
+     "end": "2026-10-31"
+    }
+   ],
+   "official": false
+  },
+  "AMZN": {
+   "pe": 22,
+   "pb": 4.79,
+   "yield": 0,
+   "epsTtm": 12.37,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.95,
+     "est": 1.96,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 2.78,
+     "est": 1.65,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 5.75,
+     "est": 1.82,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.89,
+     "est": 1.96,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "TSLA": {
-   "pe": 425.6,
-   "pb": 17.15,
+   "pe": 425.9,
+   "pb": 17.16,
    "yield": 0,
    "epsTtm": 0.91,
    "divRate": null,
@@ -9005,44 +8980,9 @@
    ],
    "official": false
   },
-  "MU": {
-   "pe": 6.4,
-   "pb": 4.39,
-   "yield": 0.08,
-   "epsTtm": 110.86,
-   "divRate": 0.6,
-   "exDiv": "2026-12-28",
-   "quarters": [
-    {
-     "q": "1Q2026",
-     "eps": 12.2,
-     "est": 9.16,
-     "end": "2026-02-28"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 25.11,
-     "est": 20.69,
-     "end": "2026-05-31"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 33.42,
-     "est": 31.82,
-     "end": "2026-08-31"
-    },
-    {
-     "q": "4Q2026",
-     "eps": 39.93,
-     "est": 38.44,
-     "end": "2026-11-30"
-    }
-   ],
-   "official": false
-  },
   "TSM": {
-   "pe": 22.5,
-   "pb": 66.59,
+   "pe": 22.1,
+   "pb": 65.57,
    "yield": 1.18,
    "epsTtm": 15.43,
    "divRate": 4.03,
@@ -9076,8 +9016,8 @@
    "official": false
   },
   "AVGO": {
-   "pe": 42.9,
-   "pb": 16.99,
+   "pe": 42.3,
+   "pb": 16.74,
    "yield": 0.72,
    "epsTtm": 9.31,
    "divRate": 2.88,
@@ -9110,79 +9050,44 @@
    ],
    "official": false
   },
-  "ASML": {
-   "pe": 33.9,
-   "pb": 1183.14,
-   "yield": 0.68,
-   "epsTtm": 40.64,
-   "divRate": 9.31,
-   "exDiv": "2026-10-27",
+  "MU": {
+   "pe": 6.3,
+   "pb": 4.3,
+   "yield": 0.08,
+   "epsTtm": 110.86,
+   "divRate": 0.6,
+   "exDiv": "2026-12-28",
    "quarters": [
     {
-     "q": "4Q2025",
-     "eps": 7.34,
-     "est": 7.55,
-     "end": "2025-12-31"
-    },
-    {
      "q": "1Q2026",
-     "eps": 7.15,
-     "est": 6.62,
-     "end": "2026-03-31"
+     "eps": 12.2,
+     "est": 9.16,
+     "end": "2026-02-28"
     },
     {
      "q": "2Q2026",
-     "eps": 7.58,
-     "est": 6.95,
-     "end": "2026-06-30"
+     "eps": 25.11,
+     "est": 20.69,
+     "end": "2026-05-31"
     },
     {
      "q": "3Q2026",
-     "eps": 11.82,
-     "est": 10.76,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "INTC": {
-   "pe": null,
-   "pb": 2.66,
-   "yield": 0,
-   "epsTtm": -2.35,
-   "divRate": null,
-   "exDiv": "2024-08-07",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 0.15,
-     "est": 0.08,
-     "end": "2025-12-31"
+     "eps": 33.42,
+     "est": 31.82,
+     "end": "2026-08-31"
     },
     {
-     "q": "1Q2026",
-     "eps": 0.29,
-     "est": 0.01,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 0.42,
-     "est": 0.22,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 0.52,
-     "est": 0.4,
-     "end": "2026-09-30"
+     "q": "4Q2026",
+     "eps": 39.93,
+     "est": 38.44,
+     "end": "2026-11-30"
     }
    ],
    "official": false
   },
   "AMD": {
-   "pe": 102.9,
-   "pb": 11.55,
+   "pe": 101.1,
+   "pb": 11.34,
    "yield": 0,
    "epsTtm": 4.68,
    "divRate": null,
@@ -9215,44 +9120,44 @@
    ],
    "official": false
   },
-  "TXN": {
-   "pe": 37.8,
-   "pb": 13.9,
-   "yield": 2.08,
-   "epsTtm": 7.71,
-   "divRate": 6.08,
-   "exDiv": "2026-10-30",
+  "ASML": {
+   "pe": 33.7,
+   "pb": 1174.35,
+   "yield": 0.68,
+   "epsTtm": 40.64,
+   "divRate": 9.31,
+   "exDiv": "2026-10-27",
    "quarters": [
     {
      "q": "4Q2025",
-     "eps": 1.27,
-     "est": 1.31,
+     "eps": 7.34,
+     "est": 7.55,
      "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 1.68,
-     "est": 1.37,
+     "eps": 7.15,
+     "est": 6.62,
      "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 2.14,
-     "est": 1.94,
+     "eps": 7.58,
+     "est": 6.95,
      "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 2.62,
-     "est": 2.43,
+     "eps": 11.82,
+     "est": 10.76,
      "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "AMAT": {
-   "pe": 23.3,
-   "pb": 8.9,
+   "pe": 23.1,
+   "pb": 8.81,
    "yield": 0.71,
    "epsTtm": 12.62,
    "divRate": 2.12,
@@ -9285,44 +9190,79 @@
    ],
    "official": false
   },
-  "LRCX": {
-   "pe": 26.5,
-   "pb": 15.96,
-   "yield": 0.73,
-   "epsTtm": 6.71,
-   "divRate": 1.32,
-   "exDiv": "2026-12-02",
+  "INTC": {
+   "pe": null,
+   "pb": 2.61,
+   "yield": 0,
+   "epsTtm": -2.35,
+   "divRate": null,
+   "exDiv": "2024-08-07",
    "quarters": [
     {
      "q": "4Q2025",
-     "eps": 1.27,
-     "est": 1.17,
+     "eps": 0.15,
+     "est": 0.08,
      "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 1.47,
-     "est": 1.36,
+     "eps": 0.29,
+     "est": 0.01,
      "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 1.82,
-     "est": 1.68,
+     "eps": 0.42,
+     "est": 0.22,
      "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 2.2,
-     "est": 2.18,
+     "eps": 0.52,
+     "est": 0.4,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "TXN": {
+   "pe": 37.2,
+   "pb": 13.68,
+   "yield": 2.08,
+   "epsTtm": 7.71,
+   "divRate": 6.08,
+   "exDiv": "2026-10-30",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.27,
+     "est": 1.31,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.68,
+     "est": 1.37,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.14,
+     "est": 1.94,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.62,
+     "est": 2.43,
      "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "PLTR": {
-   "pe": 150.1,
-   "pb": 45.74,
+   "pe": 149.9,
+   "pb": 45.68,
    "yield": 0,
    "epsTtm": 1.42,
    "divRate": null,
@@ -9356,8 +9296,8 @@
    "official": false
   },
   "PANW": {
-   "pe": 935.5,
-   "pb": 15.23,
+   "pe": 917.4,
+   "pb": 14.94,
    "yield": 0,
    "epsTtm": 0.57,
    "divRate": null,
@@ -9390,44 +9330,44 @@
    ],
    "official": false
   },
-  "ORCL": {
-   "pe": 19.8,
-   "pb": 4.77,
-   "yield": 1.74,
-   "epsTtm": 5.86,
-   "divRate": 2,
-   "exDiv": "2027-01-08",
+  "LRCX": {
+   "pe": 26.2,
+   "pb": 15.79,
+   "yield": 0.73,
+   "epsTtm": 6.71,
+   "divRate": 1.32,
+   "exDiv": "2026-12-02",
    "quarters": [
     {
+     "q": "4Q2025",
+     "eps": 1.27,
+     "est": 1.17,
+     "end": "2025-12-31"
+    },
+    {
      "q": "1Q2026",
-     "eps": 1.79,
-     "est": 1.69,
-     "end": "2026-02-28"
+     "eps": 1.47,
+     "est": 1.36,
+     "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 2.11,
-     "est": 1.96,
-     "end": "2026-05-31"
+     "eps": 1.82,
+     "est": 1.68,
+     "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 1.92,
-     "est": 1.74,
-     "end": "2026-08-31"
-    },
-    {
-     "q": "4Q2026",
-     "eps": 2.04,
-     "est": 1.89,
-     "end": "2026-11-30"
+     "eps": 2.2,
+     "est": 2.18,
+     "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "CRWD": {
-   "pe": 2311.5,
-   "pb": 48.35,
+   "pe": 2267.5,
+   "pb": 47.43,
    "yield": 0,
    "epsTtm": 0.12,
    "divRate": null,
@@ -9460,44 +9400,9 @@
    ],
    "official": false
   },
-  "IBM": {
-   "pe": 24.5,
-   "pb": 7.63,
-   "yield": 2.38,
-   "epsTtm": 11.72,
-   "divRate": 6.76,
-   "exDiv": "2026-11-10",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 4.52,
-     "est": 4.29,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.91,
-     "est": 1.81,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 2.93,
-     "est": 2.93,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2.95,
-     "est": 2.87,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "CSCO": {
-   "pe": 36.8,
-   "pb": 10.54,
+   "pe": 36.5,
+   "pb": 10.48,
    "yield": 1.24,
    "epsTtm": 3.76,
    "divRate": 1.68,
@@ -9530,9 +9435,79 @@
    ],
    "official": false
   },
+  "ORCL": {
+   "pe": 19.4,
+   "pb": 4.67,
+   "yield": 1.74,
+   "epsTtm": 5.86,
+   "divRate": 2,
+   "exDiv": "2027-01-08",
+   "quarters": [
+    {
+     "q": "1Q2026",
+     "eps": 1.79,
+     "est": 1.69,
+     "end": "2026-02-28"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.11,
+     "est": 1.96,
+     "end": "2026-05-31"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.92,
+     "est": 1.74,
+     "end": "2026-08-31"
+    },
+    {
+     "q": "4Q2026",
+     "eps": 2.04,
+     "est": 1.89,
+     "end": "2026-11-30"
+    }
+   ],
+   "official": false
+  },
+  "IBM": {
+   "pe": 24.4,
+   "pb": 7.6,
+   "yield": 2.38,
+   "epsTtm": 11.72,
+   "divRate": 6.76,
+   "exDiv": "2026-11-10",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 4.52,
+     "est": 4.29,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.91,
+     "est": 1.81,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.93,
+     "est": 2.93,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.95,
+     "est": 2.87,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "ANET": {
-   "pe": 63.3,
-   "pb": 18.13,
+   "pe": 62.5,
+   "pb": 17.92,
    "yield": 0,
    "epsTtm": 3.73,
    "divRate": null,
@@ -9565,43 +9540,8 @@
    ],
    "official": false
   },
-  "GLW": {
-   "pe": 42.8,
-   "pb": 7.01,
-   "yield": 1.06,
-   "epsTtm": 2.47,
-   "divRate": 1.12,
-   "exDiv": "2026-11-13",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 0.72,
-     "est": 0.71,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 0.7,
-     "est": 0.69,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 0.78,
-     "est": 0.75,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 0.91,
-     "est": 0.88,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "DELL": {
-   "pe": 15.3,
+   "pe": 15.2,
    "pb": null,
    "yield": 0.71,
    "epsTtm": 23.72,
@@ -9635,9 +9575,44 @@
    ],
    "official": false
   },
+  "GLW": {
+   "pe": 42.3,
+   "pb": 6.92,
+   "yield": 1.06,
+   "epsTtm": 2.47,
+   "divRate": 1.12,
+   "exDiv": "2026-11-13",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 0.72,
+     "est": 0.71,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 0.7,
+     "est": 0.69,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 0.78,
+     "est": 0.75,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 0.91,
+     "est": 0.88,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "VRT": {
-   "pe": 34.2,
-   "pb": 12.79,
+   "pe": 33.8,
+   "pb": 12.64,
    "yield": 0.16,
    "epsTtm": 5.35,
    "divRate": 0.29,
@@ -9706,8 +9681,8 @@
    "official": false
   },
   "V": {
-   "pe": 36.4,
-   "pb": 23.4,
+   "pe": 36,
+   "pb": 23.12,
    "yield": 0.7,
    "epsTtm": 12.32,
    "divRate": 3.12,
@@ -9741,8 +9716,8 @@
    "official": false
   },
   "JPM": {
-   "pe": 13,
-   "pb": 2.35,
+   "pe": 12.9,
+   "pb": 2.33,
    "yield": 2.12,
    "epsTtm": 23.84,
    "divRate": 6.6,
@@ -9776,8 +9751,8 @@
    "official": false
   },
   "MA": {
-   "pe": 35.8,
-   "pb": 88.44,
+   "pe": 35.3,
+   "pb": 87.37,
    "yield": 0.59,
    "epsTtm": 19.14,
    "divRate": 4,
@@ -9811,8 +9786,8 @@
    "official": false
   },
   "BAC": {
-   "pe": 11.2,
-   "pb": 1.2,
+   "pe": 11.1,
+   "pb": 1.19,
    "yield": 2.71,
    "epsTtm": 4.19,
    "divRate": 1.28,
@@ -9845,44 +9820,9 @@
    ],
    "official": false
   },
-  "JNJ": {
-   "pe": 39.6,
-   "pb": 7.7,
-   "yield": 2.06,
-   "epsTtm": 6.59,
-   "divRate": 5.36,
-   "exDiv": "2026-11-24",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 2.46,
-     "est": 2.46,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 2.7,
-     "est": 2.68,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 2.9,
-     "est": 2.85,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2.59,
-     "est": 2.52,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "LLY": {
-   "pe": 44.1,
-   "pb": 30.06,
+   "pe": 43.5,
+   "pb": 29.64,
    "yield": 0.59,
    "epsTtm": 30.81,
    "divRate": 7.96,
@@ -9915,8 +9855,43 @@
    ],
    "official": false
   },
+  "JNJ": {
+   "pe": 39.1,
+   "pb": 7.62,
+   "yield": 2.06,
+   "epsTtm": 6.59,
+   "divRate": 5.36,
+   "exDiv": "2026-11-24",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 2.46,
+     "est": 2.46,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 2.7,
+     "est": 2.68,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.9,
+     "est": 2.85,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.59,
+     "est": 2.52,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "ABBV": {
-   "pe": 51,
+   "pe": 50.2,
    "pb": null,
    "yield": 2.35,
    "epsTtm": 5.82,
@@ -9950,9 +9925,44 @@
    ],
    "official": false
   },
+  "MRK": {
+   "pe": 138.6,
+   "pb": 7.54,
+   "yield": 2.55,
+   "epsTtm": 0.99,
+   "divRate": 3.52,
+   "exDiv": "2026-12-15",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 2.04,
+     "est": 2.01,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": -1.28,
+     "est": -1.47,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": -0.13,
+     "est": -0.26,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.49,
+     "est": 2.08,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "UNH": {
-   "pe": 20.2,
-   "pb": 3.23,
+   "pe": 19.9,
+   "pb": 3.19,
    "yield": 2.62,
    "epsTtm": 17.52,
    "divRate": 9.28,
@@ -9986,8 +9996,8 @@
    "official": false
   },
   "WMT": {
-   "pe": 47.4,
-   "pb": 9.82,
+   "pe": 47.1,
+   "pb": 9.75,
    "yield": 0.79,
    "epsTtm": 2.62,
    "divRate": 0.99,
@@ -10020,79 +10030,9 @@
    ],
    "official": false
   },
-  "MRK": {
-   "pe": 140.3,
-   "pb": 7.63,
-   "yield": 2.55,
-   "epsTtm": 0.99,
-   "divRate": 3.52,
-   "exDiv": "2026-12-15",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 2.04,
-     "est": 2.01,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": -1.28,
-     "est": -1.47,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": -0.13,
-     "est": -0.26,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2.49,
-     "est": 2.08,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "HD": {
-   "pe": 22.9,
-   "pb": 18.11,
-   "yield": 2.82,
-   "epsTtm": 14.4,
-   "divRate": 9.32,
-   "exDiv": "2026-12-03",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 2.72,
-     "est": 2.52,
-     "end": "2026-01-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 3.43,
-     "est": 3.41,
-     "end": "2026-04-30"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 4.92,
-     "est": 4.73,
-     "end": "2026-07-31"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 3.86,
-     "est": 3.84,
-     "end": "2026-10-31"
-    }
-   ],
-   "official": false
-  },
   "COST": {
    "pe": 48.1,
-   "pb": 19.62,
+   "pb": 19.6,
    "yield": 0.56,
    "epsTtm": 21.92,
    "divRate": 5.88,
@@ -10125,44 +10065,9 @@
    ],
    "official": false
   },
-  "PG": {
-   "pe": 26.4,
-   "pb": 7.49,
-   "yield": 2.48,
-   "epsTtm": 6.64,
-   "divRate": 4.35,
-   "exDiv": "2026-10-23",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.88,
-     "est": 1.86,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.59,
-     "est": 1.56,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 1.43,
-     "est": 1.41,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2,
-     "est": 1.89,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "KO": {
-   "pe": 27.9,
-   "pb": 10.9,
+   "pe": 27.8,
+   "pb": 10.83,
    "yield": 2.24,
    "epsTtm": 3.39,
    "divRate": 2.12,
@@ -10195,9 +10100,149 @@
    ],
    "official": false
   },
+  "PG": {
+   "pe": 26.2,
+   "pb": 7.41,
+   "yield": 2.48,
+   "epsTtm": 6.64,
+   "divRate": 4.35,
+   "exDiv": "2026-10-23",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.88,
+     "est": 1.86,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.59,
+     "est": 1.56,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 1.43,
+     "est": 1.41,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2,
+     "est": 1.89,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "HD": {
+   "pe": 22.5,
+   "pb": 17.86,
+   "yield": 2.82,
+   "epsTtm": 14.4,
+   "divRate": 9.32,
+   "exDiv": "2026-12-03",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 2.72,
+     "est": 2.52,
+     "end": "2026-01-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 3.43,
+     "est": 3.41,
+     "end": "2026-04-30"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 4.92,
+     "est": 4.73,
+     "end": "2026-07-31"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 3.86,
+     "est": 3.84,
+     "end": "2026-10-31"
+    }
+   ],
+   "official": false
+  },
+  "NFLX": {
+   "pe": 18,
+   "pb": 8.73,
+   "yield": 0,
+   "epsTtm": 3.46,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 0.56,
+     "est": 0.55,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.23,
+     "est": 1.25,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 0.8,
+     "est": 0.79,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 0.87,
+     "est": 0.82,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "DIS": {
+   "pe": 24,
+   "pb": 2.1,
+   "yield": 1.48,
+   "epsTtm": 5.63,
+   "divRate": 2,
+   "exDiv": "2027-06-11",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.63,
+     "est": 1.58,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.57,
+     "est": 1.5,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.06,
+     "est": 1.85,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.77,
+     "est": 1.68,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "TMUS": {
-   "pe": 16.5,
-   "pb": 3.24,
+   "pe": 16.2,
+   "pb": 3.17,
    "yield": 2.73,
    "epsTtm": 10.37,
    "divRate": 4.68,
@@ -10232,7 +10277,7 @@
   },
   "VZ": {
    "pe": 13.1,
-   "pb": 2.01,
+   "pb": 2,
    "yield": 5.5,
    "epsTtm": 3.92,
    "divRate": 2.83,
@@ -10265,114 +10310,9 @@
    ],
    "official": false
   },
-  "NFLX": {
-   "pe": 18.2,
-   "pb": 8.81,
-   "yield": 0,
-   "epsTtm": 3.46,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 0.56,
-     "est": 0.55,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.23,
-     "est": 1.25,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 0.8,
-     "est": 0.79,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 0.87,
-     "est": 0.82,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "DIS": {
-   "pe": 24.1,
-   "pb": 2.11,
-   "yield": 1.48,
-   "epsTtm": 5.63,
-   "divRate": 2,
-   "exDiv": "2027-06-11",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.63,
-     "est": 1.58,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.57,
-     "est": 1.5,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 2.06,
-     "est": 1.85,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 1.77,
-     "est": 1.68,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "GE": {
-   "pe": 40.5,
-   "pb": 20.92,
-   "yield": 0.53,
-   "epsTtm": 8.75,
-   "divRate": 1.88,
-   "exDiv": "2026-12-28",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.57,
-     "est": 1.43,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.86,
-     "est": 1.6,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 2.02,
-     "est": 1.86,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 2.25,
-     "est": 2.02,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "T": {
-   "pe": 13,
-   "pb": 1.54,
+   "pe": 12.9,
+   "pb": 1.53,
    "yield": 4.55,
    "epsTtm": 1.87,
    "divRate": 1.11,
@@ -10405,9 +10345,44 @@
    ],
    "official": false
   },
+  "GE": {
+   "pe": 40.2,
+   "pb": 20.73,
+   "yield": 0.53,
+   "epsTtm": 8.75,
+   "divRate": 1.88,
+   "exDiv": "2026-12-28",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.57,
+     "est": 1.43,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.86,
+     "est": 1.6,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 2.02,
+     "est": 1.86,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 2.25,
+     "est": 2.02,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "CAT": {
-   "pe": 22.8,
-   "pb": 12.4,
+   "pe": 22.5,
+   "pb": 12.23,
    "yield": 1.12,
    "epsTtm": 25.48,
    "divRate": 6.52,
@@ -10441,8 +10416,8 @@
    "official": false
   },
   "RTX": {
-   "pe": 34.1,
-   "pb": 4.09,
+   "pe": 34,
+   "pb": 4.08,
    "yield": 1.4,
    "epsTtm": 6.15,
    "divRate": 2.92,
@@ -10476,8 +10451,8 @@
    "official": false
   },
   "UNP": {
-   "pe": 22.9,
-   "pb": 7.92,
+   "pe": 22.7,
+   "pb": 7.86,
    "yield": 1.94,
    "epsTtm": 12.82,
    "divRate": 5.68,
@@ -10511,8 +10486,8 @@
    "official": false
   },
   "DE": {
-   "pe": 35.4,
-   "pb": 6.07,
+   "pe": 35,
+   "pb": 5.99,
    "yield": 1.07,
    "epsTtm": 17.95,
    "divRate": 6.8,
@@ -10545,114 +10520,9 @@
    ],
    "official": false
   },
-  "CVX": {
-   "pe": 15.4,
-   "pb": 2.14,
-   "yield": 3.31,
-   "epsTtm": 13.89,
-   "divRate": 7.12,
-   "exDiv": "2026-11-18",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.52,
-     "est": 1.44,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.41,
-     "est": 0.97,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 6.06,
-     "est": 5.57,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 5.28,
-     "est": 4.87,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "COP": {
-   "pe": 14.6,
-   "pb": 2.49,
-   "yield": 2.67,
-   "epsTtm": 9.49,
-   "divRate": 3.72,
-   "exDiv": "2026-11-16",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.02,
-     "est": 1.1,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.89,
-     "est": 1.72,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 3.24,
-     "est": 2.93,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 3.27,
-     "est": 3.05,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "SO": {
-   "pe": 21.5,
-   "pb": 2.6,
-   "yield": 3.23,
-   "epsTtm": 4.38,
-   "divRate": 3.04,
-   "exDiv": "2026-11-16",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 0.55,
-     "est": 0.56,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.32,
-     "est": 1.21,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 1.13,
-     "est": 1.01,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 1.94,
-     "est": 1.71,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "XOM": {
-   "pe": 16.7,
-   "pb": 2.49,
+   "pe": 16.6,
+   "pb": 2.48,
    "yield": 2.63,
    "epsTtm": 9.72,
    "divRate": 4.28,
@@ -10685,9 +10555,44 @@
    ],
    "official": false
   },
+  "CVX": {
+   "pe": 15.6,
+   "pb": 2.14,
+   "yield": 3.31,
+   "epsTtm": 13.62,
+   "divRate": 7.12,
+   "exDiv": "2026-11-18",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.52,
+     "est": 1.44,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.41,
+     "est": 0.97,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 6.06,
+     "est": 5.57,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 5.28,
+     "est": 4.87,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "NEE": {
-   "pe": 15.1,
-   "pb": 2.87,
+   "pe": 15,
+   "pb": 2.83,
    "yield": 2.96,
    "epsTtm": 5.55,
    "divRate": 2.49,
@@ -10720,44 +10625,44 @@
    ],
    "official": false
   },
-  "HPE": {
-   "pe": 16.2,
-   "pb": 2.38,
-   "yield": 1.38,
-   "epsTtm": 3.07,
-   "divRate": 0.68,
-   "exDiv": "2026-12-09",
+  "SO": {
+   "pe": 21.3,
+   "pb": 2.58,
+   "yield": 3.23,
+   "epsTtm": 4.38,
+   "divRate": 3.04,
+   "exDiv": "2026-11-16",
    "quarters": [
     {
      "q": "4Q2025",
-     "eps": 0.65,
-     "est": 0.59,
-     "end": "2026-01-31"
+     "eps": 0.55,
+     "est": 0.56,
+     "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 0.79,
-     "est": 0.53,
-     "end": "2026-04-30"
+     "eps": 1.32,
+     "est": 1.21,
+     "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 1.11,
-     "est": 0.94,
-     "end": "2026-07-31"
+     "eps": 1.13,
+     "est": 1.01,
+     "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 1.43,
-     "est": 1.29,
-     "end": "2026-10-31"
+     "eps": 1.94,
+     "est": 1.71,
+     "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "MRVL": {
-   "pe": 98.7,
-   "pb": 7.36,
+   "pe": 97.5,
+   "pb": 7.27,
    "yield": 0.15,
    "epsTtm": 1.62,
    "divRate": 0.24,
@@ -10792,7 +10697,7 @@
   },
   "SMCI": {
    "pe": 5.5,
-   "pb": 1.46,
+   "pb": 1.45,
    "yield": 0,
    "epsTtm": 4.74,
    "divRate": null,
@@ -10825,9 +10730,79 @@
    ],
    "official": false
   },
+  "COP": {
+   "pe": 14.6,
+   "pb": 2.48,
+   "yield": 2.67,
+   "epsTtm": 9.49,
+   "divRate": 3.72,
+   "exDiv": "2026-11-16",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.02,
+     "est": 1.1,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.89,
+     "est": 1.72,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 3.24,
+     "est": 2.93,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 3.27,
+     "est": 3.05,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "HPE": {
+   "pe": 16.1,
+   "pb": 2.36,
+   "yield": 1.38,
+   "epsTtm": 3.07,
+   "divRate": 0.68,
+   "exDiv": "2026-12-09",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 0.65,
+     "est": 0.59,
+     "end": "2026-01-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 0.79,
+     "est": 0.53,
+     "end": "2026-04-30"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 1.11,
+     "est": 0.94,
+     "end": "2026-07-31"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.43,
+     "est": 1.29,
+     "end": "2026-10-31"
+    }
+   ],
+   "official": false
+  },
   "WDC": {
    "pe": 12.4,
-   "pb": 14.06,
+   "pb": 14.12,
    "yield": 0.2,
    "epsTtm": 28.43,
    "divRate": 0.7,
@@ -10861,8 +10836,8 @@
    "official": false
   },
   "STX": {
-   "pe": 31.7,
-   "pb": 40.28,
+   "pe": 31.8,
+   "pb": 40.35,
    "yield": 0.5,
    "epsTtm": 19.07,
    "divRate": 3.04,
@@ -10895,44 +10870,9 @@
    ],
    "official": false
   },
-  "SNDK": {
-   "pe": 5.6,
-   "pb": 5.54,
-   "yield": 0,
-   "epsTtm": 15.64,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 0.78,
-     "est": 0.44,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 2.93,
-     "est": 1.83,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 4.91,
-     "est": 4.31,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 6.19,
-     "est": 5.8,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "COHR": {
-   "pe": 51.5,
-   "pb": 4.33,
+   "pe": 50.6,
+   "pb": 4.25,
    "yield": 0,
    "epsTtm": 4.83,
    "divRate": null,
@@ -10965,44 +10905,44 @@
    ],
    "official": false
   },
-  "LITE": {
-   "pe": null,
-   "pb": 12.4,
+  "SNDK": {
+   "pe": 5.5,
+   "pb": 5.43,
    "yield": 0,
-   "epsTtm": -89.62,
+   "epsTtm": 15.64,
    "divRate": null,
    "exDiv": null,
    "quarters": [
     {
      "q": "4Q2025",
-     "eps": 1.67,
-     "est": 1.41,
+     "eps": 0.78,
+     "est": 0.44,
      "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 2.37,
-     "est": 2.27,
+     "eps": 2.93,
+     "est": 1.83,
      "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 3.23,
-     "est": 2.97,
+     "eps": 4.91,
+     "est": 4.31,
      "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 4.57,
-     "est": 4.22,
+     "eps": 6.19,
+     "est": 5.8,
      "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "CIEN": {
-   "pe": 45.7,
-   "pb": 12.01,
+   "pe": 44.9,
+   "pb": 11.81,
    "yield": 0,
    "epsTtm": 5.81,
    "divRate": null,
@@ -11029,79 +10969,9 @@
    ],
    "official": false
   },
-  "AAOI": {
-   "pe": null,
-   "pb": 1.23,
-   "yield": 0,
-   "epsTtm": -0.38,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": -0.01,
-     "est": -0.11,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": -0.07,
-     "est": -0.05,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 0.06,
-     "est": 0.02,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 0.17,
-     "est": 0.14,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "CRDO": {
-   "pe": 28.3,
-   "pb": 5.71,
-   "yield": 0,
-   "epsTtm": 3.18,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.07,
-     "est": 0.94,
-     "end": "2026-01-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 1.16,
-     "est": 1.03,
-     "end": "2026-04-30"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 1.2,
-     "est": 1.17,
-     "end": "2026-07-31"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 1.36,
-     "est": 1.28,
-     "end": "2026-10-31"
-    }
-   ],
-   "official": false
-  },
   "FN": {
-   "pe": 25.7,
-   "pb": 4.86,
+   "pe": 25.3,
+   "pb": 4.78,
    "yield": 0,
    "epsTtm": 13.25,
    "divRate": null,
@@ -11134,9 +11004,114 @@
    ],
    "official": false
   },
+  "AAOI": {
+   "pe": null,
+   "pb": 1.21,
+   "yield": 0,
+   "epsTtm": -0.38,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": -0.01,
+     "est": -0.11,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": -0.07,
+     "est": -0.05,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 0.06,
+     "est": 0.02,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 0.17,
+     "est": 0.14,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "LITE": {
+   "pe": null,
+   "pb": 12.29,
+   "yield": 0,
+   "epsTtm": -89.62,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.67,
+     "est": 1.41,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 2.37,
+     "est": 2.27,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 3.23,
+     "est": 2.97,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 4.57,
+     "est": 4.22,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "CRDO": {
+   "pe": 27.7,
+   "pb": 5.59,
+   "yield": 0,
+   "epsTtm": 3.18,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.07,
+     "est": 0.94,
+     "end": "2026-01-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.16,
+     "est": 1.03,
+     "end": "2026-04-30"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 1.2,
+     "est": 1.17,
+     "end": "2026-07-31"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.36,
+     "est": 1.28,
+     "end": "2026-10-31"
+    }
+   ],
+   "official": false
+  },
   "NVT": {
-   "pe": 29,
-   "pb": 4.7,
+   "pe": 28.7,
+   "pb": 4.65,
    "yield": 0.77,
    "epsTtm": 4.12,
    "divRate": 0.92,
@@ -11170,8 +11145,8 @@
    "official": false
   },
   "MOD": {
-   "pe": 106.2,
-   "pb": 10.97,
+   "pe": 106.1,
+   "pb": 10.96,
    "yield": 0,
    "epsTtm": 2.39,
    "divRate": null,
@@ -11204,44 +11179,9 @@
    ],
    "official": false
   },
-  "KLAC": {
-   "pe": 34.6,
-   "pb": 27.62,
-   "yield": 0.66,
-   "epsTtm": 3.99,
-   "divRate": 0.92,
-   "exDiv": "2026-11-16",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 0.89,
-     "est": 0.88,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 0.94,
-     "est": 0.92,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 1.05,
-     "est": 1,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 1.22,
-     "est": 1.18,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "ETN": {
-   "pe": 33.3,
-   "pb": 6.17,
+   "pe": 33.1,
+   "pb": 6.13,
    "yield": 1.32,
    "epsTtm": 10.01,
    "divRate": 4.4,
@@ -11274,9 +11214,44 @@
    ],
    "official": false
   },
+  "KLAC": {
+   "pe": 34.4,
+   "pb": 27.43,
+   "yield": 0.66,
+   "epsTtm": 3.99,
+   "divRate": 0.92,
+   "exDiv": "2026-11-16",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 0.89,
+     "est": 0.88,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 0.94,
+     "est": 0.92,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 1.05,
+     "est": 1,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.22,
+     "est": 1.18,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
   "NOW": {
-   "pe": 58.8,
-   "pb": 6.48,
+   "pe": 58.3,
+   "pb": 6.42,
    "yield": 0,
    "epsTtm": 1.39,
    "divRate": null,
@@ -11309,54 +11284,9 @@
    ],
    "official": false
   },
-  "ANT": {
-   "pe": null,
-   "pb": null,
-   "yield": 0,
-   "epsTtm": -9.49,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [],
-   "official": false
-  },
-  "GS": {
-   "pe": 11.7,
-   "pb": 2.21,
-   "yield": 2.46,
-   "epsTtm": 69.55,
-   "divRate": 20,
-   "exDiv": "2026-12-02",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 14.01,
-     "est": 11.65,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 17.55,
-     "est": 16.39,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 20.98,
-     "est": 14.54,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 17.01,
-     "est": 13.09,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
   "CRM": {
-   "pe": 14,
-   "pb": 3.05,
+   "pe": 13.6,
+   "pb": 2.97,
    "yield": 1.13,
    "epsTtm": 11.22,
    "divRate": 1.76,
@@ -11389,44 +11319,54 @@
    ],
    "official": false
   },
-  "MS": {
-   "pe": 13.2,
-   "pb": 2.43,
-   "yield": 2.76,
-   "epsTtm": 12.61,
-   "divRate": 4.6,
-   "exDiv": "2026-10-30",
+  "ANT": {
+   "pe": null,
+   "pb": null,
+   "yield": 0,
+   "epsTtm": -9.49,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [],
+   "official": false
+  },
+  "GS": {
+   "pe": 11.5,
+   "pb": 2.19,
+   "yield": 2.46,
+   "epsTtm": 69.55,
+   "divRate": 20,
+   "exDiv": "2026-12-02",
    "quarters": [
     {
      "q": "4Q2025",
-     "eps": 2.68,
-     "est": 2.45,
+     "eps": 14.01,
+     "est": 11.65,
      "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 3.43,
-     "est": 3.02,
+     "eps": 17.55,
+     "est": 16.39,
      "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 3.46,
-     "est": 2.93,
+     "eps": 20.98,
+     "est": 14.54,
      "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 3.03,
-     "est": 2.92,
+     "eps": 17.01,
+     "est": 13.09,
      "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "SNPS": {
-   "pe": 101.9,
-   "pb": 2.61,
+   "pe": 100.1,
+   "pb": 2.56,
    "yield": 0,
    "epsTtm": 4.11,
    "divRate": null,
@@ -11459,44 +11399,44 @@
    ],
    "official": false
   },
-  "ARM": {
-   "pe": 205.9,
-   "pb": 21.09,
-   "yield": 0,
-   "epsTtm": 0.87,
-   "divRate": null,
-   "exDiv": null,
+  "MS": {
+   "pe": 13,
+   "pb": 2.4,
+   "yield": 2.76,
+   "epsTtm": 12.61,
+   "divRate": 4.6,
+   "exDiv": "2026-10-30",
    "quarters": [
     {
      "q": "4Q2025",
-     "eps": 0.43,
-     "est": 0.41,
+     "eps": 2.68,
+     "est": 2.45,
      "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 0.6,
-     "est": 0.58,
+     "eps": 3.43,
+     "est": 3.02,
      "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 0.45,
-     "est": 0.4,
+     "eps": 3.46,
+     "est": 2.93,
      "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 0.52,
-     "est": 0.48,
+     "eps": 3.03,
+     "est": 2.92,
      "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "CDNS": {
-   "pe": 54.7,
-   "pb": 10.98,
+   "pe": 54.1,
+   "pb": 10.86,
    "yield": 0,
    "epsTtm": 5.03,
    "divRate": null,
@@ -11529,79 +11469,44 @@
    ],
    "official": false
   },
-  "ABT": {
-   "pe": 42.2,
-   "pb": 3.84,
-   "yield": 2.51,
-   "epsTtm": 2.68,
-   "divRate": 2.68,
-   "exDiv": "2027-01-15",
+  "ARM": {
+   "pe": 201.6,
+   "pb": 20.65,
+   "yield": 0,
+   "epsTtm": 0.87,
+   "divRate": null,
+   "exDiv": null,
    "quarters": [
     {
      "q": "4Q2025",
-     "eps": 1.5,
-     "est": 1.49,
+     "eps": 0.43,
+     "est": 0.41,
      "end": "2025-12-31"
     },
     {
      "q": "1Q2026",
-     "eps": 1.15,
-     "est": 1.15,
+     "eps": 0.6,
+     "est": 0.58,
      "end": "2026-03-31"
     },
     {
      "q": "2Q2026",
-     "eps": 1.31,
-     "est": 1.28,
+     "eps": 0.45,
+     "est": 0.4,
      "end": "2026-06-30"
     },
     {
      "q": "3Q2026",
-     "eps": 1.42,
-     "est": 1.42,
-     "end": "2026-09-30"
-    }
-   ],
-   "official": false
-  },
-  "DAL": {
-   "pe": 17.1,
-   "pb": 2.48,
-   "yield": 1.03,
-   "epsTtm": 5.01,
-   "divRate": 0.86,
-   "exDiv": "2026-10-15",
-   "quarters": [
-    {
-     "q": "4Q2025",
-     "eps": 1.55,
-     "est": 1.55,
-     "end": "2025-12-31"
-    },
-    {
-     "q": "1Q2026",
-     "eps": 0.64,
-     "est": 0.57,
-     "end": "2026-03-31"
-    },
-    {
-     "q": "2Q2026",
-     "eps": 1.56,
-     "est": 1.49,
-     "end": "2026-06-30"
-    },
-    {
-     "q": "3Q2026",
-     "eps": 1.72,
-     "est": 1.76,
+     "eps": 0.52,
+     "est": 0.48,
      "end": "2026-09-30"
     }
    ],
    "official": false
   },
   "ISRG": {
-   "pe": 52.4,
-   "pb": 9.39,
+   "pe": 52,
+   "pb": 9.32,
    "yield": 0,
    "epsTtm": 8.27,
    "divRate": null,
@@ -11635,8 +11540,8 @@
    "official": false
   },
   "NVO": {
-   "pe": 10.2,
-   "pb": 5.43,
+   "pe": 10.1,
+   "pb": 5.37,
    "yield": 4.46,
    "epsTtm": 3.96,
    "divRate": 1.8,
@@ -11670,8 +11575,8 @@
    "official": false
   },
   "UAL": {
-   "pe": 10.3,
-   "pb": 2.05,
+   "pe": 10.1,
+   "pb": 2.01,
    "yield": 0,
    "epsTtm": 10.92,
    "divRate": null,
@@ -11704,14 +11609,74 @@
    ],
    "official": false
   },
-  "006208": {
-   "pe": 23.5,
-   "pb": null,
-   "yield": 3.95,
-   "epsTtm": null,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [],
+  "DAL": {
+   "pe": 16.9,
+   "pb": 2.46,
+   "yield": 1.03,
+   "epsTtm": 5.01,
+   "divRate": 0.86,
+   "exDiv": "2026-10-15",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.55,
+     "est": 1.55,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 0.64,
+     "est": 0.57,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 1.56,
+     "est": 1.49,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.72,
+     "est": 1.76,
+     "end": "2026-09-30"
+    }
+   ],
+   "official": false
+  },
+  "ABT": {
+   "pe": 41.6,
+   "pb": 3.78,
+   "yield": 2.51,
+   "epsTtm": 2.68,
+   "divRate": 2.68,
+   "exDiv": "2027-01-15",
+   "quarters": [
+    {
+     "q": "4Q2025",
+     "eps": 1.5,
+     "est": 1.49,
+     "end": "2025-12-31"
+    },
+    {
+     "q": "1Q2026",
+     "eps": 1.15,
+     "est": 1.15,
+     "end": "2026-03-31"
+    },
+    {
+     "q": "2Q2026",
+     "eps": 1.31,
+     "est": 1.28,
+     "end": "2026-06-30"
+    },
+    {
+     "q": "3Q2026",
+     "eps": 1.42,
+     "est": 1.42,
+     "end": "2026-09-30"
+    }
+   ],
    "official": false
   },
   "0050": {
@@ -11724,8 +11689,28 @@
    "quarters": [],
    "official": false
   },
+  "006208": {
+   "pe": 23.5,
+   "pb": null,
+   "yield": 3.95,
+   "epsTtm": null,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [],
+   "official": false
+  },
+  "0056": {
+   "pe": 15,
+   "pb": null,
+   "yield": 10.18,
+   "epsTtm": null,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [],
+   "official": false
+  },
   "BKNG": {
-   "pe": 16.2,
+   "pe": 15.9,
    "pb": null,
    "yield": 1.13,
    "epsTtm": 9.22,
@@ -11759,10 +11744,10 @@
    ],
    "official": false
   },
-  "0056": {
-   "pe": 15,
+  "00878": {
+   "pe": 15.2,
    "pb": null,
-   "yield": 10.18,
+   "yield": 11.16,
    "epsTtm": null,
    "divRate": null,
    "exDiv": null,
@@ -11779,18 +11764,8 @@
    "quarters": [],
    "official": false
   },
-  "00878": {
-   "pe": 15.2,
-   "pb": null,
-   "yield": 11.16,
-   "epsTtm": null,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [],
-   "official": false
-  },
   "SPY": {
-   "pe": 22.3,
+   "pe": 22.1,
    "pb": null,
    "yield": 1.03,
    "epsTtm": null,
@@ -11800,7 +11775,7 @@
    "official": false
   },
   "VOO": {
-   "pe": 22.4,
+   "pe": 22.1,
    "pb": null,
    "yield": 1.1,
    "epsTtm": null,
@@ -11809,8 +11784,18 @@
    "quarters": [],
    "official": false
   },
+  "QQQ": {
+   "pe": 25.2,
+   "pb": null,
+   "yield": 0.47,
+   "epsTtm": null,
+   "divRate": null,
+   "exDiv": null,
+   "quarters": [],
+   "official": false
+  },
   "SOXX": {
-   "pe": 24.1,
+   "pe": 23.8,
    "pb": null,
    "yield": 0.3,
    "epsTtm": null,
@@ -11820,19 +11805,9 @@
    "official": false
   },
   "VTI": {
-   "pe": 21.8,
+   "pe": 21.6,
    "pb": null,
    "yield": 1.09,
-   "epsTtm": null,
-   "divRate": null,
-   "exDiv": null,
-   "quarters": [],
-   "official": false
-  },
-  "QQQ": {
-   "pe": 25.4,
-   "pb": null,
-   "yield": 0.47,
    "epsTtm": null,
    "divRate": null,
    "exDiv": null,
