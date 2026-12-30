@@ -22,7 +22,7 @@ const BANNED = /加碼|減碼|停損|停利|買進|賣出|進場|出場|抄底|�
 const len = (s) => [...String(s ?? '')].length
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s ?? '')
 
-/** 回傳錯誤訊息陣列；空陣列＝通過。companies＝universe.companies（驗 ids 用）。 */
+/** 回傳錯誤訊息陣列；空陣列＝通過。companies＝universe.companies（驗 ids 用）；傳 null 就不驗 ids。 */
 export function checkDailyEntry(e, companies) {
   const errs = []
   const within = (k, v, min, max) => {
@@ -40,7 +40,7 @@ export function checkDailyEntry(e, companies) {
       within(`points[${i}].title`, p?.title, 4, 24)
       within(`points[${i}].text`, p?.text, 30, 160)
       if (!Array.isArray(p?.ids) || p.ids.length > 4) errs.push(`points[${i}].ids 需 0–4 個`)
-      else for (const id of p.ids) if (!companies[id]) errs.push(`points[${i}].ids 的 ${id} 不在榜單`)
+      else if (companies) for (const id of p.ids) if (!companies[id]) errs.push(`points[${i}].ids 的 ${id} 不在榜單`)
     })
   if (!Array.isArray(e.watch) || e.watch.length < 2 || e.watch.length > 4) errs.push('watch 需 2–4 則')
   else e.watch.forEach((w, i) => within(`watch[${i}]`, w, 10, 100))
@@ -52,7 +52,9 @@ export function checkDailyEntry(e, companies) {
 
 export function checkDailyFile(d, companies) {
   if (!Array.isArray(d?.entries)) return ['entries 不是陣列']
-  return d.entries.flatMap((e, i) => checkDailyEntry(e, companies).map((m) => `entries[${i}] ${m}`))
+  // 已存檔的舊點評不驗 ids：榜單每天換，舊文提到的公司掉出榜單是正常的（前端本來就只顯示還在榜單的），
+  // 不能因此讓整個 check 失敗、全站停更。ids 只在產生當下把關（gen 時已濾掉榜單外的）。
+  return d.entries.flatMap((e, i) => checkDailyEntry(e, null).map((m) => `entries[${i}] ${m}`))
 }
 
 // ───────────────────────── 行情底稿 ─────────────────────────
