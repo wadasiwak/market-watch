@@ -42,6 +42,12 @@ node scripts/grade-stances.mjs || echo "⚠️ grade-stances 失敗"
 git add -A public/data data
 if git diff --cached --quiet; then echo "沒有變更"; else
   git commit -q -m "data: $(date +%F) 每日更新" && echo "已 commit"
-  [ $HAS_REMOTE = 1 ] && git push -q && echo "已 push"
+  if [ $HAS_REMOTE = 1 ]; then
+    if git push -q; then echo "已 push"; else echo "✗ push 失敗"; exit 1; fi
+  fi
 fi
+# 成功紀錄：~/bin/health-check/check-pipelines.py 比對這個檔，沒按時出現就寄警報信
+# （check 未過／push 失敗都走不到這行）。格式要跟其他管線的 sent.log 一致。
+[ "$(date +%H)" -lt 12 ] && SHIFT="早班" || SHIFT="晚班"
+echo "$(date '+%F %T') sent: market-watch $SHIFT 更新完成" >>"$LOG_DIR/sent.log"
 echo "===== $(date '+%F %T') done ====="
