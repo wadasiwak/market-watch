@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:13:17.469Z",
+ "generatedAt": "2026-12-31T23:56:11.008Z",
  "earnings": {
   "1101": {
    "date": "2027-03-10",
@@ -531,19 +531,15 @@
   "9937": null,
   "9939": null,
   "9945": null,
-  "MSFT": {
-   "date": "2027-01-27",
+  "AAPL": {
+   "date": "2027-01-28",
    "estimated": false
   },
   "GOOGL": {
    "date": "2027-02-03",
    "estimated": false
   },
-  "AAPL": {
-   "date": "2027-01-28",
-   "estimated": false
-  },
-  "META": {
+  "MSFT": {
    "date": "2027-01-27",
    "estimated": false
   },
@@ -555,12 +551,12 @@
    "date": "2027-02-04",
    "estimated": false
   },
-  "TSLA": {
+  "META": {
    "date": "2027-01-27",
    "estimated": false
   },
-  "TSM": {
-   "date": "2027-01-14",
+  "TSLA": {
+   "date": "2027-01-27",
    "estimated": false
   },
   "AVGO": {
@@ -575,20 +571,28 @@
    "date": "2027-02-02",
    "estimated": false
   },
-  "ASML": {
-   "date": "2027-01-27",
+  "TSM": {
+   "date": "2027-01-14",
    "estimated": false
   },
-  "AMAT": {
-   "date": "2027-02-11",
+  "ASML": {
+   "date": "2027-01-27",
    "estimated": false
   },
   "INTC": {
    "date": "2027-01-28",
    "estimated": false
   },
+  "AMAT": {
+   "date": "2027-02-11",
+   "estimated": false
+  },
   "TXN": {
    "date": "2027-01-26",
+   "estimated": false
+  },
+  "LRCX": {
+   "date": "2027-01-27",
    "estimated": false
   },
   "PLTR": {
@@ -599,8 +603,8 @@
    "date": "2027-02-16",
    "estimated": false
   },
-  "LRCX": {
-   "date": "2027-01-27",
+  "ORCL": {
+   "date": "2027-03-11",
    "estimated": false
   },
   "CRWD": {
@@ -609,10 +613,6 @@
   },
   "CSCO": {
    "date": "2027-02-10",
-   "estimated": false
-  },
-  "ORCL": {
-   "date": "2027-03-11",
    "estimated": false
   },
   "IBM": {
@@ -627,10 +627,6 @@
    "date": "2027-02-25",
    "estimated": false
   },
-  "GLW": {
-   "date": "2027-01-27",
-   "estimated": false
-  },
   "VRT": {
    "date": "2027-02-10",
    "estimated": false
@@ -643,12 +639,16 @@
    "date": "2027-01-26",
    "estimated": false
   },
-  "JPM": {
-   "date": "2027-01-14",
+  "GLW": {
+   "date": "2027-01-27",
    "estimated": false
   },
   "MA": {
    "date": "2027-01-28",
+   "estimated": false
+  },
+  "JPM": {
+   "date": "2027-01-14",
    "estimated": false
   },
   "BAC": {
@@ -663,12 +663,12 @@
    "date": "2027-01-26",
    "estimated": false
   },
-  "ABBV": {
-   "date": "2027-02-03",
-   "estimated": false
-  },
   "MRK": {
    "date": "2027-02-02",
+   "estimated": false
+  },
+  "ABBV": {
+   "date": "2027-02-03",
    "estimated": false
   },
   "UNH": {
@@ -679,12 +679,12 @@
    "date": "2027-02-18",
    "estimated": false
   },
-  "COST": {
-   "date": "2027-03-04",
-   "estimated": false
-  },
   "KO": {
    "date": "2027-02-09",
+   "estimated": false
+  },
+  "COST": {
+   "date": "2027-03-04",
    "estimated": false
   },
   "PG": {
@@ -695,19 +695,23 @@
    "date": "2027-02-23",
    "estimated": false
   },
-  "NFLX": {
-   "date": "2027-01-21",
-   "estimated": false
-  },
   "DIS": {
    "date": "2027-02-01",
    "estimated": false
   },
-  "TMUS": {
-   "date": "2027-01-28",
+  "NFLX": {
+   "date": "2027-01-21",
    "estimated": false
   },
   "VZ": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "GE": {
+   "date": "2027-01-21",
+   "estimated": false
+  },
+  "TMUS": {
    "date": "2027-01-28",
    "estimated": false
   },
@@ -715,40 +719,44 @@
    "date": "2027-01-27",
    "estimated": false
   },
-  "GE": {
-   "date": "2027-01-21",
+  "RTX": {
+   "date": "2027-01-26",
    "estimated": false
   },
   "CAT": {
    "date": "2027-02-02",
    "estimated": false
   },
-  "RTX": {
-   "date": "2027-01-26",
+  "DE": {
+   "date": "2027-02-11",
    "estimated": false
   },
   "UNP": {
-   "date": "2027-01-26",
-   "estimated": false
-  },
-  "DE": {
-   "date": "2027-02-11",
+   "date": "2027-01-28",
    "estimated": false
   },
   "XOM": {
    "date": "2027-01-29",
    "estimated": false
   },
-  "CVX": {
-   "date": "2027-01-29",
+  "COP": {
+   "date": "2027-02-04",
    "estimated": false
   },
   "NEE": {
    "date": "2027-01-27",
    "estimated": false
   },
+  "CVX": {
+   "date": "2027-01-29",
+   "estimated": false
+  },
   "SO": {
    "date": "2027-02-25",
+   "estimated": false
+  },
+  "HPE": {
+   "date": "2027-03-02",
    "estimated": false
   },
   "MRVL": {
@@ -759,14 +767,6 @@
    "date": "2027-02-02",
    "estimated": false
   },
-  "COP": {
-   "date": "2027-02-04",
-   "estimated": false
-  },
-  "HPE": {
-   "date": "2027-03-02",
-   "estimated": false
-  },
   "WDC": {
    "date": "2027-01-28",
    "estimated": false
@@ -775,16 +775,16 @@
    "date": "2027-01-26",
    "estimated": false
   },
+  "SNDK": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
   "COHR": {
    "date": "2027-02-03",
    "estimated": false
   },
-  "SNDK": {
-   "date": "2027-02-10",
-   "estimated": false
-  },
-  "CIEN": {
-   "date": "2027-03-11",
+  "LITE": {
+   "date": "2027-02-02",
    "estimated": false
   },
   "FN": {
@@ -795,39 +795,47 @@
    "date": "2027-02-25",
    "estimated": false
   },
-  "LITE": {
-   "date": "2027-02-02",
+  "CIEN": {
+   "date": "2027-03-11",
    "estimated": false
   },
   "CRDO": {
    "date": "2027-03-03",
    "estimated": false
   },
-  "NVT": {
-   "date": "2027-02-05",
+  "ETN": {
+   "date": "2027-02-02",
    "estimated": false
   },
   "MOD": {
    "date": "2027-02-03",
    "estimated": false
   },
-  "ETN": {
-   "date": "2027-02-02",
-   "estimated": false
-  },
-  "KLAC": {
-   "date": "2027-01-28",
-   "estimated": false
-  },
-  "NOW": {
-   "date": "2027-01-27",
+  "NVT": {
+   "date": "2027-02-05",
    "estimated": false
   },
   "CRM": {
    "date": "2027-02-24",
    "estimated": false
   },
+  "NOW": {
+   "date": "2027-01-27",
+   "estimated": false
+  },
   "ANT": null,
+  "KLAC": {
+   "date": "2027-01-28",
+   "estimated": false
+  },
+  "CDNS": {
+   "date": "2027-02-18",
+   "estimated": false
+  },
+  "MS": {
+   "date": "2027-01-14",
+   "estimated": false
+  },
   "GS": {
    "date": "2027-01-19",
    "estimated": false
@@ -836,16 +844,12 @@
    "date": "2027-02-24",
    "estimated": false
   },
-  "MS": {
-   "date": "2027-01-14",
-   "estimated": false
-  },
-  "CDNS": {
-   "date": "2027-02-18",
-   "estimated": false
-  },
   "ARM": {
    "date": "2027-02-03",
+   "estimated": false
+  },
+  "ABT": {
+   "date": "2027-01-28",
    "estimated": false
   },
   "ISRG": {
@@ -856,6 +860,10 @@
    "date": "2027-02-03",
    "estimated": false
   },
+  "BKNG": {
+   "date": "2027-02-24",
+   "estimated": false
+  },
   "UAL": {
    "date": "2027-01-19",
    "estimated": false
@@ -864,23 +872,15 @@
    "date": "2027-01-12",
    "estimated": false
   },
-  "ABT": {
-   "date": "2027-01-28",
-   "estimated": false
-  },
   "0050": null,
   "006208": null,
-  "0056": null,
-  "BKNG": {
-   "date": "2027-02-24",
-   "estimated": false
-  },
   "00878": null,
+  "0056": null,
   "00919": null,
   "SPY": null,
   "VOO": null,
   "QQQ": null,
-  "SOXX": null,
-  "VTI": null
+  "VTI": null,
+  "SOXX": null
  }
 }
